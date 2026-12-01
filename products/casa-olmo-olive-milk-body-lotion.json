@@ -1,0 +1,116 @@
+{
+  "id": "casa-olmo-olive-milk-body-lotion",
+  "brandId": "casa-olmo",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Casa Olmo Olive Milk Body Lotion 250 mL (8.5 fl oz), Light Daily Body Moisturizer, Soft Green Pump Bottle with Cream Pump Head",
+    "pt-BR": "Loção Hidratante Corporal Casa Olmo Olive Milk 250 mL, Hidratação Leve para o Dia a Dia, Frasco Verde-Suave com Bomba Creme"
+  },
+  "description": {
+    "en": "A milky body lotion that glides on and absorbs quickly. Soft green bottle with a cream pump head.",
+    "pt-BR": "Loção corporal leitosa que desliza na pele e absorve rápido. Frasco verde-suave com bomba creme."
+  },
+  "price": {
+    "BRL": 129,
+    "USD": 28
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "body lotion",
+      "moisturizer",
+      "olive",
+      "daily"
+    ],
+    "pt-BR": [
+      "loção corporal",
+      "hidratante",
+      "oliva",
+      "diário"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "250-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "250-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "250-ml",
+          "valueId": "250-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "250-ml",
+      "sku": "MCY-041",
+      "options": {
+        "volume": "250-ml"
+      },
+      "price": {
+        "BRL": 129,
+        "USD": 28
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "soft green body lotion pump bottle",
+            "pt-BR": "Frasco verde-suave com bomba de loção corporal"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "250-ml-white.png",
+            "#f5f5f5": "250-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo soft green body lotion pump bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco verde-suave com bomba de loção corporal Casa Olmo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "250-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the cream pump and the green bottle",
+            "pt-BR": "Detalhe da bomba creme e do frasco verde"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A smear of white lotion beside the bottle on a dish",
+            "pt-BR": "Uma amostra de loção branca ao lado do frasco, sobre um pratinho"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

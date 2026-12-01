@@ -1,0 +1,110 @@
+{
+  "id": "field-notes-silt-body-bar",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Field Notes Silt Body Bar 100 g (3.5 oz), Textured Cleansing Soap Bar in a Smooth Pebble Shape, Stone-Gray Color with Paper Band",
+    "pt-BR": "Sabonete em Barra Field Notes Silt 100 g, Barra Texturizada em Formato de Seixo Liso, Cor Cinza-Pedra com Cinta de Papel"
+  },
+  "description": {
+    "en": "A body bar shaped like a river stone, with a gentle texture and a rich foam. Wrapped in a paper band.",
+    "pt-BR": "Sabonete em barra no formato de pedra de rio, com textura suave e espuma cremosa. Embalado com cinta de papel."
+  },
+  "price": {
+    "BRL": 69,
+    "USD": 14
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "soap bar",
+      "body bar",
+      "cleansing"
+    ],
+    "pt-BR": [
+      "sabonete em barra",
+      "corpo",
+      "limpeza"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "100-g"
+    }
+  ],
+  "defaultVariantId": "100-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "100-g",
+          "valueId": "100-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "100-g",
+      "sku": "MCY-045",
+      "options": {
+        "weight": "100-g"
+      },
+      "price": {
+        "BRL": 69,
+        "USD": 14
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "stone-gray soap bar with a paper band",
+            "pt-BR": "Sabonete em barra cinza-pedra com cinta de papel"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "100-g-white.png",
+            "#f5f5f5": "100-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes stone-gray soap bar with a paper band on a soft beige surface in warm light",
+            "pt-BR": "Sabonete em barra cinza-pedra com cinta de papel Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "100-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the pebble-shaped bar with the brand name embossed",
+            "pt-BR": "Detalhe da barra em formato de seixo com o nome da marca em relevo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bar lathering into a soft foam",
+            "pt-BR": "A barra formando uma espuma macia"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

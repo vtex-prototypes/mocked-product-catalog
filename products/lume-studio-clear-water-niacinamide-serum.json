@@ -1,0 +1,120 @@
+{
+  "id": "lume-studio-clear-water-niacinamide-serum",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Clear Water Niacinamide Serum 30 mL (1 fl oz), Lightweight Face Serum for Even-Looking Skin, Pale Green Glass Dropper Bottle",
+    "pt-BR": "Sérum Facial Lume Studio Clear Water com Niacinamida 30 mL, Textura Leve para Pele com Aspecto Uniforme, Frasco de Vidro Verde-Claro com Conta-Gotas"
+  },
+  "description": {
+    "en": "A clear, lightweight serum with niacinamide for a more even-looking complexion. Comes in a pale green glass bottle with a dropper.",
+    "pt-BR": "Sérum transparente e leve com niacinamida, para um aspecto mais uniforme da pele. Vem em frasco de vidro verde-claro com conta-gotas."
+  },
+  "price": {
+    "BRL": 169,
+    "USD": 34
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "serum",
+      "niacinamide",
+      "dropper",
+      "face"
+    ],
+    "pt-BR": [
+      "sérum",
+      "niacinamida",
+      "conta-gotas",
+      "rosto"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "oily"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "combination"
+    }
+  ],
+  "defaultVariantId": "30-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "30-ml",
+          "valueId": "30-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "30-ml",
+      "sku": "MCY-019",
+      "options": {
+        "volume": "30-ml"
+      },
+      "price": {
+        "BRL": 169,
+        "USD": 34
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "pale green glass dropper bottle",
+            "pt-BR": "Frasco verde-claro de vidro com conta-gotas"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "30-ml-white.png",
+            "#f5f5f5": "30-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio pale green glass dropper bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco verde-claro de vidro com conta-gotas Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "30-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The dropper lifted from the open bottle, a drop falling",
+            "pt-BR": "O conta-gotas retirado do frasco aberto, com uma gota caindo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A dropper releasing serum onto a ceramic dish",
+            "pt-BR": "O conta-gotas liberando sérum sobre um pratinho de cerâmica"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

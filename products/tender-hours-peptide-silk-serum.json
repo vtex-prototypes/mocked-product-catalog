@@ -1,0 +1,116 @@
+{
+  "id": "tender-hours-peptide-silk-serum",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Tender Hours Peptide Silk Serum 30 mL (1 fl oz), Smoothing Face Serum with Peptides, Blush Pink Airless Pump Bottle with Clear Cap",
+    "pt-BR": "Sérum Facial Tender Hours Peptide Silk 30 mL, Textura Sedosa com Peptídeos para Pele com Aspecto Liso, Frasco Airless Rosa com Bomba e Tampa Transparente"
+  },
+  "description": {
+    "en": "A silky pink serum with peptides that leaves skin smooth to the touch. The airless pump gives a clean dose every time.",
+    "pt-BR": "Sérum rosado e sedoso com peptídeos, que deixa a pele lisa ao toque. A bomba airless dosa com precisão e sem sujeira."
+  },
+  "price": {
+    "BRL": 239,
+    "USD": 48
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "serum",
+      "peptides",
+      "pump",
+      "smoothing"
+    ],
+    "pt-BR": [
+      "sérum",
+      "peptídeos",
+      "bomba",
+      "textura lisa"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "30-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "30-ml",
+          "valueId": "30-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "30-ml",
+      "sku": "MCY-024",
+      "options": {
+        "volume": "30-ml"
+      },
+      "price": {
+        "BRL": 239,
+        "USD": 48
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "blush pink pump serum bottle",
+            "pt-BR": "Frasco rosa de sérum com bomba"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "30-ml-white.png",
+            "#f5f5f5": "30-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours blush pink pump serum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco rosa de sérum com bomba Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "30-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the pump and the clear cap beside the bottle",
+            "pt-BR": "Detalhe da bomba e da tampa transparente ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of glossy pink serum next to the bottle",
+            "pt-BR": "Uma amostra de sérum rosado brilhante ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

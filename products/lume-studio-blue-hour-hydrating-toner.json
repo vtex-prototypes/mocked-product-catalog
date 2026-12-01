@@ -1,0 +1,114 @@
+{
+  "id": "lume-studio-blue-hour-hydrating-toner",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Blue Hour Hydrating Toner 150 mL (5.1 fl oz), Lightweight Water-Based Face Toner with Hyaluronic Acid, Blue Glass Bottle with Cream Cap",
+    "pt-BR": "Tônico Facial Hidratante Lume Studio Blue Hour 150 mL, Fórmula Leve à Base de Água com Ácido Hialurônico, Frasco de Vidro Azul com Tampa Creme"
+  },
+  "description": {
+    "en": "A watery toner with hyaluronic acid that adds a layer of hydration right after cleansing. Light, quick to absorb, no sticky feel.",
+    "pt-BR": "Tônico aquoso com ácido hialurônico que acrescenta uma camada de hidratação logo após a limpeza. Leve, de absorção rápida e sem toque pegajoso."
+  },
+  "price": {
+    "BRL": 119,
+    "USD": 26
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "toner",
+      "hydrating",
+      "hyaluronic acid"
+    ],
+    "pt-BR": [
+      "tônico facial",
+      "hidratante",
+      "ácido hialurônico"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-017",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 119,
+        "USD": 26
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "blue glass toner bottle",
+            "pt-BR": "Frasco azul de vidro de tônico facial"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio blue glass toner bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco azul de vidro de tônico facial Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open blue bottle, cap resting beside it",
+            "pt-BR": "O frasco azul aberto, com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the bottle label with droplets on the glass",
+            "pt-BR": "Detalhe do rótulo do frasco com gotas sobre o vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "lume-studio-petal-tint",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Lume Studio Petal Tint 10 mL (0.3 fl oz), Sheer Liquid Lip and Cheek Tint in Rosewater or Mulberry, Doe-Foot Applicator, Glass Bottle with Matching Cap",
+    "pt-BR": "Tint Líquido para Lábios e Bochechas Lume Studio Petal Tint 10 mL, Cor Translúcida em Água de Rosas ou Amora, Aplicador Doe-Foot, Frasco de Vidro com Tampa Combinando"
+  },
+  "description": {
+    "en": "A sheer liquid tint for lips and cheeks that builds from a soft stain to a deeper color. Doe-foot applicator in a glass bottle.",
+    "pt-BR": "Tint líquido translúcido para lábios e bochechas, que vai de um toque suave a uma cor mais intensa. Aplicador doe-foot em frasco de vidro."
+  },
+  "price": {
+    "BRL": 109,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "lip tint",
+      "cheek tint",
+      "liquid",
+      "sheer"
+    ],
+    "pt-BR": [
+      "tint labial",
+      "tint para bochechas",
+      "líquido",
+      "translúcido"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "10-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "sheer"
+    }
+  ],
+  "defaultVariantId": "rosewater",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "rosewater",
+          "name": {
+            "en": "Rosewater",
+            "pt-BR": "Água de Rosas"
+          },
+          "hex": "#D98A8F"
+        },
+        {
+          "id": "mulberry",
+          "name": {
+            "en": "Mulberry",
+            "pt-BR": "Amora"
+          },
+          "hex": "#8E3A57"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "rosewater",
+      "sku": "MCY-066",
+      "options": {
+        "shade": "rosewater"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Rosewater liquid tint bottle",
+            "pt-BR": "Frasco de tint líquido Água de Rosas"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "rosewater-white.png",
+            "#f5f5f5": "rosewater-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Rosewater liquid tint bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de tint líquido Lume Studio Água de Rosas sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "rosewater-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Rosewater bottle open, with the doe-foot applicator and cap beside it",
+            "pt-BR": "O frasco Água de Rosas aberto, com o aplicador doe-foot e a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "rosewater-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A glossy swipe of Rosewater tint on the surface",
+            "pt-BR": "Uma amostra brilhante do tint Água de Rosas sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "rosewater-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "mulberry",
+      "sku": "MCY-067",
+      "options": {
+        "shade": "mulberry"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Mulberry liquid tint bottle",
+            "pt-BR": "Frasco de tint líquido Amora"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "mulberry-white.png",
+            "#f5f5f5": "mulberry-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Mulberry liquid tint bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de tint líquido Lume Studio Amora sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "mulberry-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Mulberry bottle open, with the doe-foot applicator and cap beside it",
+            "pt-BR": "O frasco Amora aberto, com o aplicador doe-foot e a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "mulberry-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A glossy swipe of Mulberry tint on the surface",
+            "pt-BR": "Uma amostra brilhante do tint Amora sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "mulberry-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

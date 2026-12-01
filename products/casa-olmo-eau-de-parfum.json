@@ -1,0 +1,194 @@
+{
+  "id": "casa-olmo-eau-de-parfum",
+  "brandId": "casa-olmo",
+  "categoryId": "beleza-fragrancias",
+  "name": {
+    "en": "Casa Olmo Eau de Parfum 50 mL (1.7 fl oz), Fresh Green Fig or Neroli Window, Glass Bottle with Metal Cap, Everyday Green Floral Fragrance for Women and Men",
+    "pt-BR": "Eau de Parfum Casa Olmo 50 mL, Figo Verde ou Neroli, Frasco de Vidro com Tampa Metálica, Fragrância Floral Verde para o Dia a Dia, Unissex"
+  },
+  "description": {
+    "en": "An everyday eau de parfum in a clear glass bottle with a metal cap. Green Fig opens with fig leaf and warm wood; Neroli Window is bright, floral and clean.",
+    "pt-BR": "Eau de parfum para o dia a dia, em frasco de vidro transparente com tampa metálica. O Figo Verde abre com folha de figueira e madeira quente; o Neroli é luminoso, floral e limpo."
+  },
+  "price": {
+    "BRL": 359,
+    "USD": 72
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "eau de parfum",
+      "perfume",
+      "fig",
+      "neroli",
+      "unisex"
+    ],
+    "pt-BR": [
+      "eau de parfum",
+      "perfume",
+      "figo",
+      "neroli",
+      "unissex"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "green"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "floral"
+    }
+  ],
+  "defaultVariantId": "green-fig",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "green-fig",
+          "name": {
+            "en": "Green Fig",
+            "pt-BR": "Figo Verde"
+          }
+        },
+        {
+          "id": "neroli-window",
+          "name": {
+            "en": "Neroli Window",
+            "pt-BR": "Neroli"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "green-fig",
+      "sku": "MCY-001",
+      "options": {
+        "scent": "green-fig"
+      },
+      "price": {
+        "BRL": 359,
+        "USD": 72
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Green Fig eau de parfum bottle",
+            "pt-BR": "Frasco de eau de parfum Figo Verde"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "green-fig-white.png",
+            "#f5f5f5": "green-fig-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo Green Fig eau de parfum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de eau de parfum Casa Olmo Figo Verde sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "green-fig-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Green Fig bottle with its gold sprayer and cap beside it",
+            "pt-BR": "Detalhe do frasco Figo Verde com o spray dourado e a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "green-fig-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Extreme close-up of the Green Fig bottle label on the glass",
+            "pt-BR": "Detalhe extremo do rótulo do frasco Figo Verde sobre o vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "green-fig-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "neroli-window",
+      "sku": "MCY-002",
+      "options": {
+        "scent": "neroli-window"
+      },
+      "price": {
+        "BRL": 359,
+        "USD": 72
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Neroli Window eau de parfum bottle",
+            "pt-BR": "Frasco de eau de parfum Neroli"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "neroli-window-white.png",
+            "#f5f5f5": "neroli-window-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo Neroli Window eau de parfum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de eau de parfum Casa Olmo Neroli sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "neroli-window-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Neroli Window bottle with its gold sprayer and cap beside it",
+            "pt-BR": "Detalhe do frasco Neroli com o spray dourado e a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "neroli-window-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Extreme close-up of the Neroli Window bottle label on the glass",
+            "pt-BR": "Detalhe extremo do rótulo do frasco Neroli sobre o vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "neroli-window-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

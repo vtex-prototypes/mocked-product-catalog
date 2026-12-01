@@ -1,0 +1,116 @@
+{
+  "id": "tender-hours-petal-sleeping-mask",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Tender Hours Petal Sleeping Mask 60 mL (2 fl oz), Overnight Hydrating Gel Mask with Petals, Pink Glass Jar with Cream Lid",
+    "pt-BR": "Máscara Facial de Dormir Tender Hours Petal 60 mL, Gel Hidratante com Pétalas para Usar à Noite, Pote de Vidro Rosado com Tampa Creme"
+  },
+  "description": {
+    "en": "A pink gel mask with petals suspended in it, for the last step at night. Wake up to skin that feels cushioned.",
+    "pt-BR": "Máscara em gel rosado com pétalas, para o último passo da noite. A pele acorda com aparência macia."
+  },
+  "price": {
+    "BRL": 179,
+    "USD": 36
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "sleeping mask",
+      "overnight",
+      "gel",
+      "petals"
+    ],
+    "pt-BR": [
+      "máscara de dormir",
+      "noturno",
+      "gel",
+      "pétalas"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "60-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "60-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "60-ml",
+          "valueId": "60-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "60-ml",
+      "sku": "MCY-032",
+      "options": {
+        "volume": "60-ml"
+      },
+      "price": {
+        "BRL": 179,
+        "USD": 36
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "pink glass sleeping mask jar",
+            "pt-BR": "Pote de vidro rosado de máscara de dormir"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "60-ml-white.png",
+            "#f5f5f5": "60-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours pink glass sleeping mask jar on a soft beige surface in warm light",
+            "pt-BR": "Pote de vidro rosado de máscara de dormir Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "60-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open jar of translucent pink gel with petals",
+            "pt-BR": "O pote aberto com gel rosado translúcido e pétalas"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "60-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the gel texture with rose petals inside",
+            "pt-BR": "Detalhe da textura do gel com pétalas de rosa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "60-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "casa-olmo-citrus-leaf-body-oil",
+  "brandId": "casa-olmo",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Casa Olmo Citrus Leaf Body Oil 100 mL (3.4 fl oz), Lightweight Dry Body Oil with Citrus Notes, Amber Glass Pump Bottle with Brushed Gold Pump",
+    "pt-BR": "Óleo Corporal Casa Olmo Citrus Leaf 100 mL, Toque Seco e Leve com Notas Cítricas, Frasco de Vidro Âmbar com Bomba Dourada Escovada"
+  },
+  "description": {
+    "en": "A lightweight body oil that leaves a satin finish. Citrus notes, in an amber glass bottle with a brushed gold pump.",
+    "pt-BR": "Óleo corporal leve que deixa um acabamento acetinado. Notas cítricas, em frasco de vidro âmbar com bomba dourada escovada."
+  },
+  "price": {
+    "BRL": 179,
+    "USD": 36
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "body oil",
+      "citrus",
+      "dry oil"
+    ],
+    "pt-BR": [
+      "óleo corporal",
+      "cítrico",
+      "óleo seco"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "citrus"
+    }
+  ],
+  "defaultVariantId": "100-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "100-ml",
+          "valueId": "100-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "100-ml",
+      "sku": "MCY-042",
+      "options": {
+        "volume": "100-ml"
+      },
+      "price": {
+        "BRL": 179,
+        "USD": 36
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "amber glass body oil pump bottle",
+            "pt-BR": "Frasco de vidro âmbar com bomba de óleo corporal"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "100-ml-white.png",
+            "#f5f5f5": "100-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo amber glass body oil pump bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro âmbar com bomba de óleo corporal Casa Olmo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "100-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the gold pump and the golden oil",
+            "pt-BR": "Detalhe da bomba dourada e do óleo dourado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A pool of golden oil beside the bottle on a ceramic dish",
+            "pt-BR": "Uma poça de óleo dourado ao lado do frasco, sobre um pratinho de cerâmica"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

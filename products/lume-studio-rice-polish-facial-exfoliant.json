@@ -1,0 +1,118 @@
+{
+  "id": "lume-studio-rice-polish-facial-exfoliant",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Rice Polish Facial Exfoliant 75 mL (2.5 fl oz), Gentle Physical Face Scrub with Rice Granules, Cream Tube with Silver Cap",
+    "pt-BR": "Esfoliante Facial Lume Studio Rice Polish 75 mL, Esfoliação Suave com Grânulos de Arroz, Bisnaga Creme com Tampa Prateada"
+  },
+  "description": {
+    "en": "A creamy exfoliant with fine rice granules that smooths the surface of the skin. Cream tube with a silver cap.",
+    "pt-BR": "Esfoliante cremoso com grânulos finos de arroz que alisa a superfície da pele. Bisnaga creme com tampa prateada."
+  },
+  "price": {
+    "BRL": 139,
+    "USD": 28
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "exfoliant",
+      "face scrub",
+      "rice"
+    ],
+    "pt-BR": [
+      "esfoliante",
+      "esfoliante facial",
+      "arroz"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "75-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "normal"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "combination"
+    }
+  ],
+  "defaultVariantId": "75-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "75-ml",
+          "valueId": "75-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "75-ml",
+      "sku": "MCY-033",
+      "options": {
+        "volume": "75-ml"
+      },
+      "price": {
+        "BRL": 139,
+        "USD": 28
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "cream facial exfoliant tube",
+            "pt-BR": "Bisnaga creme de esfoliante facial"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "75-ml-white.png",
+            "#f5f5f5": "75-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio cream facial exfoliant tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga creme de esfoliante facial Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "75-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube open, with a swirl of exfoliant at the nozzle",
+            "pt-BR": "A bisnaga aberta, com uma espiral de esfoliante no bico"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "75-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A textured swipe of exfoliant with fine granules",
+            "pt-BR": "Uma amostra texturizada de esfoliante com grânulos finos"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "75-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "petrichor-lab-pale-woods-hand-lotion",
+  "brandId": "petrichor-lab",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Petrichor Lab Pale Woods Hand Lotion 250 mL (8.5 fl oz), Light Daily Lotion with a Soft Woody Scent, Warm Gray Pump Bottle with Dark Pump Head",
+    "pt-BR": "Loção para as Mãos Petrichor Lab Pale Woods 250 mL, Hidratante Leve com Aroma Suave de Madeira, Frasco Cinza-Quente com Bomba Escura"
+  },
+  "description": {
+    "en": "A light hand lotion with a pump for the sink or the desk. Soft woody scent, absorbs without a sticky layer.",
+    "pt-BR": "Loção leve para as mãos, com bomba, para a pia ou a mesa de trabalho. Aroma suave de madeira e absorção sem deixar camada pegajosa."
+  },
+  "price": {
+    "BRL": 109,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "hand lotion",
+      "moisturizer",
+      "woody"
+    ],
+    "pt-BR": [
+      "loção para as mãos",
+      "hidratante",
+      "amadeirado"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "250-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "woody"
+    }
+  ],
+  "defaultVariantId": "250-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "250-ml",
+          "valueId": "250-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "250-ml",
+      "sku": "MCY-039",
+      "options": {
+        "volume": "250-ml"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "warm gray hand lotion pump bottle",
+            "pt-BR": "Frasco cinza-quente com bomba de loção para as mãos"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "250-ml-white.png",
+            "#f5f5f5": "250-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab warm gray hand lotion pump bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco cinza-quente com bomba de loção para as mãos Petrichor Lab sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "250-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the dark pump head and the bottle shoulder",
+            "pt-BR": "Detalhe da bomba escura e do ombro do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A dollop of white lotion beside the bottle",
+            "pt-BR": "Uma porção de loção branca ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

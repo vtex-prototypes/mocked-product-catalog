@@ -1,0 +1,114 @@
+{
+  "id": "lume-studio-warm-gloss-hair-serum",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Lume Studio Warm Gloss Hair Serum 50 mL (1.7 fl oz), Shine-Boosting Smoothing Serum for All Hair Types, Amber Glass Bottle with Cream Pump",
+    "pt-BR": "Sérum Capilar Lume Studio Warm Gloss 50 mL, Brilho e Maciez para Todos os Tipos de Cabelo, Frasco de Vidro Âmbar com Bomba Creme"
+  },
+  "description": {
+    "en": "A smoothing serum that adds warm shine to dry hair. Amber glass bottle with a cream pump.",
+    "pt-BR": "Sérum alisador que dá brilho quente a cabelos secos. Frasco de vidro âmbar com bomba creme."
+  },
+  "price": {
+    "BRL": 189,
+    "USD": 38
+  },
+  "availability": "low_stock",
+  "tags": {
+    "en": [
+      "hair serum",
+      "shine",
+      "smoothing"
+    ],
+    "pt-BR": [
+      "sérum capilar",
+      "brilho",
+      "alinhamento"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "50-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "50-ml",
+          "valueId": "50-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "50-ml",
+      "sku": "MCY-065",
+      "options": {
+        "volume": "50-ml"
+      },
+      "price": {
+        "BRL": 189,
+        "USD": 38
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "amber glass hair serum pump bottle",
+            "pt-BR": "Frasco de vidro âmbar com bomba de sérum capilar"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "50-ml-white.png",
+            "#f5f5f5": "50-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio amber glass hair serum pump bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro âmbar com bomba de sérum capilar Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "50-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the cream pump and the golden serum",
+            "pt-BR": "Detalhe da bomba creme e do sérum dourado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A drop of golden serum falling from the pump head",
+            "pt-BR": "Uma gota de sérum dourado caindo do bico da bomba"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

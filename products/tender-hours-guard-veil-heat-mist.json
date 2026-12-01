@@ -1,0 +1,114 @@
+{
+  "id": "tender-hours-guard-veil-heat-mist",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Tender Hours Guard Veil Heat Protection Mist 150 mL (5.1 fl oz), Lightweight Spray for Blow-Drying and Styling, Pink Bottle with Clear Cap",
+    "pt-BR": "Bruma Protetora Térmica Tender Hours Guard Veil 150 mL, Spray Leve para Secador e Modelagem, Frasco Rosa com Tampa Transparente"
+  },
+  "description": {
+    "en": "A light spray to use before the dryer or flat iron. Fine mist, no stiffness. Pink bottle with a clear cap.",
+    "pt-BR": "Spray leve para usar antes do secador ou da chapinha. Névoa fina, sem endurecer os fios. Frasco rosa com tampa transparente."
+  },
+  "price": {
+    "BRL": 129,
+    "USD": 26
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "heat protection",
+      "hair mist",
+      "styling"
+    ],
+    "pt-BR": [
+      "protetor térmico",
+      "bruma capilar",
+      "modelagem"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-057",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 129,
+        "USD": 26
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "pink heat protection spray bottle",
+            "pt-BR": "Frasco rosa de spray protetor térmico"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours pink heat protection spray bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco rosa de spray protetor térmico Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The sprayer next to its clear cap",
+            "pt-BR": "O spray ao lado da tampa transparente"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A fine mist spraying from the nozzle",
+            "pt-BR": "Uma névoa fina saindo do bico do spray"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "casa-olmo-fig-branch-body-wash",
+  "brandId": "casa-olmo",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Casa Olmo Fig Branch Body Wash 300 mL (10.1 fl oz), Gentle Gel Shower Wash with a Green Fig Scent, Olive Green Pump Bottle with Cream Label",
+    "pt-BR": "Sabonete Líquido Corporal Casa Olmo Fig Branch 300 mL, Gel de Banho Suave com Aroma de Figo Verde, Frasco com Bomba Verde-Oliva e Rótulo Creme"
+  },
+  "description": {
+    "en": "A gentle body wash in gel form with a green fig scent. Olive green bottle with a cream pump and a cream label.",
+    "pt-BR": "Sabonete líquido corporal em gel com aroma de figo verde. Frasco verde-oliva com bomba creme e rótulo creme."
+  },
+  "price": {
+    "BRL": 109,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "body wash",
+      "shower gel",
+      "fig"
+    ],
+    "pt-BR": [
+      "sabonete líquido corporal",
+      "gel de banho",
+      "figo"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "300-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "green"
+    }
+  ],
+  "defaultVariantId": "300-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "300-ml",
+          "valueId": "300-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "300-ml",
+      "sku": "MCY-040",
+      "options": {
+        "volume": "300-ml"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "olive green body wash pump bottle",
+            "pt-BR": "Frasco verde-oliva com bomba de sabonete líquido corporal"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "300-ml-white.png",
+            "#f5f5f5": "300-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo olive green body wash pump bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco verde-oliva com bomba de sabonete líquido corporal Casa Olmo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "300-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the cream pump head and the bottle label",
+            "pt-BR": "Detalhe da bomba creme e do rótulo do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "300-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle label beside a swipe of clear gel on a stone slab",
+            "pt-BR": "O rótulo do frasco ao lado de uma amostra de gel transparente sobre uma pedra"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "300-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

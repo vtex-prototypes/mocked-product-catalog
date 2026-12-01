@@ -63,5 +63,14 @@
   { "id": "construcao-banheiro", "name": { "en": "Bathroom", "pt-BR": "Banheiro" }, "parent": "construcao" },
   { "id": "construcao-ferramentas-eletricas", "name": { "en": "Power Tools", "pt-BR": "Ferramentas elétricas" }, "parent": "construcao" },
   { "id": "construcao-acessorios", "name": { "en": "Job Accessories", "pt-BR": "Acessórios de obra" }, "parent": "construcao" },
-  { "id": "construcao-servicos", "name": { "en": "Services", "pt-BR": "Serviços" }, "parent": "construcao" }
+  { "id": "construcao-servicos", "name": { "en": "Services", "pt-BR": "Serviços" }, "parent": "construcao" },
+
+  { "id": "beleza", "name": { "en": "Beauty", "pt-BR": "Beleza" }, "parent": null },
+  { "id": "beleza-cuidados-faciais", "name": { "en": "Skincare", "pt-BR": "Cuidados faciais" }, "parent": "beleza" },
+  { "id": "beleza-maquiagem", "name": { "en": "Makeup", "pt-BR": "Maquiagem" }, "parent": "beleza" },
+  { "id": "beleza-cuidados-corporais", "name": { "en": "Body Care", "pt-BR": "Cuidados corporais" }, "parent": "beleza" },
+  { "id": "beleza-cuidados-capilares", "name": { "en": "Hair Care", "pt-BR": "Cuidados capilares" }, "parent": "beleza" },
+  { "id": "beleza-fragrancias", "name": { "en": "Fragrance", "pt-BR": "Fragrâncias" }, "parent": "beleza" },
+  { "id": "beleza-acessorios", "name": { "en": "Beauty Tools", "pt-BR": "Acessórios de beleza" }, "parent": "beleza" },
+  { "id": "beleza-casa", "name": { "en": "Home Fragrance", "pt-BR": "Fragrâncias para casa" }, "parent": "beleza" }
 ]

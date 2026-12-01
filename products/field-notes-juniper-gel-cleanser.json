@@ -1,0 +1,120 @@
+{
+  "id": "field-notes-juniper-gel-cleanser",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Field Notes Juniper Gel Cleanser 150 mL (5.1 fl oz), Fresh Clear Gel Face Wash with Juniper, Light Foam for Oily and Combination Skin, Green Tube with Flip Cap",
+    "pt-BR": "Gel de Limpeza Facial Field Notes Juniper 150 mL, Sabonete em Gel com Zimbro, Espuma Leve para Pele Oleosa e Mista, Bisnaga Verde com Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A clear gel cleanser with juniper that foams lightly and leaves a fresh finish. Made for oily and combination skin.",
+    "pt-BR": "Gel de limpeza transparente com zimbro, de espuma leve e toque fresco. Pensado para pele oleosa e mista."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "gel cleanser",
+      "face wash",
+      "juniper",
+      "oily skin"
+    ],
+    "pt-BR": [
+      "gel de limpeza",
+      "sabonete facial",
+      "zimbro",
+      "pele oleosa"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "oily"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "combination"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-013",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "green gel cleanser tube",
+            "pt-BR": "Bisnaga verde de gel de limpeza"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes green gel cleanser tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga verde de gel de limpeza Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the tube dispensing a drop of clear gel",
+            "pt-BR": "Detalhe da bisnaga liberando uma gota de gel transparente"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of clear gel on a small dish next to the tube",
+            "pt-BR": "Uma amostra de gel transparente num pratinho ao lado da bisnaga"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

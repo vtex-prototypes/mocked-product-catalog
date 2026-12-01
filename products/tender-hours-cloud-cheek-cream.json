@@ -1,0 +1,188 @@
+{
+  "id": "tender-hours-cloud-cheek-cream",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Tender Hours Cloud Cheek Cream 8 g, Blendable Cream Blush in Peony or Fig, Soft Natural Finish, Compact Pot with Lid, Fingers or Brush",
+    "pt-BR": "Blush em Creme Tender Hours Cloud Cheek 8 g, Textura Esfumável em Peônia ou Figo, Acabamento Natural, Pote Compacto com Tampa, Aplique com os Dedos ou Pincel"
+  },
+  "description": {
+    "en": "A cream blush that blends in seconds for a soft flush. Peony is a bright pink; Fig is a deep berry. Compact pot, apply with fingers or a brush.",
+    "pt-BR": "Blush em creme que esfuma em segundos para um rubor suave. A Peônia é um rosa vibrante; o Figo é um frutas vermelhas profundo. Pote compacto, aplique com os dedos ou pincel."
+  },
+  "price": {
+    "BRL": 119,
+    "USD": 26
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "cream blush",
+      "cheek",
+      "blendable"
+    ],
+    "pt-BR": [
+      "blush em creme",
+      "bochechas",
+      "esfumável"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "8-g"
+    },
+    {
+      "id": "finish",
+      "valueId": "satin"
+    }
+  ],
+  "defaultVariantId": "peony",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "peony",
+          "name": {
+            "en": "Peony",
+            "pt-BR": "Peônia"
+          },
+          "hex": "#E58A9A"
+        },
+        {
+          "id": "fig",
+          "name": {
+            "en": "Fig",
+            "pt-BR": "Figo"
+          },
+          "hex": "#8E4A5C"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "peony",
+      "sku": "MCY-072",
+      "options": {
+        "shade": "peony"
+      },
+      "price": {
+        "BRL": 119,
+        "USD": 26
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Peony cream blush pot",
+            "pt-BR": "Pote de blush em creme Peônia"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "peony-white.png",
+            "#f5f5f5": "peony-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours Peony cream blush pot on a soft beige surface in warm light",
+            "pt-BR": "Pote de blush em creme Tender Hours Peônia sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "peony-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Peony cream blush in its open pot",
+            "pt-BR": "Detalhe do blush em creme Peônia no pote aberto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "peony-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A blended swipe of Peony cream blush beside the pot",
+            "pt-BR": "Uma amostra esfumada do blush em creme Peônia ao lado do pote"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "peony-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "fig",
+      "sku": "MCY-073",
+      "options": {
+        "shade": "fig"
+      },
+      "price": {
+        "BRL": 119,
+        "USD": 26
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Fig cream blush pot",
+            "pt-BR": "Pote de blush em creme Figo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "fig-white.png",
+            "#f5f5f5": "fig-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours Fig cream blush pot on a soft beige surface in warm light",
+            "pt-BR": "Pote de blush em creme Tender Hours Figo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "fig-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Fig cream blush in its open pot",
+            "pt-BR": "Detalhe do blush em creme Figo no pote aberto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "fig-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A blended swipe of Fig cream blush beside the pot",
+            "pt-BR": "Uma amostra esfumada do blush em creme Figo ao lado do pote"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "fig-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

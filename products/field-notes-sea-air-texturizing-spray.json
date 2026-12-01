@@ -1,0 +1,118 @@
+{
+  "id": "field-notes-sea-air-texturizing-spray",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Field Notes Sea Air Texturizing Spray 150 mL (5.1 fl oz), Salt Spray for Beachy Waves and Volume, Seafoam Glass Bottle with Black Spray Cap",
+    "pt-BR": "Spray Texturizador Field Notes Sea Air 150 mL, Spray de Sal para Ondas Naturais e Volume, Frasco de Vidro Verde-Água com Tampa Spray Preta"
+  },
+  "description": {
+    "en": "A salt-based spray for waves and volume with a lived-in finish. Seafoam glass bottle with a black spray cap.",
+    "pt-BR": "Spray à base de sal para ondas e volume, com acabamento despojado. Frasco de vidro verde-água com spray preto."
+  },
+  "price": {
+    "BRL": 99,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "texturizing spray",
+      "salt spray",
+      "waves"
+    ],
+    "pt-BR": [
+      "spray texturizador",
+      "spray de sal",
+      "ondas"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "straight"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "wavy"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-061",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 99,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "seafoam glass texturizing spray bottle",
+            "pt-BR": "Frasco de vidro verde-água de spray texturizador"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes seafoam glass texturizing spray bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro verde-água de spray texturizador Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the black spray head on the glass bottle",
+            "pt-BR": "Detalhe do spray preto no frasco de vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle label with water droplets on the glass",
+            "pt-BR": "O rótulo do frasco com gotas de água sobre o vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "lume-studio-lemon-peel-cuticle-oil",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Lume Studio Lemon Peel Cuticle Oil 7 mL, Nourishing Nail and Cuticle Oil with a Citrus Scent, Slim Glass Bottle with Yellow Dropper Cap",
+    "pt-BR": "Óleo para Cutículas Lume Studio Lemon Peel 7 mL, Nutrição para Unhas e Cutículas com Aroma Cítrico, Frasco de Vidro Fino com Conta-Gotas Amarelo"
+  },
+  "description": {
+    "en": "A small bottle of cuticle oil with lemon peel scent. The dropper makes it easy to place one drop on each nail.",
+    "pt-BR": "Frasquinho de óleo para cutículas com aroma de casca de limão. O conta-gotas facilita colocar uma gota em cada unha."
+  },
+  "price": {
+    "BRL": 79,
+    "USD": 16
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "cuticle oil",
+      "nail care",
+      "lemon"
+    ],
+    "pt-BR": [
+      "óleo para cutículas",
+      "cuidado das unhas",
+      "limão"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "7-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "citrus"
+    }
+  ],
+  "defaultVariantId": "7-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "7-ml",
+          "valueId": "7-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "7-ml",
+      "sku": "MCY-049",
+      "options": {
+        "volume": "7-ml"
+      },
+      "price": {
+        "BRL": 79,
+        "USD": 16
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "slim glass cuticle oil bottle with a yellow cap",
+            "pt-BR": "Frasco de vidro fino de óleo para cutículas com tampa amarela"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "7-ml-white.png",
+            "#f5f5f5": "7-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio slim glass cuticle oil bottle with a yellow cap on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro fino de óleo para cutículas com tampa amarela Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "7-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The dropper above the open bottle, a golden drop falling",
+            "pt-BR": "O conta-gotas sobre o frasco aberto, com uma gota dourada caindo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "7-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the label and the yellow cap on the bottle",
+            "pt-BR": "Detalhe do rótulo e da tampa amarela do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "7-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

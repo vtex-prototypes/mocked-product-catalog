@@ -1,0 +1,114 @@
+{
+  "id": "tender-hours-quiet-eye-cream",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Tender Hours Quiet Eye Cream 15 mL (0.5 fl oz), Light Hydrating Cream for the Eye Area, Pale Pink Squeeze Tube with Pointed Tip and Flip Cap",
+    "pt-BR": "Creme para a Área dos Olhos Tender Hours Quiet 15 mL, Textura Leve e Hidratante, Bisnaga Rosa-Claro com Bico Aplicador e Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A light cream for the delicate eye area. The slim tube with a pointed tip lets you dose a small amount and place it precisely.",
+    "pt-BR": "Creme leve para a área delicada dos olhos. A bisnaga fina com bico dosa pouca quantidade e aplica com precisão."
+  },
+  "price": {
+    "BRL": 189,
+    "USD": 38
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "eye cream",
+      "hydrating",
+      "tube"
+    ],
+    "pt-BR": [
+      "creme para olhos",
+      "hidratante",
+      "bisnaga"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "15-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "15-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "15-ml",
+          "valueId": "15-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "15-ml",
+      "sku": "MCY-028",
+      "options": {
+        "volume": "15-ml"
+      },
+      "price": {
+        "BRL": 189,
+        "USD": 38
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "slim pink eye cream tube",
+            "pt-BR": "Bisnaga rosa-claro de creme para os olhos"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "15-ml-white.png",
+            "#f5f5f5": "15-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours slim pink eye cream tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga rosa-claro de creme para os olhos Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "15-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube lying open, with a drop of cream at the tip",
+            "pt-BR": "A bisnaga deitada e aberta, com uma gota de creme na ponta"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "15-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A small dab of cream on a ceramic dish beside the tube",
+            "pt-BR": "Uma pequena porção de creme sobre um pratinho de cerâmica ao lado da bisnaga"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "15-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "lume-studio-morning-glow-vitamin-c-serum",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Morning Glow Vitamin C Serum 30 mL (1 fl oz), Brightening Daily Face Serum, Amber Glass Dropper Bottle with Peach Cap",
+    "pt-BR": "Sérum Facial Lume Studio Morning Glow com Vitamina C 30 mL, Uso Diário para Pele Mais Luminosa, Frasco de Vidro Âmbar com Conta-Gotas Pêssego"
+  },
+  "description": {
+    "en": "A golden daily serum with vitamin C for a brighter-looking morning routine. Amber glass with a dropper keeps it easy to dose.",
+    "pt-BR": "Sérum dourado com vitamina C para uma rotina de manhã com aspecto mais luminoso. O vidro âmbar com conta-gotas facilita a dosagem."
+  },
+  "price": {
+    "BRL": 209,
+    "USD": 42
+  },
+  "availability": "low_stock",
+  "tags": {
+    "en": [
+      "serum",
+      "vitamin c",
+      "brightening",
+      "morning"
+    ],
+    "pt-BR": [
+      "sérum",
+      "vitamina c",
+      "luminosidade",
+      "manhã"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "30-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "30-ml",
+          "valueId": "30-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "30-ml",
+      "sku": "MCY-020",
+      "options": {
+        "volume": "30-ml"
+      },
+      "price": {
+        "BRL": 209,
+        "USD": 42
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "amber glass dropper bottle",
+            "pt-BR": "Frasco de vidro âmbar com conta-gotas"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "30-ml-white.png",
+            "#f5f5f5": "30-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio amber glass dropper bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro âmbar com conta-gotas Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "30-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle with the dropper above it and a golden drop falling",
+            "pt-BR": "O frasco com o conta-gotas acima e uma gota dourada caindo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A pool of golden serum with the dropper and the bottle label",
+            "pt-BR": "Uma poça de sérum dourado com o conta-gotas e o rótulo do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

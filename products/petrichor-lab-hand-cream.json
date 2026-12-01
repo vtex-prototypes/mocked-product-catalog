@@ -1,0 +1,192 @@
+{
+  "id": "petrichor-lab-hand-cream",
+  "brandId": "petrichor-lab",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Petrichor Lab Hand Cream 75 mL (2.5 fl oz), Fog or Moss, Fast-Absorbing Daily Moisturizer for Dry Hands, Soft Matte Squeeze Tube with Flip Cap",
+    "pt-BR": "Creme para as Mãos Petrichor Lab 75 mL, Névoa ou Musgo, Hidratante de Absorção Rápida para Mãos Ressecadas, Bisnaga Fosca com Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A fast-absorbing hand cream in a tube that fits any bag. Fog is clean and airy; Moss is green and earthy.",
+    "pt-BR": "Creme para as mãos de absorção rápida, em bisnaga que cabe em qualquer bolsa. A Névoa é limpa e leve; o Musgo é verde e terroso."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "hand cream",
+      "moisturizer",
+      "travel size"
+    ],
+    "pt-BR": [
+      "creme para as mãos",
+      "hidratante",
+      "tamanho de viagem"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "75-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "green"
+    }
+  ],
+  "defaultVariantId": "fog",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "fog",
+          "name": {
+            "en": "Fog",
+            "pt-BR": "Névoa"
+          },
+          "hex": "#B8BCC0"
+        },
+        {
+          "id": "moss",
+          "name": {
+            "en": "Moss",
+            "pt-BR": "Musgo"
+          },
+          "hex": "#7F8B62"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "fog",
+      "sku": "MCY-035",
+      "options": {
+        "scent": "fog"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Fog hand cream tube",
+            "pt-BR": "Bisnaga de creme para as mãos Névoa"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "fog-white.png",
+            "#f5f5f5": "fog-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab Fog hand cream tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga de creme para as mãos Petrichor Lab Névoa sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "fog-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Fog tube open, with its flip cap beside it",
+            "pt-BR": "A bisnaga Névoa aberta, com a tampa flip-top ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "fog-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swirl of white hand cream beside the Fog tube",
+            "pt-BR": "Uma espiral de creme branco ao lado da bisnaga Névoa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "fog-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "moss",
+      "sku": "MCY-036",
+      "options": {
+        "scent": "moss"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Moss hand cream tube",
+            "pt-BR": "Bisnaga de creme para as mãos Musgo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "moss-white.png",
+            "#f5f5f5": "moss-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab Moss hand cream tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga de creme para as mãos Petrichor Lab Musgo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "moss-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Moss tube open, with its flip cap beside it",
+            "pt-BR": "A bisnaga Musgo aberta, com a tampa flip-top ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "moss-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swirl of white hand cream beside the Moss tube",
+            "pt-BR": "Uma espiral de creme branco ao lado da bisnaga Musgo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "moss-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

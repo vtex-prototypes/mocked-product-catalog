@@ -1,0 +1,194 @@
+{
+  "id": "petrichor-lab-hand-wash",
+  "brandId": "petrichor-lab",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Petrichor Lab Liquid Hand Wash 300 mL (10.1 fl oz), Clementine or Still Water, Gentle Moisturizing Soap with Pump, Square Glass-Look Bottle for Kitchen and Bath",
+    "pt-BR": "Sabonete Líquido para as Mãos Petrichor Lab 300 mL, Tangerina ou Água Parada, Suave e Hidratante, Frasco com Bomba para Cozinha e Banheiro"
+  },
+  "description": {
+    "en": "A gentle liquid hand soap with a pump, made to live next to the sink. Clementine is sweet and bright; Still Water is clean and mineral.",
+    "pt-BR": "Sabonete líquido suave para as mãos, com bomba, feito para ficar ao lado da pia. A Tangerina é doce e luminosa; a Água Parada é limpa e mineral."
+  },
+  "price": {
+    "BRL": 99,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "hand wash",
+      "liquid soap",
+      "kitchen",
+      "bathroom"
+    ],
+    "pt-BR": [
+      "sabonete líquido",
+      "mãos",
+      "cozinha",
+      "banheiro"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "300-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "citrus"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "clementine",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "clementine",
+          "name": {
+            "en": "Clementine",
+            "pt-BR": "Tangerina"
+          },
+          "hex": "#E0912A"
+        },
+        {
+          "id": "still-water",
+          "name": {
+            "en": "Still Water",
+            "pt-BR": "Água Parada"
+          },
+          "hex": "#9DB8C6"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "clementine",
+      "sku": "MCY-037",
+      "options": {
+        "scent": "clementine"
+      },
+      "price": {
+        "BRL": 99,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Clementine pump bottle of liquid hand wash",
+            "pt-BR": "Frasco com bomba de sabonete líquido Tangerina"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "clementine-white.png",
+            "#f5f5f5": "clementine-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab Clementine pump bottle of liquid hand wash on a soft beige surface in warm light",
+            "pt-BR": "Frasco com bomba de sabonete líquido Petrichor Lab Tangerina sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "clementine-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Clementine pump head and bottle shoulder",
+            "pt-BR": "Detalhe do bico da bomba e do ombro do frasco Tangerina"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "clementine-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Clementine bottle label and soap inside",
+            "pt-BR": "Detalhe do rótulo do frasco Tangerina e do sabonete por dentro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "clementine-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "still-water",
+      "sku": "MCY-038",
+      "options": {
+        "scent": "still-water"
+      },
+      "price": {
+        "BRL": 99,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Still Water pump bottle of liquid hand wash",
+            "pt-BR": "Frasco com bomba de sabonete líquido Água Parada"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "still-water-white.png",
+            "#f5f5f5": "still-water-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab Still Water pump bottle of liquid hand wash on a soft beige surface in warm light",
+            "pt-BR": "Frasco com bomba de sabonete líquido Petrichor Lab Água Parada sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "still-water-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Still Water pump head and bottle shoulder",
+            "pt-BR": "Detalhe do bico da bomba e do ombro do frasco Água Parada"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "still-water-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Still Water bottle label and soap inside",
+            "pt-BR": "Detalhe do rótulo do frasco Água Parada e do sabonete por dentro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "still-water-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

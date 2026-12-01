@@ -1,0 +1,190 @@
+{
+  "id": "petrichor-lab-room-spray",
+  "brandId": "petrichor-lab",
+  "categoryId": "beleza-casa",
+  "name": {
+    "en": "Petrichor Lab Room Spray 100 mL (3.4 fl oz), Pine Rain or Sunday Linen, Fine Mist Air Freshener for Rooms, Fabrics and Linens, Glass or Matte Bottle with Metal Cap",
+    "pt-BR": "Spray de Ambiente Petrichor Lab 100 mL, Chuva de Pinho ou Linho de Domingo, Névoa Fina para Cômodos, Tecidos e Roupa de Cama, Frasco com Tampa Metálica"
+  },
+  "description": {
+    "en": "A fine mist for rooms, curtains and linens. Pine Rain is cool and green; Sunday Linen is clean and soft.",
+    "pt-BR": "Névoa fina para ambientes, cortinas e roupa de cama. A Chuva de Pinho é fresca e verde; o Linho de Domingo é limpo e macio."
+  },
+  "price": {
+    "BRL": 149,
+    "USD": 30
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "room spray",
+      "air freshener",
+      "linen spray"
+    ],
+    "pt-BR": [
+      "spray de ambiente",
+      "aromatizador",
+      "spray para tecidos"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "green"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "pine-rain",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "pine-rain",
+          "name": {
+            "en": "Pine Rain",
+            "pt-BR": "Chuva de Pinho"
+          }
+        },
+        {
+          "id": "sunday-linen",
+          "name": {
+            "en": "Sunday Linen",
+            "pt-BR": "Linho de Domingo"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "pine-rain",
+      "sku": "MCY-092",
+      "options": {
+        "scent": "pine-rain"
+      },
+      "price": {
+        "BRL": 149,
+        "USD": 30
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Pine Rain room spray bottle",
+            "pt-BR": "Frasco de spray de ambiente Chuva de Pinho"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "pine-rain-white.png",
+            "#f5f5f5": "pine-rain-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab Pine Rain room spray bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de spray de ambiente Petrichor Lab Chuva de Pinho sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "pine-rain-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Pine Rain bottle with its cap beside it",
+            "pt-BR": "Detalhe do frasco Chuva de Pinho com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "pine-rain-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Pine Rain bottle label",
+            "pt-BR": "Detalhe do rótulo do frasco Chuva de Pinho"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "pine-rain-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "sunday-linen",
+      "sku": "MCY-093",
+      "options": {
+        "scent": "sunday-linen"
+      },
+      "price": {
+        "BRL": 149,
+        "USD": 30
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Sunday Linen room spray bottle",
+            "pt-BR": "Frasco de spray de ambiente Linho de Domingo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "sunday-linen-white.png",
+            "#f5f5f5": "sunday-linen-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab Sunday Linen room spray bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de spray de ambiente Petrichor Lab Linho de Domingo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "sunday-linen-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Sunday Linen bottle with its cap beside it",
+            "pt-BR": "Detalhe do frasco Linho de Domingo com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "sunday-linen-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Sunday Linen bottle label",
+            "pt-BR": "Detalhe do rótulo do frasco Linho de Domingo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "sunday-linen-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

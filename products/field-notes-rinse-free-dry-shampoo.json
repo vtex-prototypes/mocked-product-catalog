@@ -1,0 +1,114 @@
+{
+  "id": "field-notes-rinse-free-dry-shampoo",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Field Notes Rinse Free Dry Shampoo 150 mL (5.1 fl oz), Oil-Absorbing Spray for Fresh Roots Between Washes, Cream and Gold Aerosol Can",
+    "pt-BR": "Shampoo a Seco Field Notes Rinse Free 150 mL, Spray que Absorve a Oleosidade e Refresca as Raízes entre Lavagens, Lata Aerossol Creme e Dourada"
+  },
+  "description": {
+    "en": "A dry shampoo spray that absorbs oil and refreshes the roots between washes. Cream aerosol can with a gold cap.",
+    "pt-BR": "Shampoo a seco em spray que absorve a oleosidade e refresca as raízes entre as lavagens. Lata aerossol creme com tampa dourada."
+  },
+  "price": {
+    "BRL": 99,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "dry shampoo",
+      "spray",
+      "refresh"
+    ],
+    "pt-BR": [
+      "shampoo a seco",
+      "spray",
+      "refrescante"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-060",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 99,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "cream and gold dry shampoo can",
+            "pt-BR": "Lata creme e dourada de shampoo a seco"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes cream and gold dry shampoo can on a soft beige surface in warm light",
+            "pt-BR": "Lata creme e dourada de shampoo a seco Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the sprayer and the gold neck of the can",
+            "pt-BR": "Detalhe do bico do spray e do gargalo dourado da lata"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Fine white powder spread on a surface beside the can",
+            "pt-BR": "Pó branco fino espalhado sobre uma superfície ao lado da lata"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

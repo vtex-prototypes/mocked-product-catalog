@@ -1,0 +1,114 @@
+{
+  "id": "petrichor-lab-soft-sole-foot-balm",
+  "brandId": "petrichor-lab",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Petrichor Lab Soft Sole Foot Balm 75 mL (2.5 fl oz), Rich Moisturizing Balm for Dry Feet, Powder Blue Squeeze Tube with Cream Cap",
+    "pt-BR": "Bálsamo para os Pés Petrichor Lab Soft Sole 75 mL, Hidratação Rica para Pés Ressecados, Bisnaga Azul-Claro com Tampa Creme"
+  },
+  "description": {
+    "en": "A rich foot balm for rough heels and dry soles. Powder blue tube with a cream cap, soft scent.",
+    "pt-BR": "Bálsamo rico para calcanhares ásperos e solas ressecadas. Bisnaga azul-claro com tampa creme e aroma suave."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "foot balm",
+      "foot care",
+      "dry skin"
+    ],
+    "pt-BR": [
+      "bálsamo para os pés",
+      "cuidado dos pés",
+      "pele seca"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "75-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "dry"
+    }
+  ],
+  "defaultVariantId": "75-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "75-ml",
+          "valueId": "75-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "75-ml",
+      "sku": "MCY-050",
+      "options": {
+        "volume": "75-ml"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "powder blue foot balm tube",
+            "pt-BR": "Bisnaga azul-claro de bálsamo para os pés"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "75-ml-white.png",
+            "#f5f5f5": "75-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab powder blue foot balm tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga azul-claro de bálsamo para os pés Petrichor Lab sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "75-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube open, with a swirl of balm at the nozzle",
+            "pt-BR": "A bisnaga aberta, com uma espiral de bálsamo no bico"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "75-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of white balm on a stone slab beside the tube",
+            "pt-BR": "Uma amostra de bálsamo branco sobre uma pedra ao lado da bisnaga"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "75-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

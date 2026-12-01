@@ -1,0 +1,186 @@
+{
+  "id": "casa-olmo-incense-sticks",
+  "brandId": "casa-olmo",
+  "categoryId": "beleza-casa",
+  "name": {
+    "en": "Casa Olmo Incense Sticks, 30 Sticks, Fig Grove or Orange Bark, Hand-Rolled Natural Incense in a Slim Cardboard Box with Cream Label",
+    "pt-BR": "Incenso em Varetas Casa Olmo, 30 Varetas, Bosque de Figo ou Casca de Laranja, Incenso Natural Enrolado à Mão em Caixa de Papelão Fina com Rótulo Creme"
+  },
+  "description": {
+    "en": "Hand-rolled natural incense sticks in a slim box. Fig Grove is green and leafy; Orange Bark is warm and citrusy.",
+    "pt-BR": "Varetas de incenso natural enroladas à mão, em caixa fina. O Bosque de Figo é verde e frondoso; a Casca de Laranja é quente e cítrica."
+  },
+  "price": {
+    "BRL": 95,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "incense",
+      "home fragrance",
+      "natural"
+    ],
+    "pt-BR": [
+      "incenso",
+      "aromatizador",
+      "natural"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "fragrance-family",
+      "valueId": "green"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "citrus"
+    }
+  ],
+  "defaultVariantId": "fig-grove",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "fig-grove",
+          "name": {
+            "en": "Fig Grove",
+            "pt-BR": "Bosque de Figo"
+          }
+        },
+        {
+          "id": "orange-bark",
+          "name": {
+            "en": "Orange Bark",
+            "pt-BR": "Casca de Laranja"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "fig-grove",
+      "sku": "MCY-094",
+      "options": {
+        "scent": "fig-grove"
+      },
+      "price": {
+        "BRL": 95,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Fig Grove slim incense box",
+            "pt-BR": "Caixa fina de incenso Bosque de Figo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "fig-grove-white.png",
+            "#f5f5f5": "fig-grove-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo Fig Grove slim incense box on a soft beige surface in warm light",
+            "pt-BR": "Caixa fina de incenso Casa Olmo Bosque de Figo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "fig-grove-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Fig Grove box open, showing the incense sticks inside",
+            "pt-BR": "A caixa Bosque de Figo aberta, mostrando as varetas de incenso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "fig-grove-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A bundle of Fig Grove incense sticks beside the box",
+            "pt-BR": "Um feixe de varetas de incenso Bosque de Figo ao lado da caixa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "fig-grove-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "orange-bark",
+      "sku": "MCY-095",
+      "options": {
+        "scent": "orange-bark"
+      },
+      "price": {
+        "BRL": 95,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Orange Bark slim incense box",
+            "pt-BR": "Caixa fina de incenso Casca de Laranja"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "orange-bark-white.png",
+            "#f5f5f5": "orange-bark-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo Orange Bark slim incense box on a soft beige surface in warm light",
+            "pt-BR": "Caixa fina de incenso Casa Olmo Casca de Laranja sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "orange-bark-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Orange Bark box open, showing the incense sticks inside",
+            "pt-BR": "A caixa Casca de Laranja aberta, mostrando as varetas de incenso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "orange-bark-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A bundle of Orange Bark incense sticks beside the box",
+            "pt-BR": "Um feixe de varetas de incenso Casca de Laranja ao lado da caixa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "orange-bark-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "tender-hours-milk-petal-lip-mask",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Tender Hours Milk Petal Lip Mask 10 g (0.4 oz), Overnight Lip Mask with a Soft Rose Finish, Lilac Glass Pot with Pink Lid",
+    "pt-BR": "Máscara para Lábios Tender Hours Milk Petal 10 g, Uso Noturno com Acabamento Rosado, Pote de Vidro Lilás com Tampa Rosa"
+  },
+  "description": {
+    "en": "A creamy lip mask to wear overnight, with a soft rose tint. Lilac glass pot with a pink lid.",
+    "pt-BR": "Máscara labial cremosa para usar à noite, com leve cor rosada. Pote de vidro lilás com tampa rosa."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 18
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "lip mask",
+      "overnight",
+      "lip care"
+    ],
+    "pt-BR": [
+      "máscara labial",
+      "noturno",
+      "cuidado labial"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "10-g"
+    }
+  ],
+  "defaultVariantId": "10-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "10-g",
+          "valueId": "10-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "10-g",
+      "sku": "MCY-034",
+      "options": {
+        "weight": "10-g"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 18
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "lilac glass lip mask pot",
+            "pt-BR": "Pote de vidro lilás de máscara labial"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "10-g-white.png",
+            "#f5f5f5": "10-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours lilac glass lip mask pot on a soft beige surface in warm light",
+            "pt-BR": "Pote de vidro lilás de máscara labial Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "10-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open pot of glossy pink lip mask",
+            "pt-BR": "O pote aberto com a máscara labial rosada e brilhante"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "10-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of the pink mask beside the pot",
+            "pt-BR": "Uma amostra da máscara rosada ao lado do pote"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "10-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

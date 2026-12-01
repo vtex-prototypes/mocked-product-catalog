@@ -1,0 +1,116 @@
+{
+  "id": "tender-hours-clear-set-brow-gel",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Tender Hours Clear Set Brow Gel 5 mL, Transparent Hold Gel for Brushed-Up Natural Brows, Slim Glass Tube with Gold Cap and Spoolie",
+    "pt-BR": "Gel Fixador de Sobrancelhas Tender Hours Clear Set 5 mL, Fixação Transparente para um Efeito Natural e Penteado, Tubo de Vidro Fino com Tampa Dourada e Escovinha"
+  },
+  "description": {
+    "en": "A clear gel that keeps brows in place with a natural finish. Slim glass tube with a gold cap and a small spoolie.",
+    "pt-BR": "Gel transparente que mantém as sobrancelhas no lugar com acabamento natural. Tubo de vidro fino com tampa dourada e escovinha."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "brow gel",
+      "clear",
+      "hold",
+      "spoolie"
+    ],
+    "pt-BR": [
+      "gel de sobrancelhas",
+      "transparente",
+      "fixação",
+      "escovinha"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "5-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "natural"
+    }
+  ],
+  "defaultVariantId": "5-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "5-ml",
+          "valueId": "5-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "5-ml",
+      "sku": "MCY-083",
+      "options": {
+        "volume": "5-ml"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "slim glass brow gel tube with a gold cap",
+            "pt-BR": "Tubo fino de vidro de gel de sobrancelhas com tampa dourada"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "5-ml-white.png",
+            "#f5f5f5": "5-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours slim glass brow gel tube with a gold cap on a soft beige surface in warm light",
+            "pt-BR": "Tubo fino de vidro de gel de sobrancelhas com tampa dourada Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "5-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The spoolie lifted from the tube, with clear gel on it",
+            "pt-BR": "A escovinha retirada do tubo, com gel transparente"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "5-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the brush bristles coated in clear gel",
+            "pt-BR": "Detalhe das cerdas da escova cobertas de gel transparente"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "5-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

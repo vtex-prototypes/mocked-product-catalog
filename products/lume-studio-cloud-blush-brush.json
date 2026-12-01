@@ -1,0 +1,116 @@
+{
+  "id": "lume-studio-cloud-blush-brush",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-acessorios",
+  "name": {
+    "en": "Lume Studio Cloud Blush Brush, Soft Domed Synthetic Bristles for Blush and Bronzer, Cream Handle with Paper Band, Single Brush",
+    "pt-BR": "Pincel para Blush Lume Studio Cloud, Cerdas Sintéticas Macias em Formato de Domo para Blush e Bronzer, Cabo Creme com Cinta de Papel, Unidade"
+  },
+  "description": {
+    "en": "A soft domed brush for blush and bronzer. The synthetic bristles pick up and release color evenly. Cream handle.",
+    "pt-BR": "Pincel macio em formato de domo, para blush e bronzer. As cerdas sintéticas pegam e liberam a cor de modo uniforme. Cabo creme."
+  },
+  "price": {
+    "BRL": 139,
+    "USD": 28
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "blush brush",
+      "makeup brush",
+      "synthetic bristles"
+    ],
+    "pt-BR": [
+      "pincel de blush",
+      "pincel de maquiagem",
+      "cerdas sintéticas"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "material",
+      "valueId": "synthetic-fiber"
+    }
+  ],
+  "defaultVariantId": "1-piece",
+  "options": [
+    {
+      "id": "pack",
+      "name": {
+        "en": "Pack",
+        "pt-BR": "Embalagem"
+      },
+      "values": [
+        {
+          "id": "1-piece",
+          "name": {
+            "en": "1 piece",
+            "pt-BR": "1 unidade"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "1-piece",
+      "sku": "MCY-098",
+      "options": {
+        "pack": "1-piece"
+      },
+      "price": {
+        "BRL": 139,
+        "USD": 28
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "blush brush with a cream handle",
+            "pt-BR": "Pincel de blush com cabo creme"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "1-piece-white.png",
+            "#f5f5f5": "1-piece-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio blush brush with a cream handle on a soft beige surface in warm light",
+            "pt-BR": "Pincel de blush com cabo creme Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "1-piece-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the soft domed brush head",
+            "pt-BR": "Detalhe da cabeça macia e arredondada do pincel"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-piece-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The brush resting beside its cream box",
+            "pt-BR": "O pincel apoiado ao lado da caixa creme"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-piece-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

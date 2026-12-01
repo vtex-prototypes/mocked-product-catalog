@@ -1,0 +1,116 @@
+{
+  "id": "maison-vesper-night-line-mascara",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Maison Vesper Night Line Mascara 9 mL, Volumizing and Lengthening Black Mascara, Smudge-Resistant Formula, Matte Black Tube with Silver Band",
+    "pt-BR": "Máscara de Cílios Maison Vesper Night Line 9 mL, Volume e Alongamento em Preto Intenso, Fórmula Resistente a Borrões, Tubo Preto Fosco com Faixa Prateada"
+  },
+  "description": {
+    "en": "A black mascara that lengthens and builds volume without clumping. Matte black tube with a silver band and a curved brush.",
+    "pt-BR": "Máscara de cílios preta que alonga e dá volume sem embolar. Tubo preto fosco com faixa prateada e escova curva."
+  },
+  "price": {
+    "BRL": 119,
+    "USD": 26
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "mascara",
+      "volume",
+      "lengthening",
+      "black"
+    ],
+    "pt-BR": [
+      "máscara de cílios",
+      "volume",
+      "alongamento",
+      "preta"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "9-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "matte"
+    }
+  ],
+  "defaultVariantId": "9-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "9-ml",
+          "valueId": "9-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "9-ml",
+      "sku": "MCY-078",
+      "options": {
+        "volume": "9-ml"
+      },
+      "price": {
+        "BRL": 119,
+        "USD": 26
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "matte black mascara tube",
+            "pt-BR": "Tubo preto fosco de máscara de cílios"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "9-ml-white.png",
+            "#f5f5f5": "9-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper matte black mascara tube on a soft beige surface in warm light",
+            "pt-BR": "Tubo preto fosco de máscara de cílios Maison Vesper sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "9-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The mascara wand out of the tube, with the tube label beside it",
+            "pt-BR": "A escova da máscara fora do tubo, com o rótulo do tubo ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "9-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the brush and a black swipe of mascara",
+            "pt-BR": "Detalhe da escova e de uma amostra preta da máscara"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "9-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

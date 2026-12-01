@@ -1,0 +1,110 @@
+{
+  "id": "field-notes-poppy-seed-body-polish",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Field Notes Poppy Seed Body Polish 150 mL (5.1 fl oz), Smoothing Scrub with Poppy Seed in a Pink Squeeze Tube with Flip Cap",
+    "pt-BR": "Esfoliante Corporal em Creme Field Notes Poppy Seed 150 mL, Esfoliação Suave com Sementes de Papoula, Bisnaga Rosa com Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A creamy body polish with poppy seeds that smooths the skin as you rinse. Pink squeeze tube with a flip cap.",
+    "pt-BR": "Esfoliante cremoso com sementes de papoula que alisa a pele no enxágue. Bisnaga rosa com tampa flip-top."
+  },
+  "price": {
+    "BRL": 129,
+    "USD": 26
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "body polish",
+      "scrub",
+      "poppy seed"
+    ],
+    "pt-BR": [
+      "esfoliante corporal",
+      "papoula",
+      "esfoliação"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-052",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 129,
+        "USD": 26
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "pink body polish tube",
+            "pt-BR": "Bisnaga rosa de esfoliante corporal"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes pink body polish tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga rosa de esfoliante corporal Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube open, with seeded polish at the nozzle",
+            "pt-BR": "A bisnaga aberta, com o esfoliante com sementes no bico"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A textured swipe of polish with poppy seeds",
+            "pt-BR": "Uma amostra texturizada de esfoliante com sementes de papoula"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

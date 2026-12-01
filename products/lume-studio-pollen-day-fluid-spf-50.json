@@ -1,0 +1,120 @@
+{
+  "id": "lume-studio-pollen-day-fluid-spf-50",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Pollen Day Fluid SPF 50 50 mL (1.7 fl oz), Lightweight Daily Facial Sunscreen with Invisible Finish, Cream Bottle with Yellow Flip Cap",
+    "pt-BR": "Protetor Solar Facial Lume Studio Pollen Day Fluid FPS 50 50 mL, Fluido Leve para Uso Diário com Toque Seco, Frasco Creme com Tampa Flip-Top Amarela"
+  },
+  "description": {
+    "en": "A light daily sunscreen fluid, SPF 50, with a dry, invisible finish. Pairs with makeup. Cream bottle with a yellow flip cap.",
+    "pt-BR": "Fluido leve de protetor solar diário, FPS 50, de toque seco e invisível. Combina com maquiagem. Frasco creme com tampa flip-top amarela."
+  },
+  "price": {
+    "BRL": 149,
+    "USD": 30
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "sunscreen",
+      "spf 50",
+      "daily",
+      "fluid"
+    ],
+    "pt-BR": [
+      "protetor solar",
+      "fps 50",
+      "diário",
+      "fluido"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "spf",
+      "valueId": "spf-50"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "50-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "50-ml",
+          "valueId": "50-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "50-ml",
+      "sku": "MCY-029",
+      "options": {
+        "volume": "50-ml"
+      },
+      "price": {
+        "BRL": 149,
+        "USD": 30
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "cream sunscreen bottle with a yellow cap",
+            "pt-BR": "Frasco creme de protetor solar com tampa amarela"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "50-ml-white.png",
+            "#f5f5f5": "50-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio cream sunscreen bottle with a yellow cap on a soft beige surface in warm light",
+            "pt-BR": "Frasco creme de protetor solar com tampa amarela Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "50-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the yellow cap and the nozzle",
+            "pt-BR": "Detalhe da tampa amarela e do bico"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of white fluid beside the bottle",
+            "pt-BR": "Uma amostra de fluido branco ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

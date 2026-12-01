@@ -1,0 +1,116 @@
+{
+  "id": "tender-hours-dew-silk-face-mist",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Tender Hours Dew Silk Face Mist 100 mL (3.4 fl oz), Hydrating Rose-Tinted Facial Spray for a Dewy Finish, Fine Mist Sprayer in a Slim Pink Glass Bottle",
+    "pt-BR": "Bruma Facial Tender Hours Dew Silk 100 mL, Spray Hidratante para um Acabamento Luminoso, Névoa Fina em Frasco de Vidro Rosado Slim"
+  },
+  "description": {
+    "en": "A fine mist that adds a fresh, dewy look over or under makeup. Slim pink glass bottle with a cap that clicks shut.",
+    "pt-BR": "Névoa fina que dá viço à pele antes ou depois da maquiagem. Frasco de vidro rosado e slim, com tampa que encaixa com um clique."
+  },
+  "price": {
+    "BRL": 109,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "face mist",
+      "hydrating",
+      "dewy",
+      "spray"
+    ],
+    "pt-BR": [
+      "bruma facial",
+      "hidratante",
+      "viço",
+      "spray"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "100-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "100-ml",
+          "valueId": "100-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "100-ml",
+      "sku": "MCY-016",
+      "options": {
+        "volume": "100-ml"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "slim pink face mist bottle",
+            "pt-BR": "Frasco rosado slim de bruma facial"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "100-ml-white.png",
+            "#f5f5f5": "100-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours slim pink face mist bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco rosado slim de bruma facial Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "100-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle with its sprayer and cap beside it",
+            "pt-BR": "O frasco com o spray e a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the pink glass and label",
+            "pt-BR": "Detalhe do vidro rosado e do rótulo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

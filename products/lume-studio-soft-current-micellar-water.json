@@ -1,0 +1,114 @@
+{
+  "id": "lume-studio-soft-current-micellar-water",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Soft Current Micellar Water 200 mL (6.8 fl oz), Gentle No-Rinse Makeup Remover and Face Cleanser, Clear Seafoam Bottle with Flip Cap",
+    "pt-BR": "Água Micelar Lume Studio Soft Current 200 mL, Demaquilante e Limpador Facial Suave sem Enxágue, Frasco Transparente Verde-Água com Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A light micellar water that lifts makeup and the day's residue in a few swipes. No rinse needed; it leaves the skin fresh.",
+    "pt-BR": "Água micelar leve que remove a maquiagem e os resíduos do dia em poucas passadas. Não precisa enxaguar e deixa a pele fresca."
+  },
+  "price": {
+    "BRL": 79,
+    "USD": 18
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "micellar water",
+      "makeup remover",
+      "cleanser"
+    ],
+    "pt-BR": [
+      "água micelar",
+      "demaquilante",
+      "limpeza facial"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "200-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "200-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "200-ml",
+          "valueId": "200-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "200-ml",
+      "sku": "MCY-012",
+      "options": {
+        "volume": "200-ml"
+      },
+      "price": {
+        "BRL": 79,
+        "USD": 18
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "seafoam micellar water bottle",
+            "pt-BR": "Frasco verde-água de água micelar"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "200-ml-white.png",
+            "#f5f5f5": "200-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio seafoam micellar water bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco verde-água de água micelar Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "200-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle with its flip cap open",
+            "pt-BR": "O frasco com a tampa flip-top aberta"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the bottle label with tiny water droplets",
+            "pt-BR": "Detalhe do rótulo do frasco com pequenas gotas de água"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}
