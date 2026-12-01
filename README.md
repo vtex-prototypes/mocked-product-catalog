@@ -145,6 +145,16 @@ Use any image model. This is the prompt that produced the current set. Replace t
 
 Add this sentence too, so the object does not come out as a copy of a famous model: "Use a generic design that does not resemble any specific brand's product; avoid signature shapes, trims and details of well-known models."
 
+#### With Figma
+
+If you can edit files in Figma, your agent can generate the image there, through the Figma MCP server's `generate_image`. Each call spends Figma AI credits from the file's plan.
+
+1. Pick a Design file you can edit to hold the images, or have the agent create one with `create_new_file`. Every image lands there as a new frame.
+2. Call `generate_image` with that file's key, the prompt above, and `width` and `height` of 1024.
+3. Download the full-size image from the `image.url` it returns and save it as `<slug>-white.png`. The model picks the closest size it supports, so resize it to exactly 1024×1024 when it differs.
+
+`generate_image` takes text only: you cannot attach a reference photo. When you are promoting a draft or working from someone's photo, describe the object in the prompt instead: its shape and proportions, the material and color of each part, the color of what is inside, the finish. Put the result next to the reference and regenerate it when a shopper would not take them for the same product.
+
 Rules the image has to meet:
 
 | Rule | Checked by |
