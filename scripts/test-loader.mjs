@@ -175,3 +175,26 @@ test("an override of unitId reaches the variants, and a variant can be sold diff
   assert.equal(p.variants.find((v) => v.id === other.id).unit.id, "bucket");
   assert.equal(p.unit.name["pt-BR"].other, "latas");
 });
+
+test("every photo says what it shows and how it is styled, and the first is a clean product", async () => {
+  const { products } = await load();
+  for (const p of products) for (const v of p.variants) {
+    assert.deepEqual([v.images[0].shows, v.images[0].styling], ["product", "clean"], `${p.id}/${v.id}`);
+    for (const img of v.images) {
+      assert.ok(["product", "detail", "application"].includes(img.shows), `${p.id}/${v.id}`);
+      assert.ok(["clean", "styled"].includes(img.styling), `${p.id}/${v.id}`);
+      const keys = Object.keys(img.src);
+      if (img.styling === "styled") assert.deepEqual(keys, ["original"]);
+      else assert.deepEqual(keys, ["#ffffff", "#f5f5f5"]);
+    }
+  }
+});
+
+test("a styled photo gets an absolute URL too", async () => {
+  const styled = structuredClone(source);
+  const v = styled.products[0].variants[0];
+  v.images.push({ alt: { en: "x", "pt-BR": "x" }, shows: "product", styling: "styled", width: 960, height: 1180, src: { original: "images/x/a-styled.webp" } });
+  routes.set(`${BASE}styled/catalog.json`, JSON.stringify(styled));
+  const { products } = await loadCatalog({ base: `${BASE}styled/` });
+  assert.equal(products[0].variants[0].images.at(-1).src.original, `${BASE}styled/images/x/a-styled.webp`);
+});

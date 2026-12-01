@@ -300,7 +300,7 @@ function validateVariants(id, p, dir) {
     }
     if (!AVAILABILITY.has(v.availability)) err(id, `${label} availability is invalid`);
     checkDeprecated(id, `${label} `, v.deprecated);
-    for (const file of validateGallery(id, label, v.images, dir)) listed.add(file);
+    for (const file of validateGallery(id, label, v.images, dir, p)) listed.add(file);
   }
   for (const v of p.variants) {
     const replacedBy = v?.deprecated?.replacedBy;
@@ -326,8 +326,18 @@ function validateVariants(id, p, dir) {
   return listed;
 }
 
-// Each photo is one object with alt text and both background files.
-function validateGallery(id, label, images, dir) {
+// Each photo is one object with alt text and two eixos: what it shows (product, detail, application)
+// and how it is styled (clean, or styled). A clean photo has both background files; a styled one is
+// a single WebP. The first photo of a variant is always the whole product, clean.
+const SHOWS = new Set(["product", "detail", "application"]);
+const STYLING = new Set(["clean", "styled"]);
+const STYLED_MIN = 512; // px, each side
+const STYLED_MAX = 2048;
+const STYLED_MAX_RATIO = 2; // long side / short side
+const shownBy = (file) => (/-application-white\.png$/.test(file) ? "application" : /-detail-white\.png$/.test(file) ? "detail" : "product");
+const styledJobs = []; // { label, path, width, height }
+
+function validateGallery(id, label, images, dir, p) {
   if (!Array.isArray(images) || images.length === 0) {
     err(id, `${label} needs at least one photo`);
     return [];
@@ -336,6 +346,15 @@ function validateGallery(id, label, images, dir) {
   images.forEach((img, i) => {
     const prefix = `${label} image ${i + 1}`;
     checkLocalized(id, `${prefix}.alt`, img?.alt, 3);
+    const styling = img?.styling ?? "clean";
+    if (!STYLING.has(styling)) return err(id, `${prefix} styling must be one of ${[...STYLING].join(", ")}`);
+    if (img?.shows !== undefined && !SHOWS.has(img.shows)) return err(id, `${prefix} shows must be one of ${[...SHOWS].join(", ")}`);
+    const shows = img?.shows ?? (styling === "clean" ? shownBy(img?.backgrounds?.["#ffffff"] ?? "") : undefined);
+    if (i === 0 && (styling !== "clean" || shows !== "product")) {
+      err(id, `${prefix} is the first photo of the variant, so it must be the whole product, clean (shows "product", styling "clean")`);
+    }
+    if (styling === "styled") return validateStyled(id, prefix, img, dir, p, files);
+    for (const key of ["file", "width", "height"]) if (img[key] !== undefined) err(id, `${prefix} has "${key}", which is only for styled photos`);
     const bgs = img?.backgrounds;
     if (!bgs || typeof bgs !== "object" || Array.isArray(bgs)) {
       err(id, `${prefix} needs a "backgrounds" object with #ffffff and #f5f5f5`);
@@ -360,6 +379,38 @@ function validateGallery(id, label, images, dir) {
     }
   });
   return files;
+}
+
+// A styled photo: art-directed, one WebP, kept at its own proportion. Only for a fictional brand.
+function validateStyled(id, prefix, img, dir, p, files) {
+  if (p.brandId === undefined) err(id, `${prefix} is styled, which is only for products with a brandId (the label shows the fictional brand)`);
+  if (img.shows === undefined) err(id, `${prefix} is styled, so it must say what it "shows" (product, detail or application)`);
+  if (img.backgrounds !== undefined) err(id, `${prefix} is styled: drop "backgrounds". It is one WebP, with no white or #f5f5f5 version`);
+  if (typeof img.file !== "string" || !/^[a-z0-9-]+-styled\.webp$/.test(img.file)) return err(id, `${prefix} "file" must be a WebP named <slug>-styled.webp`);
+  for (const key of ["width", "height"]) {
+    if (!Number.isInteger(img[key])) err(id, `${prefix} "${key}" must be the file's size in pixels`);
+  }
+  files.push(img.file);
+  const path = join(dir, img.file);
+  if (!existsSync(path)) return err(id, `missing file images/${id}/${img.file}`);
+  styledJobs.push({ label: `${id}/${img.file}`, path, width: img.width, height: img.height });
+}
+
+// Size and shape of a styled WebP. Its content (brand name only, no real brand) is a human check.
+async function validateStyledImage({ path, width, height }) {
+  let meta;
+  try {
+    meta = await sharp(path).metadata();
+  } catch (e) {
+    return [`not a readable WebP (${e.message})`];
+  }
+  const problems = [];
+  if (meta.format !== "webp") problems.push(`must be a WebP, got ${meta.format}`);
+  if (meta.width !== width || meta.height !== height) problems.push(`"width" and "height" say ${width}x${height} but the file is ${meta.width}x${meta.height}`);
+  const short = Math.min(meta.width, meta.height), long = Math.max(meta.width, meta.height);
+  if (short < STYLED_MIN || long > STYLED_MAX) problems.push(`each side must be ${STYLED_MIN} to ${STYLED_MAX} px, got ${meta.width}x${meta.height}`);
+  if (long / short > STYLED_MAX_RATIO) problems.push(`the proportion can be at most ${STYLED_MAX_RATIO}:1, got ${meta.width}x${meta.height}`);
+  return problems;
 }
 
 // Pixel check of one PNG: size and the edge ring. Runs after the sync checks.
@@ -528,6 +579,11 @@ console.log(mode.full ? `validate: full pass (${mode.reason})` : `validate: ${se
 const results = await pool(selected, cpus().length, validateImage);
 selected.forEach((job, i) => {
   for (const msg of [].concat(results[i])) err(job.label, msg);
+});
+
+const styledResults = await pool(styledJobs, cpus().length, validateStyledImage);
+styledJobs.forEach((job, i) => {
+  for (const msg of styledResults[i]) err(job.label, msg);
 });
 
 for (const w of warnings) console.warn(`warn  ${w}`);

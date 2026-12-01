@@ -28,7 +28,7 @@ for (const folder of readdirSync(ROOT)) {
     if (file.endsWith(".png")) all.push(join(dir, file));
   }
   for (const file of readdirSync(dir)) {
-    if (!file.endsWith(".webp")) continue;
+    if (!file.endsWith(".webp") || file.endsWith("-styled.webp")) continue; // a styled photo is the WebP itself, with no PNG
     if (!existsSync(join(dir, file.replace(/\.webp$/, ".png")))) {
       unlinkSync(join(dir, file));
       console.log(`removed images/${folder}/${file} (no PNG source)`);
