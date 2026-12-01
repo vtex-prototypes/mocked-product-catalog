@@ -213,7 +213,7 @@ A clean photo is the isolated cutout every product has. A **styled** photo is ar
 | Rule | Clean | Styled |
 |---|---|---|
 | Allowed on | every product | products with a `brandId` only |
-| Files | `<slug>-white.png`, `<slug>-gray.png`, WebPs | `<slug>-styled.webp` only; no PNG, no `#f5f5f5` twin |
+| Files | `<slug>-white.png`, `<slug>-gray.png`, WebPs | one `<slug>-styled.webp` per photo; no PNG, no `#f5f5f5` twin |
 | Size | 1024×1024 | its own proportion, up to 2:1; each side 512 to 2048 px; `width` and `height` in the JSON must match the file |
 | Background, shadow | flat white (or `#f5f5f5`), no shadow | free |
 | Text and label | none | only the fictional brand's name from `brands.json`, on the product |
@@ -221,6 +221,8 @@ A clean photo is the isolated cutout every product has. A **styled** photo is ar
 | `shows` | optional, defaults to `product` (a `-application-white.png` or `-detail-white.png` file defaults to that) | required |
 
 `npm run validate` checks the file name, the WebP, the size and proportion, the `brandId` and the first photo of each variant. That the label shows only the fictional brand is a human check, in the PR template. Export the WebP from the original; keep the original proportion instead of cropping to a square.
+
+A variant can have as many styled photos as it needs, a main one that `shows` the product and any number of `detail` or `application` ones. Each is its own object in `images`, with its own slug (`mulberry-styled.webp`, `mulberry-texture-styled.webp`, `mulberry-hand-styled.webp`), after the clean `images[0]`.
 
 ## Add an extra image or a variant
 
