@@ -1,0 +1,114 @@
+{
+  "id": "lume-studio-apricot-bath-oil",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Lume Studio Apricot Bath Oil 100 mL (3.4 fl oz), Silky Bath and Body Oil with an Apricot Scent, Teardrop Amber Glass Bottle with Cream Cap",
+    "pt-BR": "Óleo de Banho Lume Studio Apricot 100 mL, Óleo Sedoso para Banho e Corpo com Aroma de Damasco, Frasco de Vidro Âmbar em Formato de Gota com Tampa Creme"
+  },
+  "description": {
+    "en": "A silky oil to add to the bath or to smooth on damp skin. Apricot scent, in a teardrop-shaped glass bottle.",
+    "pt-BR": "Óleo sedoso para o banho ou para aplicar na pele ainda úmida. Aroma de damasco, em frasco de vidro no formato de gota."
+  },
+  "price": {
+    "BRL": 169,
+    "USD": 34
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "bath oil",
+      "body oil",
+      "apricot"
+    ],
+    "pt-BR": [
+      "óleo de banho",
+      "óleo corporal",
+      "damasco"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "100-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "100-ml",
+          "valueId": "100-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "100-ml",
+      "sku": "MCY-048",
+      "options": {
+        "volume": "100-ml"
+      },
+      "price": {
+        "BRL": 169,
+        "USD": 34
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "teardrop glass bath oil bottle",
+            "pt-BR": "Frasco de vidro em formato de gota de óleo de banho"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "100-ml-white.png",
+            "#f5f5f5": "100-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio teardrop glass bath oil bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro em formato de gota de óleo de banho Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "100-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open bottle with its cream cap beside it",
+            "pt-BR": "O frasco aberto com a tampa creme ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Golden oil pouring into a small ceramic dish",
+            "pt-BR": "Óleo dourado sendo despejado num pratinho de cerâmica"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

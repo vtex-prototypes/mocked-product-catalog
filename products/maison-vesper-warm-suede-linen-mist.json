@@ -1,0 +1,114 @@
+{
+  "id": "maison-vesper-warm-suede-linen-mist",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-casa",
+  "name": {
+    "en": "Maison Vesper Warm Suede Linen Mist 100 mL (3.4 fl oz), Fabric and Pillow Spray with a Soft Suede Scent, Amber Glass Bottle with Burgundy Cap",
+    "pt-BR": "Bruma para Tecidos e Travesseiros Maison Vesper Warm Suede 100 mL, Aroma Suave de Camurça, Frasco de Vidro Âmbar com Tampa Bordô"
+  },
+  "description": {
+    "en": "A linen mist with a warm suede scent, for sheets, pillows and curtains. Amber glass bottle with a burgundy cap.",
+    "pt-BR": "Bruma para lençóis, travesseiros e cortinas com aroma quente de camurça. Frasco de vidro âmbar com tampa bordô."
+  },
+  "price": {
+    "BRL": 169,
+    "USD": 34
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "linen mist",
+      "pillow spray",
+      "suede"
+    ],
+    "pt-BR": [
+      "bruma para tecidos",
+      "spray para travesseiros",
+      "camurça"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "amber"
+    }
+  ],
+  "defaultVariantId": "100-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "100-ml",
+          "valueId": "100-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "100-ml",
+      "sku": "MCY-096",
+      "options": {
+        "volume": "100-ml"
+      },
+      "price": {
+        "BRL": 169,
+        "USD": 34
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "amber glass linen mist bottle",
+            "pt-BR": "Frasco de vidro âmbar de bruma para tecidos"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "100-ml-white.png",
+            "#f5f5f5": "100-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper amber glass linen mist bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro âmbar de bruma para tecidos Maison Vesper sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "100-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle with its sprayer and burgundy cap beside it",
+            "pt-BR": "O frasco com o spray e a tampa bordô ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the cream label on the amber glass",
+            "pt-BR": "Detalhe do rótulo creme no vidro âmbar"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

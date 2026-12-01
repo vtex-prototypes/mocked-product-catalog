@@ -1,0 +1,190 @@
+{
+  "id": "lume-studio-glass-lip-oil",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Lume Studio Glass Lip Oil 6 mL, Nourishing High-Shine Lip Gloss Oil in Honey or Cherry, Non-Sticky Tinted Finish with Wand Applicator",
+    "pt-BR": "Lip Oil Lume Studio Glass 6 mL, Óleo Labial com Brilho Intenso em Mel ou Cereja, Acabamento com Cor sem Pegajosidade, Aplicador de Haste"
+  },
+  "description": {
+    "en": "A high-shine lip oil that feels light, not sticky. Honey is a clear golden tint; Cherry is a glossy red. Wand applicator.",
+    "pt-BR": "Óleo labial de alto brilho, leve e sem toque pegajoso. O Mel é um dourado translúcido; a Cereja é um vermelho brilhante. Aplicador de haste."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "lip oil",
+      "gloss",
+      "high shine",
+      "tinted"
+    ],
+    "pt-BR": [
+      "lip oil",
+      "gloss",
+      "alto brilho",
+      "com cor"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "6-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "glossy"
+    }
+  ],
+  "defaultVariantId": "honey",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "honey",
+          "name": {
+            "en": "Honey",
+            "pt-BR": "Mel"
+          },
+          "hex": "#E2B04A"
+        },
+        {
+          "id": "cherry",
+          "name": {
+            "en": "Cherry",
+            "pt-BR": "Cereja"
+          },
+          "hex": "#A01E2A"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "honey",
+      "sku": "MCY-070",
+      "options": {
+        "shade": "honey"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Honey lip oil bottle with a wand applicator",
+            "pt-BR": "Frasco de lip oil com aplicador de haste Mel"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "honey-white.png",
+            "#f5f5f5": "honey-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Honey lip oil bottle with a wand applicator on a soft beige surface in warm light",
+            "pt-BR": "Frasco de lip oil com aplicador de haste Lume Studio Mel sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "honey-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Honey lip oil open, with its wand applicator and a swipe of color",
+            "pt-BR": "O lip oil Mel aberto, com o aplicador de haste e uma amostra da cor"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "honey-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A glossy pool of Honey lip oil on the surface",
+            "pt-BR": "Uma poça brilhante do lip oil Mel sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "honey-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "cherry",
+      "sku": "MCY-071",
+      "options": {
+        "shade": "cherry"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 22
+      },
+      "availability": "out_of_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Cherry lip oil bottle with a wand applicator",
+            "pt-BR": "Frasco de lip oil com aplicador de haste Cereja"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "cherry-white.png",
+            "#f5f5f5": "cherry-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Cherry lip oil bottle with a wand applicator on a soft beige surface in warm light",
+            "pt-BR": "Frasco de lip oil com aplicador de haste Lume Studio Cereja sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "cherry-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Cherry lip oil open, with its wand applicator and a swipe of color",
+            "pt-BR": "O lip oil Cereja aberto, com o aplicador de haste e uma amostra da cor"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "cherry-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A glossy pool of Cherry lip oil on the surface",
+            "pt-BR": "Uma poça brilhante do lip oil Cereja sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "cherry-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

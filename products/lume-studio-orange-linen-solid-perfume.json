@@ -1,0 +1,116 @@
+{
+  "id": "lume-studio-orange-linen-solid-perfume",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-fragrancias",
+  "name": {
+    "en": "Lume Studio Orange Linen Solid Perfume 8 g, Portable Balm Fragrance in a Brushed Gold Compact, Citrus and Clean Linen Scent for Pulse Points",
+    "pt-BR": "Perfume Sólido Lume Studio Orange Linen 8 g, Fragrância em Bálsamo na Caixinha Dourada Escovada, Aroma Cítrico de Linho Limpo para Pontos de Pulso"
+  },
+  "description": {
+    "en": "A solid perfume that melts on contact with skin. Bright orange peel over clean linen, in a compact small enough for any bag.",
+    "pt-BR": "Perfume sólido que derrete em contato com a pele. Casca de laranja luminosa sobre linho limpo, numa caixinha que cabe em qualquer bolsa."
+  },
+  "price": {
+    "BRL": 169,
+    "USD": 34
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "solid perfume",
+      "travel",
+      "citrus",
+      "linen"
+    ],
+    "pt-BR": [
+      "perfume sólido",
+      "viagem",
+      "cítrico",
+      "linho"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "8-g"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "citrus"
+    }
+  ],
+  "defaultVariantId": "8-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "8-g",
+          "valueId": "8-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "8-g",
+      "sku": "MCY-010",
+      "options": {
+        "weight": "8-g"
+      },
+      "price": {
+        "BRL": 169,
+        "USD": 34
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "solid perfume compact",
+            "pt-BR": "Perfume sólido em caixinha"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "8-g-white.png",
+            "#f5f5f5": "8-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio solid perfume compact on a soft beige surface in warm light",
+            "pt-BR": "Perfume sólido em caixinha Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "8-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The compact open, showing the balm inside",
+            "pt-BR": "A caixinha aberta, mostrando o bálsamo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "8-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A fingertip pressing into the balm",
+            "pt-BR": "A ponta do dedo pressionando o bálsamo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "8-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

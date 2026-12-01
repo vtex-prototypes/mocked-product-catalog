@@ -1,0 +1,116 @@
+{
+  "id": "field-notes-stone-scalp-massager",
+  "brandId": "field-notes",
+  "categoryId": "beleza-acessorios",
+  "name": {
+    "en": "Field Notes Stone Scalp Massager, Soft Silicone Bristles for Shampoo Time and Daily Scalp Massage, Mushroom-Shaped Handle in Stone Beige",
+    "pt-BR": "Massageador para o Couro Cabeludo Field Notes Stone, Cerdas Macias de Silicone para a Hora do Shampoo e Massagem Diária, Cabo em Formato de Cogumelo na Cor Bege-Pedra"
+  },
+  "description": {
+    "en": "A silicone scalp massager for use in the shower or on dry hair. Soft bristles and a rounded handle that fits the palm.",
+    "pt-BR": "Massageador de silicone para o couro cabeludo, para usar no banho ou nos fios secos. Cerdas macias e cabo arredondado que cabe na palma da mão."
+  },
+  "price": {
+    "BRL": 109,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "scalp massager",
+      "silicone",
+      "shower"
+    ],
+    "pt-BR": [
+      "massageador capilar",
+      "silicone",
+      "banho"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "material",
+      "valueId": "silicone"
+    }
+  ],
+  "defaultVariantId": "1-piece",
+  "options": [
+    {
+      "id": "pack",
+      "name": {
+        "en": "Pack",
+        "pt-BR": "Embalagem"
+      },
+      "values": [
+        {
+          "id": "1-piece",
+          "name": {
+            "en": "1 piece",
+            "pt-BR": "1 unidade"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "1-piece",
+      "sku": "MCY-100",
+      "options": {
+        "pack": "1-piece"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "stone beige silicone scalp massager",
+            "pt-BR": "Massageador de silicone bege-pedra para o couro cabeludo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "1-piece-white.png",
+            "#f5f5f5": "1-piece-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes stone beige silicone scalp massager on a soft beige surface in warm light",
+            "pt-BR": "Massageador de silicone bege-pedra para o couro cabeludo Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "1-piece-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the soft silicone bristles",
+            "pt-BR": "Detalhe das cerdas macias de silicone"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-piece-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The mushroom-shaped handle with the brand name",
+            "pt-BR": "O cabo em formato de cogumelo com o nome da marca"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-piece-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

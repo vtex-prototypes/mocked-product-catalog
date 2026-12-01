@@ -1,0 +1,110 @@
+{
+  "id": "lume-studio-soft-edge-makeup-sponge",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-acessorios",
+  "name": {
+    "en": "Lume Studio Soft Edge Makeup Sponge, Teardrop Blending Sponge for Foundation and Concealer, Soft Peach Foam, in a Clear Case",
+    "pt-BR": "Esponja de Maquiagem Lume Studio Soft Edge, Esponja em Formato de Gota para Base e Corretivo, Espuma Macia Cor de Pêssego, em Estojo Transparente"
+  },
+  "description": {
+    "en": "A teardrop sponge for blending foundation and concealer. The wide base covers the face; the pointed tip reaches the corners.",
+    "pt-BR": "Esponja em formato de gota para esfumar base e corretivo. A base larga cobre o rosto; a ponta alcança os cantos."
+  },
+  "price": {
+    "BRL": 59,
+    "USD": 12
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "makeup sponge",
+      "blending sponge",
+      "foundation"
+    ],
+    "pt-BR": [
+      "esponja de maquiagem",
+      "esfumar",
+      "base"
+    ]
+  },
+  "defaultVariantId": "1-piece",
+  "options": [
+    {
+      "id": "pack",
+      "name": {
+        "en": "Pack",
+        "pt-BR": "Embalagem"
+      },
+      "values": [
+        {
+          "id": "1-piece",
+          "name": {
+            "en": "1 piece",
+            "pt-BR": "1 unidade"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "1-piece",
+      "sku": "MCY-099",
+      "options": {
+        "pack": "1-piece"
+      },
+      "price": {
+        "BRL": 59,
+        "USD": 12
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "peach teardrop makeup sponge in a clear case",
+            "pt-BR": "Esponja de maquiagem pêssego em formato de gota em estojo transparente"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "1-piece-white.png",
+            "#f5f5f5": "1-piece-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio peach teardrop makeup sponge in a clear case on a soft beige surface in warm light",
+            "pt-BR": "Esponja de maquiagem pêssego em formato de gota em estojo transparente Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "1-piece-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the soft peach sponge texture",
+            "pt-BR": "Detalhe da textura macia da esponja cor de pêssego"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-piece-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The flat cut face of the sponge",
+            "pt-BR": "A face cortada e plana da esponja"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-piece-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

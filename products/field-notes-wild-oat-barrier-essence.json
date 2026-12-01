@@ -1,0 +1,120 @@
+{
+  "id": "field-notes-wild-oat-barrier-essence",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Field Notes Wild Oat Barrier Essence 100 mL (3.4 fl oz), Soothing Watery Essence with Oat for Dry and Sensitive Skin, Frosted Bottle with Olive Cap",
+    "pt-BR": "Essência Facial Field Notes Wild Oat Barrier 100 mL, Fórmula Aquosa Calmante com Aveia para Pele Seca e Sensível, Frasco Fosco com Tampa Verde-Oliva"
+  },
+  "description": {
+    "en": "A milky-clear essence with wild oat that adds comfort between toner and moisturizer. Fragrance-free feel, fast absorbing.",
+    "pt-BR": "Essência leitosa com aveia selvagem que traz conforto entre o tônico e o hidratante. Toque sem perfume, de absorção rápida."
+  },
+  "price": {
+    "BRL": 189,
+    "USD": 38
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "essence",
+      "oat",
+      "barrier",
+      "sensitive skin"
+    ],
+    "pt-BR": [
+      "essência",
+      "aveia",
+      "barreira",
+      "pele sensível"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "dry"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "sensitive"
+    }
+  ],
+  "defaultVariantId": "100-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "100-ml",
+          "valueId": "100-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "100-ml",
+      "sku": "MCY-018",
+      "options": {
+        "volume": "100-ml"
+      },
+      "price": {
+        "BRL": 189,
+        "USD": 38
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "frosted essence bottle with an olive cap",
+            "pt-BR": "Frasco fosco de essência com tampa verde-oliva"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "100-ml-white.png",
+            "#f5f5f5": "100-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes frosted essence bottle with an olive cap on a soft beige surface in warm light",
+            "pt-BR": "Frasco fosco de essência com tampa verde-oliva Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "100-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle lying open beside its olive cap",
+            "pt-BR": "O frasco deitado e aberto ao lado da tampa verde-oliva"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A spoonful of milky essence on a small ceramic dish",
+            "pt-BR": "Essência leitosa sobre um pratinho de cerâmica"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "100-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

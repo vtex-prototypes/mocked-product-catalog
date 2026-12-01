@@ -1,0 +1,194 @@
+{
+  "id": "maison-vesper-eye-shadow-duo",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Maison Vesper Eye Shadow Duo 3.6 g, Two-Tone Pressed Shimmer and Matte Palette in Iris Hour or Dawn Gold, Hinged Metal-Look Compact",
+    "pt-BR": "Paleta Dupla de Sombras Maison Vesper 3,6 g, Duo Prensado Matte e Cintilante em Hora Íris ou Ouro da Aurora, Compacto com Tampa de Dobradiça"
+  },
+  "description": {
+    "en": "A two-tone eyeshadow duo with a shimmer and a deeper shade for a quick eye look. Iris Hour is mauve; Dawn Gold is warm gold. Hinged compact.",
+    "pt-BR": "Duo de sombras com um tom cintilante e um mais profundo para um olhar rápido. A Hora Íris é malva; o Ouro da Aurora é dourado quente. Compacto com tampa de dobradiça."
+  },
+  "price": {
+    "BRL": 149,
+    "USD": 30
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "eyeshadow",
+      "duo",
+      "shimmer",
+      "palette"
+    ],
+    "pt-BR": [
+      "sombra",
+      "duo",
+      "cintilante",
+      "paleta"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "3-6-g"
+    },
+    {
+      "id": "finish",
+      "valueId": "shimmer"
+    },
+    {
+      "id": "finish",
+      "valueId": "matte"
+    }
+  ],
+  "defaultVariantId": "iris-hour",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "iris-hour",
+          "name": {
+            "en": "Iris Hour",
+            "pt-BR": "Hora Íris"
+          },
+          "hex": "#8E7A9E"
+        },
+        {
+          "id": "dawn-gold",
+          "name": {
+            "en": "Dawn Gold",
+            "pt-BR": "Ouro da Aurora"
+          },
+          "hex": "#C79F5B"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "iris-hour",
+      "sku": "MCY-081",
+      "options": {
+        "shade": "iris-hour"
+      },
+      "price": {
+        "BRL": 149,
+        "USD": 30
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Iris Hour two-tone eyeshadow compact",
+            "pt-BR": "Compacto de duo de sombras Hora Íris"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "iris-hour-white.png",
+            "#f5f5f5": "iris-hour-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper Iris Hour two-tone eyeshadow compact on a soft beige surface in warm light",
+            "pt-BR": "Compacto de duo de sombras Maison Vesper Hora Íris sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "iris-hour-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Iris Hour compact open, showing both pressed shades",
+            "pt-BR": "O compacto Hora Íris aberto, mostrando os dois tons prensados"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "iris-hour-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Crushed swatches of both Iris Hour shades on the surface",
+            "pt-BR": "Amostras esfareladas dos dois tons Hora Íris sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "iris-hour-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "dawn-gold",
+      "sku": "MCY-082",
+      "options": {
+        "shade": "dawn-gold"
+      },
+      "price": {
+        "BRL": 149,
+        "USD": 30
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Dawn Gold two-tone eyeshadow compact",
+            "pt-BR": "Compacto de duo de sombras Ouro da Aurora"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "dawn-gold-white.png",
+            "#f5f5f5": "dawn-gold-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper Dawn Gold two-tone eyeshadow compact on a soft beige surface in warm light",
+            "pt-BR": "Compacto de duo de sombras Maison Vesper Ouro da Aurora sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "dawn-gold-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Dawn Gold compact open, showing both pressed shades",
+            "pt-BR": "O compacto Ouro da Aurora aberto, mostrando os dois tons prensados"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "dawn-gold-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Crushed swatches of both Dawn Gold shades on the surface",
+            "pt-BR": "Amostras esfareladas dos dois tons Ouro da Aurora sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "dawn-gold-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

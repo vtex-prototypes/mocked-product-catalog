@@ -1,0 +1,122 @@
+{
+  "id": "tender-hours-blush-cloud-hair-mask",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Tender Hours Blush Cloud Hair Mask 200 mL (6.8 fl oz), Deep Conditioning Weekly Mask for Dry Hair, Pink Jar with Pearl Silver Lid",
+    "pt-BR": "Máscara Capilar Tender Hours Blush Cloud 200 mL, Tratamento Semanal de Nutrição para Cabelos Secos, Pote Rosa com Tampa Prata Perolada"
+  },
+  "description": {
+    "en": "A weekly hair mask with a thick, creamy texture for dry strands. Pink jar with a pearly silver lid.",
+    "pt-BR": "Máscara capilar semanal de textura espessa e cremosa para fios secos. Pote rosa com tampa prata perolada."
+  },
+  "price": {
+    "BRL": 159,
+    "USD": 32
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "hair mask",
+      "deep conditioning",
+      "weekly"
+    ],
+    "pt-BR": [
+      "máscara capilar",
+      "nutrição",
+      "semanal"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "200-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "wavy"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "curly"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "coily"
+    }
+  ],
+  "defaultVariantId": "200-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "200-ml",
+          "valueId": "200-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "200-ml",
+      "sku": "MCY-056",
+      "options": {
+        "volume": "200-ml"
+      },
+      "price": {
+        "BRL": 159,
+        "USD": 32
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "pink hair mask jar",
+            "pt-BR": "Pote rosa de máscara capilar"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "200-ml-white.png",
+            "#f5f5f5": "200-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours pink hair mask jar on a soft beige surface in warm light",
+            "pt-BR": "Pote rosa de máscara capilar Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "200-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open jar of pink creamy hair mask",
+            "pt-BR": "O pote aberto com a máscara capilar rosada e cremosa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the creamy texture inside the jar",
+            "pt-BR": "Detalhe da textura cremosa dentro do pote"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

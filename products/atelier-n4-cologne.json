@@ -1,0 +1,192 @@
+{
+  "id": "atelier-n4-cologne",
+  "brandId": "atelier-n4",
+  "categoryId": "beleza-fragrancias",
+  "name": {
+    "en": "Atelier N°4 Cologne 100 mL (3.4 fl oz), Salt Cedar or Vetiver Stone, Fresh Woody Day Fragrance in a Square Glass Bottle with Metal or Wood Cap",
+    "pt-BR": "Colônia Atelier N°4 100 mL, Cedro Salgado ou Vetiver, Fragrância Amadeirada e Fresca para o Dia, Frasco de Vidro com Tampa de Metal ou Madeira"
+  },
+  "description": {
+    "en": "A fresh cologne in a thick glass bottle. Salt Cedar pairs sea air with dry cedar; Vetiver Stone is earthy, green and mineral.",
+    "pt-BR": "Colônia fresca em frasco de vidro espesso. O Cedro Salgado une brisa marinha e cedro seco; o Vetiver é terroso, verde e mineral."
+  },
+  "price": {
+    "BRL": 339,
+    "USD": 68
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "cologne",
+      "fragrance",
+      "cedar",
+      "vetiver"
+    ],
+    "pt-BR": [
+      "colônia",
+      "fragrância",
+      "cedro",
+      "vetiver"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "woody"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "salt-cedar",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "salt-cedar",
+          "name": {
+            "en": "Salt Cedar",
+            "pt-BR": "Cedro Salgado"
+          }
+        },
+        {
+          "id": "vetiver-stone",
+          "name": {
+            "en": "Vetiver Stone",
+            "pt-BR": "Vetiver"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "salt-cedar",
+      "sku": "MCY-008",
+      "options": {
+        "scent": "salt-cedar"
+      },
+      "price": {
+        "BRL": 339,
+        "USD": 68
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Salt Cedar cologne bottle",
+            "pt-BR": "Frasco de colônia Cedro Salgado"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "salt-cedar-white.png",
+            "#f5f5f5": "salt-cedar-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Salt Cedar cologne bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de colônia Atelier N°4 Cedro Salgado sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "salt-cedar-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Salt Cedar bottle open, with its cap beside it",
+            "pt-BR": "O frasco Cedro Salgado aberto, com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "salt-cedar-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Salt Cedar bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Cedro Salgado e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "salt-cedar-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "vetiver-stone",
+      "sku": "MCY-009",
+      "options": {
+        "scent": "vetiver-stone"
+      },
+      "price": {
+        "BRL": 339,
+        "USD": 68
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Vetiver Stone cologne bottle",
+            "pt-BR": "Frasco de colônia Vetiver"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "vetiver-stone-white.png",
+            "#f5f5f5": "vetiver-stone-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Vetiver Stone cologne bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de colônia Atelier N°4 Vetiver sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "vetiver-stone-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Vetiver Stone bottle open, with its cap beside it",
+            "pt-BR": "O frasco Vetiver aberto, com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "vetiver-stone-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Vetiver Stone bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Vetiver e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "vetiver-stone-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

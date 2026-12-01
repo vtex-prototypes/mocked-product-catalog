@@ -1,0 +1,118 @@
+{
+  "id": "field-notes-scalp-reset-scrub",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Field Notes Scalp Reset Scrub 150 g (5.3 oz), Exfoliating Scalp Scrub with Fine Sugar Granules, Sage Green Glass Jar with Matching Lid",
+    "pt-BR": "Esfoliante para o Couro Cabeludo Field Notes Scalp Reset 150 g, Grânulos Finos de Açúcar para a Limpeza Pré-Lavagem, Pote de Vidro Verde-Sálvia com Tampa"
+  },
+  "description": {
+    "en": "A pre-shampoo scrub with fine sugar granules that gives the scalp a deep clean. Sage green glass jar with a matching lid.",
+    "pt-BR": "Esfoliante pré-shampoo com grânulos finos de açúcar que dá uma limpeza profunda ao couro cabeludo. Pote de vidro verde-sálvia com tampa."
+  },
+  "price": {
+    "BRL": 139,
+    "USD": 28
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "scalp scrub",
+      "exfoliating",
+      "pre-shampoo"
+    ],
+    "pt-BR": [
+      "esfoliante capilar",
+      "couro cabeludo",
+      "pré-shampoo"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "150-g"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "150-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "150-g",
+          "valueId": "150-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-g",
+      "sku": "MCY-062",
+      "options": {
+        "weight": "150-g"
+      },
+      "price": {
+        "BRL": 139,
+        "USD": 28
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "sage green scalp scrub jar",
+            "pt-BR": "Pote verde-sálvia de esfoliante para o couro cabeludo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-g-white.png",
+            "#f5f5f5": "150-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes sage green scalp scrub jar on a soft beige surface in warm light",
+            "pt-BR": "Pote verde-sálvia de esfoliante para o couro cabeludo Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open jar with sugar-granule scrub inside",
+            "pt-BR": "O pote aberto com o esfoliante de grânulos de açúcar"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the sugar granules in the green paste",
+            "pt-BR": "Detalhe dos grânulos de açúcar na pasta esverdeada"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ],
+      "listPrice": {
+        "BRL": 159,
+        "USD": 32
+      }
+    }
+  ]
+}

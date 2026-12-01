@@ -1,0 +1,116 @@
+{
+  "id": "field-notes-plum-renewal-night-serum",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Field Notes Plum Renewal Night Serum 30 mL (1 fl oz), Overnight Smoothing Face Serum, Plum Glass Pump Bottle with Dark Cap",
+    "pt-BR": "Sérum Facial de Noite Field Notes Plum Renewal 30 mL, Textura Aveludada para Usar Antes de Dormir, Frasco de Vidro Ameixa com Bomba e Tampa Escura"
+  },
+  "description": {
+    "en": "A night serum with a silky, cushiony texture, for the last step before moisturizer. The pump doses it cleanly.",
+    "pt-BR": "Sérum de noite de textura sedosa e macia, para o último passo antes do hidratante. A bomba dosa sem sujeira."
+  },
+  "price": {
+    "BRL": 219,
+    "USD": 44
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "serum",
+      "night",
+      "plum",
+      "pump"
+    ],
+    "pt-BR": [
+      "sérum",
+      "noite",
+      "ameixa",
+      "bomba"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "30-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "30-ml",
+          "valueId": "30-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "30-ml",
+      "sku": "MCY-022",
+      "options": {
+        "volume": "30-ml"
+      },
+      "price": {
+        "BRL": 219,
+        "USD": 44
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "plum glass pump serum bottle",
+            "pt-BR": "Frasco de vidro ameixa com bomba de sérum"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "30-ml-white.png",
+            "#f5f5f5": "30-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes plum glass pump serum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro ameixa com bomba de sérum Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "30-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle with its pump and cap, in warm light",
+            "pt-BR": "O frasco com a bomba e a tampa, em luz quente"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of lilac serum beside the bottle",
+            "pt-BR": "Uma amostra de sérum lilás ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

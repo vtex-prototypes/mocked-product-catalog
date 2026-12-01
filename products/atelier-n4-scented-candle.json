@@ -1,0 +1,324 @@
+{
+  "id": "atelier-n4-scented-candle",
+  "brandId": "atelier-n4",
+  "categoryId": "beleza-casa",
+  "name": {
+    "en": "Atelier N°4 Scented Candle 220 g (7.8 oz), Amber Linen, Hinoki Steam, Night Cypress or Tea Smoke, Hand-Poured Wax with Cotton Wick in a Glass or Stoneware Vessel",
+    "pt-BR": "Vela Aromática Atelier N°4 220 g, Linho Âmbar, Vapor de Hinoki, Cipreste Noturno ou Fumaça de Chá, Cera Vertida à Mão com Pavio de Algodão em Vaso de Vidro ou Cerâmica"
+  },
+  "description": {
+    "en": "A hand-poured candle with a cotton wick and a paper label. Four scents, each in its own vessel color, for a slow evening at home.",
+    "pt-BR": "Vela vertida à mão, com pavio de algodão e rótulo de papel. Quatro aromas, cada um em um vaso de cor própria, para uma noite tranquila em casa."
+  },
+  "price": {
+    "BRL": 239,
+    "USD": 48
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "candle",
+      "home fragrance",
+      "soy wax",
+      "gift"
+    ],
+    "pt-BR": [
+      "vela",
+      "aromatizador",
+      "cera",
+      "presente"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "220-g"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "woody"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "amber"
+    }
+  ],
+  "defaultVariantId": "amber-linen",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "amber-linen",
+          "name": {
+            "en": "Amber Linen",
+            "pt-BR": "Linho Âmbar"
+          }
+        },
+        {
+          "id": "hinoki-steam",
+          "name": {
+            "en": "Hinoki Steam",
+            "pt-BR": "Vapor de Hinoki"
+          }
+        },
+        {
+          "id": "night-cypress",
+          "name": {
+            "en": "Night Cypress",
+            "pt-BR": "Cipreste Noturno"
+          }
+        },
+        {
+          "id": "tea-smoke",
+          "name": {
+            "en": "Tea Smoke",
+            "pt-BR": "Fumaça de Chá"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "amber-linen",
+      "sku": "MCY-086",
+      "options": {
+        "scent": "amber-linen"
+      },
+      "price": {
+        "BRL": 239,
+        "USD": 48
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Amber Linen scented candle in its vessel",
+            "pt-BR": "Vela aromática em seu vaso Linho Âmbar"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "amber-linen-white.png",
+            "#f5f5f5": "amber-linen-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Amber Linen scented candle in its vessel on a soft beige surface in warm light",
+            "pt-BR": "Vela aromática em seu vaso Atelier N°4 Linho Âmbar sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "amber-linen-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Amber Linen candle's wax top and cotton wick",
+            "pt-BR": "Detalhe da cera e do pavio de algodão da vela Linho Âmbar"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "amber-linen-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Amber Linen paper label on the vessel",
+            "pt-BR": "Detalhe do rótulo de papel da vela Linho Âmbar no vaso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "amber-linen-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "hinoki-steam",
+      "sku": "MCY-087",
+      "options": {
+        "scent": "hinoki-steam"
+      },
+      "price": {
+        "BRL": 239,
+        "USD": 48
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Hinoki Steam scented candle in its vessel",
+            "pt-BR": "Vela aromática em seu vaso Vapor de Hinoki"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "hinoki-steam-white.png",
+            "#f5f5f5": "hinoki-steam-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Hinoki Steam scented candle in its vessel on a soft beige surface in warm light",
+            "pt-BR": "Vela aromática em seu vaso Atelier N°4 Vapor de Hinoki sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "hinoki-steam-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Hinoki Steam candle's wax top and cotton wick",
+            "pt-BR": "Detalhe da cera e do pavio de algodão da vela Vapor de Hinoki"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "hinoki-steam-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Hinoki Steam paper label on the vessel",
+            "pt-BR": "Detalhe do rótulo de papel da vela Vapor de Hinoki no vaso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "hinoki-steam-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "night-cypress",
+      "sku": "MCY-088",
+      "options": {
+        "scent": "night-cypress"
+      },
+      "price": {
+        "BRL": 239,
+        "USD": 48
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Night Cypress scented candle in its vessel",
+            "pt-BR": "Vela aromática em seu vaso Cipreste Noturno"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "night-cypress-white.png",
+            "#f5f5f5": "night-cypress-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Night Cypress scented candle in its vessel on a soft beige surface in warm light",
+            "pt-BR": "Vela aromática em seu vaso Atelier N°4 Cipreste Noturno sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "night-cypress-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Night Cypress candle's wax top and cotton wick",
+            "pt-BR": "Detalhe da cera e do pavio de algodão da vela Cipreste Noturno"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "night-cypress-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Night Cypress paper label on the vessel",
+            "pt-BR": "Detalhe do rótulo de papel da vela Cipreste Noturno no vaso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "night-cypress-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "tea-smoke",
+      "sku": "MCY-089",
+      "options": {
+        "scent": "tea-smoke"
+      },
+      "price": {
+        "BRL": 239,
+        "USD": 48
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Tea Smoke scented candle in its vessel",
+            "pt-BR": "Vela aromática em seu vaso Fumaça de Chá"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "tea-smoke-white.png",
+            "#f5f5f5": "tea-smoke-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Tea Smoke scented candle in its vessel on a soft beige surface in warm light",
+            "pt-BR": "Vela aromática em seu vaso Atelier N°4 Fumaça de Chá sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "tea-smoke-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Tea Smoke candle's wax top and cotton wick",
+            "pt-BR": "Detalhe da cera e do pavio de algodão da vela Fumaça de Chá"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "tea-smoke-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Tea Smoke paper label on the vessel",
+            "pt-BR": "Detalhe do rótulo de papel da vela Fumaça de Chá no vaso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "tea-smoke-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

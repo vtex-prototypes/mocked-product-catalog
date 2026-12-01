@@ -1,0 +1,114 @@
+{
+  "id": "tender-hours-silk-end-hair-oil",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Tender Hours Silk End Hair Oil 50 mL (1.7 fl oz), Lightweight Finishing Oil for Smooth Ends and Shine, Blush Glass Pump Bottle with Cream Pump",
+    "pt-BR": "Óleo Capilar Tender Hours Silk End 50 mL, Finalizador Leve para Pontas Alinhadas e Brilho, Frasco de Vidro Rosado com Bomba Creme"
+  },
+  "description": {
+    "en": "A light finishing oil for the ends of the hair. One pump adds shine without weight. Blush glass bottle.",
+    "pt-BR": "Óleo finalizador leve para as pontas. Uma única dose da bomba dá brilho sem pesar. Frasco de vidro rosado."
+  },
+  "price": {
+    "BRL": 169,
+    "USD": 34
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "hair oil",
+      "finishing",
+      "shine"
+    ],
+    "pt-BR": [
+      "óleo capilar",
+      "finalizador",
+      "brilho"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "50-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "50-ml",
+          "valueId": "50-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "50-ml",
+      "sku": "MCY-058",
+      "options": {
+        "volume": "50-ml"
+      },
+      "price": {
+        "BRL": 169,
+        "USD": 34
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "blush glass hair oil pump bottle",
+            "pt-BR": "Frasco de vidro rosado com bomba de óleo capilar"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "50-ml-white.png",
+            "#f5f5f5": "50-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours blush glass hair oil pump bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro rosado com bomba de óleo capilar Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "50-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the cream pump and the pink glass bottle",
+            "pt-BR": "Detalhe da bomba creme e do frasco de vidro rosado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A drop of oil on a tile beside the bottle label",
+            "pt-BR": "Uma gota de óleo sobre um azulejo ao lado do rótulo do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

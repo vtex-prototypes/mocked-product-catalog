@@ -1,0 +1,122 @@
+{
+  "id": "lume-studio-light-hold-curl-cream",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Lume Studio Light Hold Curl Cream 150 mL (5.1 fl oz), Soft-Hold Styling Cream for Defined Waves and Curls, Cream Tube with Brown Flip Cap",
+    "pt-BR": "Creme para Cachos Lume Studio Light Hold 150 mL, Fixação Leve para Ondas e Cachos Definidos, Bisnaga Creme com Tampa Flip-Top Marrom"
+  },
+  "description": {
+    "en": "A soft-hold cream that defines waves and curls without crunch. Cream tube with a brown flip cap.",
+    "pt-BR": "Creme de fixação leve que define ondas e cachos sem deixar os fios duros. Bisnaga creme com tampa flip-top marrom."
+  },
+  "price": {
+    "BRL": 115,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "curl cream",
+      "styling",
+      "soft hold"
+    ],
+    "pt-BR": [
+      "creme para cachos",
+      "modelagem",
+      "fixação leve"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "wavy"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "curly"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "coily"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-063",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 115,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "cream curl cream tube with a brown cap",
+            "pt-BR": "Bisnaga creme de creme para cachos com tampa marrom"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio cream curl cream tube with a brown cap on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga creme de creme para cachos com tampa marrom Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube lying beside its brown flip cap",
+            "pt-BR": "A bisnaga deitada ao lado da tampa flip-top marrom"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of thick curl cream next to the tube",
+            "pt-BR": "Uma amostra do creme espesso ao lado da bisnaga"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

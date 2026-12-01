@@ -1,0 +1,114 @@
+{
+  "id": "field-notes-salt-orchard-body-scrub",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Field Notes Salt Orchard Body Scrub 200 g (7.1 oz), Exfoliating Sea Salt Scrub with a Light Fruity Scent, Frosted Blue Glass Jar with White Lid",
+    "pt-BR": "Esfoliante Corporal Field Notes Salt Orchard 200 g, Esfoliação com Sal Marinho e Aroma Frutado Leve, Pote de Vidro Fosco Azul com Tampa Branca"
+  },
+  "description": {
+    "en": "A salt scrub that smooths the skin in the shower. Light, fruity scent. Frosted blue glass jar with a white lid.",
+    "pt-BR": "Esfoliante de sal que alisa a pele no banho. Aroma frutado e leve. Pote de vidro fosco azul com tampa branca."
+  },
+  "price": {
+    "BRL": 149,
+    "USD": 30
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "body scrub",
+      "salt",
+      "exfoliating"
+    ],
+    "pt-BR": [
+      "esfoliante corporal",
+      "sal",
+      "esfoliação"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "200-g"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "200-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "200-g",
+          "valueId": "200-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "200-g",
+      "sku": "MCY-043",
+      "options": {
+        "weight": "200-g"
+      },
+      "price": {
+        "BRL": 149,
+        "USD": 30
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "frosted blue glass body scrub jar",
+            "pt-BR": "Pote de vidro fosco azul de esfoliante corporal"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "200-g-white.png",
+            "#f5f5f5": "200-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes frosted blue glass body scrub jar on a soft beige surface in warm light",
+            "pt-BR": "Pote de vidro fosco azul de esfoliante corporal Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "200-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open jar of coarse salt scrub",
+            "pt-BR": "O pote aberto com o esfoliante de sal grosso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A closer look at the salt grains inside the jar",
+            "pt-BR": "Detalhe dos grãos de sal dentro do pote"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "petrichor-lab-cedar-mineral-deodorant",
+  "brandId": "petrichor-lab",
+  "categoryId": "beleza-cuidados-corporais",
+  "name": {
+    "en": "Petrichor Lab Cedar Mineral Deodorant 50 g (1.8 oz), Solid Twist-Up Stick with a Cedar Scent, Aluminum-Free Daily Deodorant in Taupe",
+    "pt-BR": "Desodorante em Bastão Petrichor Lab Cedar Mineral 50 g, Aroma de Cedro, Fórmula sem Alumínio para Uso Diário, Embalagem Cinza-Acastanhado"
+  },
+  "description": {
+    "en": "A solid deodorant stick with a gentle cedar scent and no aluminum. Twist-up taupe case that slides on dry.",
+    "pt-BR": "Desodorante em bastão com aroma suave de cedro, sem alumínio. Embalagem cinza-acastanhada com rosca, que desliza seca."
+  },
+  "price": {
+    "BRL": 85,
+    "USD": 18
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "deodorant",
+      "aluminum-free",
+      "cedar",
+      "stick"
+    ],
+    "pt-BR": [
+      "desodorante",
+      "sem alumínio",
+      "cedro",
+      "bastão"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "50-g"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "woody"
+    }
+  ],
+  "defaultVariantId": "50-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "50-g",
+          "valueId": "50-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "50-g",
+      "sku": "MCY-051",
+      "options": {
+        "weight": "50-g"
+      },
+      "price": {
+        "BRL": 85,
+        "USD": 18
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "taupe twist-up deodorant stick",
+            "pt-BR": "Bastão cinza-acastanhado de desodorante"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "50-g-white.png",
+            "#f5f5f5": "50-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Petrichor Lab taupe twist-up deodorant stick on a soft beige surface in warm light",
+            "pt-BR": "Bastão cinza-acastanhado de desodorante Petrichor Lab sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "50-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The stick with its cap off, showing the pale deodorant",
+            "pt-BR": "O bastão sem a tampa, mostrando o desodorante claro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the twist dial and the open stick",
+            "pt-BR": "Detalhe da rosca de giro e do bastão aberto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

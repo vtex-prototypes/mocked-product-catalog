@@ -1,0 +1,118 @@
+{
+  "id": "tender-hours-pear-silk-conditioner",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Tender Hours Pear Silk Conditioner 200 mL (6.8 fl oz), Softening Daily Conditioner with a Light Pear Scent, Sage Green Squeeze Tube Standing on Its Cap",
+    "pt-BR": "Condicionador Tender Hours Pear Silk 200 mL, Suavidade para o Uso Diário com Aroma Leve de Pera, Bisnaga Verde-Sálvia com Tampa de Apoio"
+  },
+  "description": {
+    "en": "A daily conditioner that softens and detangles, with a light pear scent. Sage green squeeze tube that stands on its cap.",
+    "pt-BR": "Condicionador de uso diário que suaviza e facilita o pentear, com aroma leve de pera. Bisnaga verde-sálvia que fica em pé sobre a tampa."
+  },
+  "price": {
+    "BRL": 95,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "conditioner",
+      "daily",
+      "pear"
+    ],
+    "pt-BR": [
+      "condicionador",
+      "uso diário",
+      "pera"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "200-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "200-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "200-ml",
+          "valueId": "200-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "200-ml",
+      "sku": "MCY-055",
+      "options": {
+        "volume": "200-ml"
+      },
+      "price": {
+        "BRL": 95,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "sage green conditioner tube",
+            "pt-BR": "Bisnaga verde-sálvia de condicionador"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "200-ml-white.png",
+            "#f5f5f5": "200-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours sage green conditioner tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga verde-sálvia de condicionador Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "200-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube open, with a white wave of conditioner coming out",
+            "pt-BR": "A bisnaga aberta, com uma onda de condicionador branco saindo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swirl of conditioner beside the cap",
+            "pt-BR": "Uma espiral de condicionador ao lado da tampa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "200-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "field-notes-shade-mineral-spf-30",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Field Notes Shade Mineral SPF 30 50 mL (1.7 fl oz), Tinted Mineral Face Sunscreen with a Sheer Skin-Tone Finish, Terracotta Tube with Ribbed Cap",
+    "pt-BR": "Protetor Solar Facial Mineral com Cor Field Notes Shade FPS 30 50 mL, Acabamento Natural, Bisnaga Terracota com Tampa Canelada"
+  },
+  "description": {
+    "en": "A tinted mineral sunscreen, SPF 30, that evens skin tone with a sheer finish. Terracotta tube with a ribbed cap.",
+    "pt-BR": "Protetor solar mineral com cor, FPS 30, que uniformiza o tom da pele com acabamento natural. Bisnaga terracota com tampa canelada."
+  },
+  "price": {
+    "BRL": 159,
+    "USD": 32
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "sunscreen",
+      "mineral",
+      "tinted",
+      "spf 30"
+    ],
+    "pt-BR": [
+      "protetor solar",
+      "mineral",
+      "com cor",
+      "fps 30"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "spf",
+      "valueId": "spf-30"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "50-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "50-ml",
+          "valueId": "50-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "50-ml",
+      "sku": "MCY-030",
+      "options": {
+        "volume": "50-ml"
+      },
+      "price": {
+        "BRL": 159,
+        "USD": 32
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "terracotta tinted sunscreen tube",
+            "pt-BR": "Bisnaga terracota de protetor solar com cor"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "50-ml-white.png",
+            "#f5f5f5": "50-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes terracotta tinted sunscreen tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga terracota de protetor solar com cor Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "50-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube open, with a drop of tinted lotion at the nozzle",
+            "pt-BR": "A bisnaga aberta, com uma gota de loção com cor no bico"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of tinted cream beside two tubes",
+            "pt-BR": "Uma amostra de creme com cor ao lado de duas bisnagas"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

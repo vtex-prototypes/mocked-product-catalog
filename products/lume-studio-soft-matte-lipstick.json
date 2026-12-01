@@ -1,0 +1,190 @@
+{
+  "id": "lume-studio-soft-matte-lipstick",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Lume Studio Soft Matte Lipstick 3.5 g, Creamy Weightless Color in Brick or Sand, Comfortable Matte Finish in a Metal-Trim Bullet Case",
+    "pt-BR": "Batom Matte Lume Studio Soft Matte 3,5 g, Cor Cremosa e Leve em Tijolo ou Areia, Acabamento Matte Confortável em Case com Detalhe Metálico"
+  },
+  "description": {
+    "en": "A creamy matte lipstick with comfortable wear. Brick is a warm terracotta; Sand is a soft nude. Metal-trim bullet case.",
+    "pt-BR": "Batom matte cremoso e confortável. O Tijolo é um terracota quente; a Areia é um nude suave. Case com detalhe metálico."
+  },
+  "price": {
+    "BRL": 109,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "lipstick",
+      "matte",
+      "nude",
+      "terracotta"
+    ],
+    "pt-BR": [
+      "batom",
+      "matte",
+      "nude",
+      "terracota"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "3-5-g"
+    },
+    {
+      "id": "finish",
+      "valueId": "matte"
+    }
+  ],
+  "defaultVariantId": "brick",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "brick",
+          "name": {
+            "en": "Brick",
+            "pt-BR": "Tijolo"
+          },
+          "hex": "#A5432F"
+        },
+        {
+          "id": "sand",
+          "name": {
+            "en": "Sand",
+            "pt-BR": "Areia"
+          },
+          "hex": "#D9A58A"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "brick",
+      "sku": "MCY-068",
+      "options": {
+        "shade": "brick"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Brick lipstick bullet case",
+            "pt-BR": "Case de batom Tijolo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "brick-white.png",
+            "#f5f5f5": "brick-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Brick lipstick bullet case on a soft beige surface in warm light",
+            "pt-BR": "Case de batom Lume Studio Tijolo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "brick-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Brick lipstick raised from its case with the cap beside it",
+            "pt-BR": "O batom Tijolo aberto, com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "brick-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A matte swipe of Brick next to the lipstick",
+            "pt-BR": "Uma amostra matte da cor Tijolo ao lado do batom"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "brick-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "sand",
+      "sku": "MCY-069",
+      "options": {
+        "shade": "sand"
+      },
+      "price": {
+        "BRL": 109,
+        "USD": 24
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Sand lipstick bullet case",
+            "pt-BR": "Case de batom Areia"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "sand-white.png",
+            "#f5f5f5": "sand-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Sand lipstick bullet case on a soft beige surface in warm light",
+            "pt-BR": "Case de batom Lume Studio Areia sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "sand-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Sand lipstick raised from its case with the cap beside it",
+            "pt-BR": "O batom Areia aberto, com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "sand-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A matte swipe of Sand next to the lipstick",
+            "pt-BR": "Uma amostra matte da cor Areia ao lado do batom"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "sand-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

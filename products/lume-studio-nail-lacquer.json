@@ -1,0 +1,190 @@
+{
+  "id": "lume-studio-nail-lacquer",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Lume Studio Nail Lacquer 10 mL (0.3 fl oz), High-Shine Glossy Nail Polish in Bare Peach or Dark Plum, Square Glass Bottle with Wide Brush",
+    "pt-BR": "Esmalte Lume Studio 10 mL, Alto Brilho em Pêssego Nude ou Ameixa Escura, Frasco de Vidro Quadrado com Pincel Largo"
+  },
+  "description": {
+    "en": "A high-shine nail lacquer with a wide brush for an even coat. Bare Peach is a soft nude; Dark Plum is deep and glossy.",
+    "pt-BR": "Esmalte de alto brilho com pincel largo para uma aplicação uniforme. O Pêssego Nude é um nude suave; a Ameixa Escura é profunda e brilhante."
+  },
+  "price": {
+    "BRL": 69,
+    "USD": 16
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "nail polish",
+      "lacquer",
+      "glossy",
+      "plum"
+    ],
+    "pt-BR": [
+      "esmalte",
+      "laca",
+      "brilho",
+      "ameixa"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "10-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "glossy"
+    }
+  ],
+  "defaultVariantId": "bare-peach",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "bare-peach",
+          "name": {
+            "en": "Bare Peach",
+            "pt-BR": "Pêssego Nude"
+          },
+          "hex": "#F2B7A0"
+        },
+        {
+          "id": "dark-plum",
+          "name": {
+            "en": "Dark Plum",
+            "pt-BR": "Ameixa Escura"
+          },
+          "hex": "#5A1330"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "bare-peach",
+      "sku": "MCY-084",
+      "options": {
+        "shade": "bare-peach"
+      },
+      "price": {
+        "BRL": 69,
+        "USD": 16
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Bare Peach square glass nail lacquer bottle",
+            "pt-BR": "Frasco quadrado de vidro de esmalte Pêssego Nude"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "bare-peach-white.png",
+            "#f5f5f5": "bare-peach-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Bare Peach square glass nail lacquer bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco quadrado de vidro de esmalte Lume Studio Pêssego Nude sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "bare-peach-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Bare Peach brush dipping into the open bottle",
+            "pt-BR": "O pincel mergulhando no frasco Pêssego Nude aberto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "bare-peach-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A glossy swipe of Bare Peach lacquer beside the bottle",
+            "pt-BR": "Uma amostra brilhante do esmalte Pêssego Nude ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "bare-peach-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "dark-plum",
+      "sku": "MCY-085",
+      "options": {
+        "shade": "dark-plum"
+      },
+      "price": {
+        "BRL": 69,
+        "USD": 16
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Dark Plum square glass nail lacquer bottle",
+            "pt-BR": "Frasco quadrado de vidro de esmalte Ameixa Escura"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "dark-plum-white.png",
+            "#f5f5f5": "dark-plum-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio Dark Plum square glass nail lacquer bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco quadrado de vidro de esmalte Lume Studio Ameixa Escura sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "dark-plum-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Dark Plum brush dipping into the open bottle",
+            "pt-BR": "O pincel mergulhando no frasco Ameixa Escura aberto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "dark-plum-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A glossy swipe of Dark Plum lacquer beside the bottle",
+            "pt-BR": "Uma amostra brilhante do esmalte Ameixa Escura ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "dark-plum-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

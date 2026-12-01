@@ -1,0 +1,124 @@
+{
+  "id": "lume-studio-oat-cloud-cleanser",
+  "brandId": "lume-studio",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Lume Studio Oat Cloud Cleanser 150 mL (5.1 fl oz), Creamy Daily Face Wash with Oat, Soft Cushiony Lather, Fragrance-Light Tube with Flip Cap",
+    "pt-BR": "Sabonete Facial Cremoso Lume Studio Oat Cloud 150 mL, Limpeza Diária com Aveia, Espuma Macia, Aroma Suave, Bisnaga com Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A creamy daily cleanser with oat that lathers softly and rinses clean. Leaves the skin feeling comfortable, never tight.",
+    "pt-BR": "Sabonete facial cremoso com aveia, de espuma macia e enxágue fácil. Deixa a pele confortável, sem sensação de repuxar."
+  },
+  "price": {
+    "BRL": 99,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "cleanser",
+      "face wash",
+      "oat",
+      "daily"
+    ],
+    "pt-BR": [
+      "limpador facial",
+      "sabonete facial",
+      "aveia",
+      "diário"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "150-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "normal"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "dry"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "sensitive"
+    }
+  ],
+  "defaultVariantId": "150-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "150-ml",
+          "valueId": "150-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "150-ml",
+      "sku": "MCY-011",
+      "options": {
+        "volume": "150-ml"
+      },
+      "price": {
+        "BRL": 99,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "beige cleanser tube",
+            "pt-BR": "Bisnaga bege de limpador facial"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "150-ml-white.png",
+            "#f5f5f5": "150-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Lume Studio beige cleanser tube on a soft beige surface in warm light",
+            "pt-BR": "Bisnaga bege de limpador facial Lume Studio sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "150-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The tube standing open with the flip cap beside it",
+            "pt-BR": "A bisnaga aberta, com a tampa flip-top ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swirl of creamy cleanser next to the tube",
+            "pt-BR": "Um fio de limpador cremoso ao lado da bisnaga"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "150-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

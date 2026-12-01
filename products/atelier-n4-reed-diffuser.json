@@ -1,0 +1,190 @@
+{
+  "id": "atelier-n4-reed-diffuser",
+  "brandId": "atelier-n4",
+  "categoryId": "beleza-casa",
+  "name": {
+    "en": "Atelier N°4 Reed Diffuser 100 mL (3.4 fl oz), Salt Linen or Warm Oak, Long-Lasting Room Fragrance with Rattan Reeds in a Frosted or Amber Glass Bottle",
+    "pt-BR": "Difusor de Varetas Atelier N°4 100 mL, Linho Salgado ou Carvalho Quente, Aroma Duradouro para Ambientes com Varetas de Ratã em Frasco de Vidro Fosco ou Âmbar"
+  },
+  "description": {
+    "en": "A reed diffuser that scents a room for weeks without a flame. Salt Linen is fresh and airy; Warm Oak is dark and woody.",
+    "pt-BR": "Difusor de varetas que perfuma o ambiente por semanas, sem chama. O Linho Salgado é fresco e leve; o Carvalho Quente é escuro e amadeirado."
+  },
+  "price": {
+    "BRL": 279,
+    "USD": 56
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "reed diffuser",
+      "home fragrance",
+      "rattan"
+    ],
+    "pt-BR": [
+      "difusor de varetas",
+      "aromatizador",
+      "ratã"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "woody"
+    }
+  ],
+  "defaultVariantId": "salt-linen",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "salt-linen",
+          "name": {
+            "en": "Salt Linen",
+            "pt-BR": "Linho Salgado"
+          }
+        },
+        {
+          "id": "warm-oak",
+          "name": {
+            "en": "Warm Oak",
+            "pt-BR": "Carvalho Quente"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "salt-linen",
+      "sku": "MCY-090",
+      "options": {
+        "scent": "salt-linen"
+      },
+      "price": {
+        "BRL": 279,
+        "USD": 56
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Salt Linen reed diffuser with reeds",
+            "pt-BR": "Difusor de varetas com as varetas Linho Salgado"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "salt-linen-white.png",
+            "#f5f5f5": "salt-linen-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Salt Linen reed diffuser with reeds on a soft beige surface in warm light",
+            "pt-BR": "Difusor de varetas com as varetas Atelier N°4 Linho Salgado sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "salt-linen-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Salt Linen bottle neck with the reeds in it",
+            "pt-BR": "Detalhe do gargalo do frasco Linho Salgado com as varetas"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "salt-linen-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Salt Linen bottle label and the glass",
+            "pt-BR": "Detalhe do rótulo do frasco Linho Salgado e do vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "salt-linen-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "warm-oak",
+      "sku": "MCY-091",
+      "options": {
+        "scent": "warm-oak"
+      },
+      "price": {
+        "BRL": 279,
+        "USD": 56
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Warm Oak reed diffuser with reeds",
+            "pt-BR": "Difusor de varetas com as varetas Carvalho Quente"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "warm-oak-white.png",
+            "#f5f5f5": "warm-oak-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Atelier N°4 Warm Oak reed diffuser with reeds on a soft beige surface in warm light",
+            "pt-BR": "Difusor de varetas com as varetas Atelier N°4 Carvalho Quente sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "warm-oak-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Warm Oak bottle neck with the reeds in it",
+            "pt-BR": "Detalhe do gargalo do frasco Carvalho Quente com as varetas"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "warm-oak-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Warm Oak bottle label and the glass",
+            "pt-BR": "Detalhe do rótulo do frasco Carvalho Quente e do vidro"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "warm-oak-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

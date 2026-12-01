@@ -1,0 +1,196 @@
+{
+  "id": "tender-hours-hair-mist",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-fragrancias",
+  "name": {
+    "en": "Tender Hours Perfumed Hair Mist 100 mL (3.4 fl oz), Pear Veil or Silk Peony, Lightweight Everyday Scent for Hair, Frosted Glass Bottle with Fine Mist Sprayer",
+    "pt-BR": "Bruma Perfumada para Cabelos Tender Hours 100 mL, Pera ou Peônia, Perfume Leve para Usar no Dia a Dia, Frasco de Vidro Fosco com Spray de Névoa Fina"
+  },
+  "description": {
+    "en": "A light hair mist that leaves a soft scent without weighing hair down. Pear Veil is juicy and green; Silk Peony is rosy and powdery.",
+    "pt-BR": "Bruma leve que perfuma os fios sem pesar. A Pera é suculenta e verde; a Peônia é rosada e aveludada."
+  },
+  "price": {
+    "BRL": 129,
+    "USD": 28
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "hair mist",
+      "hair fragrance",
+      "pear",
+      "peony"
+    ],
+    "pt-BR": [
+      "bruma capilar",
+      "perfume para cabelos",
+      "pera",
+      "peônia"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "100-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "floral"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    }
+  ],
+  "defaultVariantId": "pear-veil",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "pear-veil",
+          "name": {
+            "en": "Pear Veil",
+            "pt-BR": "Pera"
+          }
+        },
+        {
+          "id": "silk-peony",
+          "name": {
+            "en": "Silk Peony",
+            "pt-BR": "Peônia"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "pear-veil",
+      "sku": "MCY-006",
+      "options": {
+        "scent": "pear-veil"
+      },
+      "price": {
+        "BRL": 129,
+        "USD": 28
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Pear Veil hair mist bottle",
+            "pt-BR": "Frasco de bruma capilar Pera"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "pear-veil-white.png",
+            "#f5f5f5": "pear-veil-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours Pear Veil hair mist bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de bruma capilar Tender Hours Pera sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "pear-veil-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Pear Veil bottle with its sprayer and cap",
+            "pt-BR": "Detalhe do frasco Pera com spray e tampa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "pear-veil-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Detail of the Pear Veil bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Pera e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "pear-veil-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "silk-peony",
+      "sku": "MCY-007",
+      "options": {
+        "scent": "silk-peony"
+      },
+      "price": {
+        "BRL": 129,
+        "USD": 28
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Silk Peony hair mist bottle",
+            "pt-BR": "Frasco de bruma capilar Peônia"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "silk-peony-white.png",
+            "#f5f5f5": "silk-peony-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours Silk Peony hair mist bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de bruma capilar Tender Hours Peônia sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "silk-peony-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Silk Peony bottle with its sprayer and cap",
+            "pt-BR": "Detalhe do frasco Peônia com spray e tampa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "silk-peony-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Detail of the Silk Peony bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Peônia e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "silk-peony-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

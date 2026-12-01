@@ -1,0 +1,118 @@
+{
+  "id": "tender-hours-pear-silk-shampoo",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Tender Hours Pear Silk Shampoo 250 mL (8.5 fl oz), Gentle Daily Shampoo with a Light Pear Scent for All Hair Types, Sage Green Bottle with Flip Cap",
+    "pt-BR": "Shampoo Tender Hours Pear Silk 250 mL, Uso Diário com Aroma Leve de Pera para Todos os Tipos de Cabelo, Frasco Verde-Sálvia com Tampa Flip-Top"
+  },
+  "description": {
+    "en": "A gentle daily shampoo with a light pear scent. Sage green bottle with a flip cap that opens with one hand.",
+    "pt-BR": "Shampoo suave de uso diário com aroma leve de pera. Frasco verde-sálvia com tampa flip-top que abre com uma só mão."
+  },
+  "price": {
+    "BRL": 95,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "shampoo",
+      "daily",
+      "pear"
+    ],
+    "pt-BR": [
+      "shampoo",
+      "uso diário",
+      "pera"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "250-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "all"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "fresh"
+    }
+  ],
+  "defaultVariantId": "250-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "250-ml",
+          "valueId": "250-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "250-ml",
+      "sku": "MCY-054",
+      "options": {
+        "volume": "250-ml"
+      },
+      "price": {
+        "BRL": 95,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "sage green shampoo bottle",
+            "pt-BR": "Frasco verde-sálvia de shampoo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "250-ml-white.png",
+            "#f5f5f5": "250-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours sage green shampoo bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco verde-sálvia de shampoo Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "250-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The bottle with its flip cap open",
+            "pt-BR": "O frasco com a tampa flip-top aberta"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Clear shampoo pouring from the bottle",
+            "pt-BR": "Shampoo transparente escorrendo do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

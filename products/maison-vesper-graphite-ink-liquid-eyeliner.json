@@ -1,0 +1,114 @@
+{
+  "id": "maison-vesper-graphite-ink-liquid-eyeliner",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Maison Vesper Graphite Ink Liquid Eyeliner 2.5 mL, Precise Felt-Tip Pen in Deep Graphite Black, Smudge-Resistant, Slim Dark Metal Case",
+    "pt-BR": "Delineador Líquido Maison Vesper Graphite Ink 2,5 mL, Caneta de Ponta Fina em Preto Grafite Intenso, Resistente a Borrões, Case Metálico Escuro e Fino"
+  },
+  "description": {
+    "en": "A felt-tip liquid eyeliner for a crisp, precise line. Deep graphite black in a slim dark metal case.",
+    "pt-BR": "Delineador líquido com ponta de feltro, para um traço nítido e preciso. Preto grafite intenso em case metálico escuro e fino."
+  },
+  "price": {
+    "BRL": 95,
+    "USD": 22
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "liquid eyeliner",
+      "felt tip",
+      "graphite"
+    ],
+    "pt-BR": [
+      "delineador líquido",
+      "ponta de feltro",
+      "grafite"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "2-5-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "matte"
+    }
+  ],
+  "defaultVariantId": "2-5-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "2-5-ml",
+          "valueId": "2-5-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "2-5-ml",
+      "sku": "MCY-080",
+      "options": {
+        "volume": "2-5-ml"
+      },
+      "price": {
+        "BRL": 95,
+        "USD": 22
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "slim dark liquid eyeliner pen",
+            "pt-BR": "Caneta fina escura de delineador líquido"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "2-5-ml-white.png",
+            "#f5f5f5": "2-5-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper slim dark liquid eyeliner pen on a soft beige surface in warm light",
+            "pt-BR": "Caneta fina escura de delineador líquido Maison Vesper sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "2-5-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the felt tip beside its cap",
+            "pt-BR": "Detalhe da ponta de feltro ao lado da tampa"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "2-5-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A crisp black winged line drawn on the surface",
+            "pt-BR": "Um traço preto fino e nítido desenhado sobre a superfície"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "2-5-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

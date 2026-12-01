@@ -1,0 +1,120 @@
+{
+  "id": "casa-olmo-fig-milk-cleansing-balm",
+  "brandId": "casa-olmo",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Casa Olmo Fig Milk Cleansing Balm 90 g (3.2 oz), Melting Balm Makeup Remover and Face Cleanser, Sage Green Glass Jar with Cream Lid and Spatula",
+    "pt-BR": "Bálsamo de Limpeza Facial Casa Olmo Fig Milk 90 g, Demaquilante que Derrete na Pele, Pote de Vidro Verde-Sálvia com Tampa Creme"
+  },
+  "description": {
+    "en": "A balm that melts into an oil on contact with skin and lifts makeup and sunscreen. Rinse with water for a soft, milky finish.",
+    "pt-BR": "Bálsamo que vira óleo ao tocar a pele e remove maquiagem e protetor solar. Enxágue com água para um acabamento leitoso e macio."
+  },
+  "price": {
+    "BRL": 159,
+    "USD": 32
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "cleansing balm",
+      "makeup remover",
+      "fig",
+      "double cleanse"
+    ],
+    "pt-BR": [
+      "bálsamo de limpeza",
+      "demaquilante",
+      "figo",
+      "dupla limpeza"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "90-g"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "dry"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "normal"
+    }
+  ],
+  "defaultVariantId": "90-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "90-g",
+          "valueId": "90-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "90-g",
+      "sku": "MCY-015",
+      "options": {
+        "weight": "90-g"
+      },
+      "price": {
+        "BRL": 159,
+        "USD": 32
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "sage green cleansing balm jar",
+            "pt-BR": "Pote verde-sálvia de bálsamo de limpeza"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "90-g-white.png",
+            "#f5f5f5": "90-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Casa Olmo sage green cleansing balm jar on a soft beige surface in warm light",
+            "pt-BR": "Pote verde-sálvia de bálsamo de limpeza Casa Olmo sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "90-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open jar showing the pale, smooth balm",
+            "pt-BR": "O pote aberto mostrando o bálsamo claro e liso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "90-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A smear of balm beside the closed jar",
+            "pt-BR": "Uma amostra de bálsamo ao lado do pote fechado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "90-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

@@ -362,6 +362,13 @@
           "en": "Aluminized steel",
           "pt-BR": "Aço aluminizado"
         }
+      },
+      {
+        "id": "synthetic-fiber",
+        "name": {
+          "en": "Synthetic fiber",
+          "pt-BR": "Fibra sintética"
+        }
       }
     ]
   },
@@ -1074,6 +1081,461 @@
         "name": {
           "en": "Single lever, ceramic disc",
           "pt-BR": "Monocomando, disco cerâmico"
+        }
+      }
+    ]
+  },
+  {
+    "id": "volume",
+    "name": {
+      "en": "Volume",
+      "pt-BR": "Volume"
+    },
+    "values": [
+      {
+        "id": "2-5-ml",
+        "name": {
+          "en": "2.5 mL",
+          "pt-BR": "2,5 mL"
+        }
+      },
+      {
+        "id": "5-ml",
+        "name": {
+          "en": "5 mL",
+          "pt-BR": "5 mL"
+        }
+      },
+      {
+        "id": "6-ml",
+        "name": {
+          "en": "6 mL",
+          "pt-BR": "6 mL"
+        }
+      },
+      {
+        "id": "7-ml",
+        "name": {
+          "en": "7 mL",
+          "pt-BR": "7 mL"
+        }
+      },
+      {
+        "id": "9-ml",
+        "name": {
+          "en": "9 mL",
+          "pt-BR": "9 mL"
+        }
+      },
+      {
+        "id": "10-ml",
+        "name": {
+          "en": "10 mL (0.3 fl oz)",
+          "pt-BR": "10 mL"
+        }
+      },
+      {
+        "id": "15-ml",
+        "name": {
+          "en": "15 mL (0.5 fl oz)",
+          "pt-BR": "15 mL"
+        }
+      },
+      {
+        "id": "30-ml",
+        "name": {
+          "en": "30 mL (1 fl oz)",
+          "pt-BR": "30 mL"
+        }
+      },
+      {
+        "id": "50-ml",
+        "name": {
+          "en": "50 mL (1.7 fl oz)",
+          "pt-BR": "50 mL"
+        }
+      },
+      {
+        "id": "60-ml",
+        "name": {
+          "en": "60 mL (2 fl oz)",
+          "pt-BR": "60 mL"
+        }
+      },
+      {
+        "id": "75-ml",
+        "name": {
+          "en": "75 mL (2.5 fl oz)",
+          "pt-BR": "75 mL"
+        }
+      },
+      {
+        "id": "100-ml",
+        "name": {
+          "en": "100 mL (3.4 fl oz)",
+          "pt-BR": "100 mL"
+        }
+      },
+      {
+        "id": "150-ml",
+        "name": {
+          "en": "150 mL (5.1 fl oz)",
+          "pt-BR": "150 mL"
+        }
+      },
+      {
+        "id": "200-ml",
+        "name": {
+          "en": "200 mL (6.8 fl oz)",
+          "pt-BR": "200 mL"
+        }
+      },
+      {
+        "id": "250-ml",
+        "name": {
+          "en": "250 mL (8.5 fl oz)",
+          "pt-BR": "250 mL"
+        }
+      },
+      {
+        "id": "300-ml",
+        "name": {
+          "en": "300 mL (10.1 fl oz)",
+          "pt-BR": "300 mL"
+        }
+      }
+    ]
+  },
+  {
+    "id": "weight",
+    "name": {
+      "en": "Weight",
+      "pt-BR": "Peso"
+    },
+    "values": [
+      {
+        "id": "1-1-g",
+        "name": {
+          "en": "1.1 g",
+          "pt-BR": "1,1 g"
+        }
+      },
+      {
+        "id": "3-5-g",
+        "name": {
+          "en": "3.5 g",
+          "pt-BR": "3,5 g"
+        }
+      },
+      {
+        "id": "3-6-g",
+        "name": {
+          "en": "3.6 g",
+          "pt-BR": "3,6 g"
+        }
+      },
+      {
+        "id": "7-g",
+        "name": {
+          "en": "7 g",
+          "pt-BR": "7 g"
+        }
+      },
+      {
+        "id": "8-g",
+        "name": {
+          "en": "8 g",
+          "pt-BR": "8 g"
+        }
+      },
+      {
+        "id": "10-g",
+        "name": {
+          "en": "10 g (0.4 oz)",
+          "pt-BR": "10 g"
+        }
+      },
+      {
+        "id": "40-g",
+        "name": {
+          "en": "40 g (1.4 oz)",
+          "pt-BR": "40 g"
+        }
+      },
+      {
+        "id": "50-g",
+        "name": {
+          "en": "50 g (1.8 oz)",
+          "pt-BR": "50 g"
+        }
+      },
+      {
+        "id": "90-g",
+        "name": {
+          "en": "90 g (3.2 oz)",
+          "pt-BR": "90 g"
+        }
+      },
+      {
+        "id": "100-g",
+        "name": {
+          "en": "100 g (3.5 oz)",
+          "pt-BR": "100 g"
+        }
+      },
+      {
+        "id": "150-g",
+        "name": {
+          "en": "150 g (5.3 oz)",
+          "pt-BR": "150 g"
+        }
+      },
+      {
+        "id": "200-g",
+        "name": {
+          "en": "200 g (7.1 oz)",
+          "pt-BR": "200 g"
+        }
+      },
+      {
+        "id": "220-g",
+        "name": {
+          "en": "220 g (7.8 oz)",
+          "pt-BR": "220 g"
+        }
+      },
+      {
+        "id": "300-g",
+        "name": {
+          "en": "300 g (10.6 oz)",
+          "pt-BR": "300 g"
+        }
+      }
+    ]
+  },
+  {
+    "id": "skin-type",
+    "name": {
+      "en": "Skin type",
+      "pt-BR": "Tipo de pele"
+    },
+    "values": [
+      {
+        "id": "all",
+        "name": {
+          "en": "All skin types",
+          "pt-BR": "Todos os tipos de pele"
+        }
+      },
+      {
+        "id": "normal",
+        "name": {
+          "en": "Normal",
+          "pt-BR": "Normal"
+        }
+      },
+      {
+        "id": "dry",
+        "name": {
+          "en": "Dry",
+          "pt-BR": "Seca"
+        }
+      },
+      {
+        "id": "oily",
+        "name": {
+          "en": "Oily",
+          "pt-BR": "Oleosa"
+        }
+      },
+      {
+        "id": "combination",
+        "name": {
+          "en": "Combination",
+          "pt-BR": "Mista"
+        }
+      },
+      {
+        "id": "sensitive",
+        "name": {
+          "en": "Sensitive",
+          "pt-BR": "Sensível"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hair-type",
+    "name": {
+      "en": "Hair type",
+      "pt-BR": "Tipo de cabelo"
+    },
+    "values": [
+      {
+        "id": "all",
+        "name": {
+          "en": "All hair types",
+          "pt-BR": "Todos os tipos de cabelo"
+        }
+      },
+      {
+        "id": "straight",
+        "name": {
+          "en": "Straight",
+          "pt-BR": "Liso"
+        }
+      },
+      {
+        "id": "wavy",
+        "name": {
+          "en": "Wavy",
+          "pt-BR": "Ondulado"
+        }
+      },
+      {
+        "id": "curly",
+        "name": {
+          "en": "Curly",
+          "pt-BR": "Cacheado"
+        }
+      },
+      {
+        "id": "coily",
+        "name": {
+          "en": "Coily",
+          "pt-BR": "Crespo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fragrance-family",
+    "name": {
+      "en": "Fragrance family",
+      "pt-BR": "Família olfativa"
+    },
+    "values": [
+      {
+        "id": "floral",
+        "name": {
+          "en": "Floral",
+          "pt-BR": "Floral"
+        }
+      },
+      {
+        "id": "woody",
+        "name": {
+          "en": "Woody",
+          "pt-BR": "Amadeirada"
+        }
+      },
+      {
+        "id": "citrus",
+        "name": {
+          "en": "Citrus",
+          "pt-BR": "Cítrica"
+        }
+      },
+      {
+        "id": "gourmand",
+        "name": {
+          "en": "Gourmand",
+          "pt-BR": "Gourmand"
+        }
+      },
+      {
+        "id": "fresh",
+        "name": {
+          "en": "Fresh",
+          "pt-BR": "Fresca"
+        }
+      },
+      {
+        "id": "green",
+        "name": {
+          "en": "Green",
+          "pt-BR": "Verde"
+        }
+      },
+      {
+        "id": "amber",
+        "name": {
+          "en": "Amber",
+          "pt-BR": "Âmbar"
+        }
+      }
+    ]
+  },
+  {
+    "id": "finish",
+    "name": {
+      "en": "Finish",
+      "pt-BR": "Acabamento"
+    },
+    "values": [
+      {
+        "id": "matte",
+        "name": {
+          "en": "Matte",
+          "pt-BR": "Matte"
+        }
+      },
+      {
+        "id": "glossy",
+        "name": {
+          "en": "Glossy",
+          "pt-BR": "Brilhante"
+        }
+      },
+      {
+        "id": "satin",
+        "name": {
+          "en": "Satin",
+          "pt-BR": "Acetinado"
+        }
+      },
+      {
+        "id": "shimmer",
+        "name": {
+          "en": "Shimmer",
+          "pt-BR": "Cintilante"
+        }
+      },
+      {
+        "id": "sheer",
+        "name": {
+          "en": "Sheer",
+          "pt-BR": "Translúcido"
+        }
+      },
+      {
+        "id": "natural",
+        "name": {
+          "en": "Natural",
+          "pt-BR": "Natural"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spf",
+    "name": {
+      "en": "Sun protection",
+      "pt-BR": "Proteção solar"
+    },
+    "values": [
+      {
+        "id": "spf-30",
+        "name": {
+          "en": "SPF 30",
+          "pt-BR": "FPS 30"
+        }
+      },
+      {
+        "id": "spf-50",
+        "name": {
+          "en": "SPF 50",
+          "pt-BR": "FPS 50"
         }
       }
     ]

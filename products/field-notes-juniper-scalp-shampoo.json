@@ -1,0 +1,120 @@
+{
+  "id": "field-notes-juniper-scalp-shampoo",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-capilares",
+  "name": {
+    "en": "Field Notes Juniper Scalp Shampoo 250 mL (8.5 fl oz), Refreshing Clarifying Shampoo for Oily Scalp, Forest Green Bottle with Black Flip Cap",
+    "pt-BR": "Shampoo para o Couro Cabeludo Field Notes Juniper 250 mL, Limpeza Refrescante para Couro Oleoso, Frasco Verde-Floresta com Tampa Flip-Top Preta"
+  },
+  "description": {
+    "en": "A refreshing gel shampoo that cleans the scalp and roots. Forest green bottle with a black flip cap.",
+    "pt-BR": "Shampoo em gel refrescante que limpa o couro cabeludo e as raízes. Frasco verde-floresta com tampa flip-top preta."
+  },
+  "price": {
+    "BRL": 119,
+    "USD": 24
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "shampoo",
+      "scalp",
+      "juniper",
+      "clarifying"
+    ],
+    "pt-BR": [
+      "shampoo",
+      "couro cabeludo",
+      "zimbro",
+      "limpeza profunda"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "250-ml"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "straight"
+    },
+    {
+      "id": "hair-type",
+      "valueId": "wavy"
+    }
+  ],
+  "defaultVariantId": "250-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "250-ml",
+          "valueId": "250-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "250-ml",
+      "sku": "MCY-059",
+      "options": {
+        "volume": "250-ml"
+      },
+      "price": {
+        "BRL": 119,
+        "USD": 24
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "forest green scalp shampoo bottle",
+            "pt-BR": "Frasco verde-floresta de shampoo para o couro cabeludo"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "250-ml-white.png",
+            "#f5f5f5": "250-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes forest green scalp shampoo bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco verde-floresta de shampoo para o couro cabeludo Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "250-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the black flip cap and the bottle shoulder",
+            "pt-BR": "Detalhe da tampa flip-top preta e do ombro do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Green gel shampoo pouring from the open bottle",
+            "pt-BR": "Shampoo em gel verde escorrendo do frasco aberto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "250-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

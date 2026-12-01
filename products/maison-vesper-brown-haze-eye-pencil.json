@@ -1,0 +1,116 @@
+{
+  "id": "maison-vesper-brown-haze-eye-pencil",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Maison Vesper Brown Haze Eye Pencil 1.1 g, Soft Smudgeable Kohl Eyeliner in Warm Brown, Wooden Pencil with Brown Metal Cap",
+    "pt-BR": "Lápis para Olhos Maison Vesper Brown Haze 1,1 g, Kohl Macio e Esfumável em Marrom Quente, Lápis de Madeira com Tampa Metálica Marrom"
+  },
+  "description": {
+    "en": "A soft kohl pencil in warm brown for a smudged line or a defined one. Wooden pencil with a brown metal cap.",
+    "pt-BR": "Lápis kohl macio em marrom quente, para um traço esfumado ou definido. Lápis de madeira com tampa metálica marrom."
+  },
+  "price": {
+    "BRL": 89,
+    "USD": 20
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "eye pencil",
+      "kohl",
+      "brown",
+      "smudgeable"
+    ],
+    "pt-BR": [
+      "lápis para olhos",
+      "kohl",
+      "marrom",
+      "esfumável"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "1-1-g"
+    },
+    {
+      "id": "finish",
+      "valueId": "matte"
+    }
+  ],
+  "defaultVariantId": "1-1-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "1-1-g",
+          "valueId": "1-1-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "1-1-g",
+      "sku": "MCY-079",
+      "options": {
+        "weight": "1-1-g"
+      },
+      "price": {
+        "BRL": 89,
+        "USD": 20
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "brown wooden eye pencil with a metal cap",
+            "pt-BR": "Lápis de madeira marrom para olhos com tampa metálica"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "1-1-g-white.png",
+            "#f5f5f5": "1-1-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper brown wooden eye pencil with a metal cap on a soft beige surface in warm light",
+            "pt-BR": "Lápis de madeira marrom para olhos com tampa metálica Maison Vesper sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "1-1-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The sharpened pencil with its cap beside it",
+            "pt-BR": "O lápis apontado com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-1-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A brown smudgeable swipe of kohl",
+            "pt-BR": "Um traço esfumado de kohl marrom"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "1-1-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

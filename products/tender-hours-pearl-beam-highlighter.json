@@ -1,0 +1,116 @@
+{
+  "id": "tender-hours-pearl-beam-highlighter",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Tender Hours Pearl Beam Highlighter 7 g, Finely Milled Pressed Powder for a Pearly Glow, Embossed Cream Compact with Mirror",
+    "pt-BR": "Iluminador em Pó Tender Hours Pearl Beam 7 g, Pó Prensado de Moagem Fina para um Brilho Perolado, Compacto Creme com Relevo e Espelho"
+  },
+  "description": {
+    "en": "A finely milled pressed highlighter that gives a pearly glow on cheekbones and brow bones. Embossed compact with a mirror.",
+    "pt-BR": "Iluminador prensado de moagem fina que dá brilho perolado às maçãs do rosto e ao arco das sobrancelhas. Compacto com relevo e espelho."
+  },
+  "price": {
+    "BRL": 129,
+    "USD": 28
+  },
+  "availability": "low_stock",
+  "tags": {
+    "en": [
+      "highlighter",
+      "pressed powder",
+      "glow",
+      "compact"
+    ],
+    "pt-BR": [
+      "iluminador",
+      "pó prensado",
+      "brilho",
+      "compacto"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "weight",
+      "valueId": "7-g"
+    },
+    {
+      "id": "finish",
+      "valueId": "shimmer"
+    }
+  ],
+  "defaultVariantId": "7-g",
+  "options": [
+    {
+      "id": "weight",
+      "specificationId": "weight",
+      "values": [
+        {
+          "id": "7-g",
+          "valueId": "7-g"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "7-g",
+      "sku": "MCY-074",
+      "options": {
+        "weight": "7-g"
+      },
+      "price": {
+        "BRL": 129,
+        "USD": 28
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "cream embossed highlighter compact",
+            "pt-BR": "Compacto creme com relevo de iluminador"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "7-g-white.png",
+            "#f5f5f5": "7-g-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours cream embossed highlighter compact on a soft beige surface in warm light",
+            "pt-BR": "Compacto creme com relevo de iluminador Tender Hours sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "7-g-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The compact open, showing the embossed pressed powder and the mirror",
+            "pt-BR": "O compacto aberto, mostrando o pó prensado com relevo e o espelho"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "7-g-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of pearly powder beside the compact",
+            "pt-BR": "Uma amostra de pó perolado ao lado do compacto"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "7-g-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

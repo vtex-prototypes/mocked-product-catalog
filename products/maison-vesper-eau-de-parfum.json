@@ -1,0 +1,264 @@
+{
+  "id": "maison-vesper-eau-de-parfum",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-fragrancias",
+  "name": {
+    "en": "Maison Vesper Eau de Parfum 50 mL (1.7 fl oz), Iris Dusk, Black Tea or Vanilla Ember, Long-Lasting Evening Fragrance in a Heavy Glass Bottle with Metal Cap",
+    "pt-BR": "Eau de Parfum Maison Vesper 50 mL, Iris, Chá Preto ou Baunilha com Brasa, Fragrância de Longa Duração para a Noite, Frasco de Vidro Pesado com Tampa Metálica"
+  },
+  "description": {
+    "en": "Three evening eau de parfums in heavy glass bottles. Iris Dusk is powdery and violet, Black Tea is dry and smoky, Vanilla Ember is warm and amber.",
+    "pt-BR": "Três eaux de parfum para a noite, em frascos de vidro pesado. O Iris é aveludado e violeta, o Chá Preto é seco e esfumaçado, a Baunilha com Brasa é quente e âmbar."
+  },
+  "price": {
+    "BRL": 419,
+    "USD": 84
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "eau de parfum",
+      "perfume",
+      "evening",
+      "iris",
+      "vanilla"
+    ],
+    "pt-BR": [
+      "eau de parfum",
+      "perfume",
+      "noite",
+      "íris",
+      "baunilha"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "floral"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "woody"
+    },
+    {
+      "id": "fragrance-family",
+      "valueId": "gourmand"
+    }
+  ],
+  "defaultVariantId": "iris-dusk",
+  "options": [
+    {
+      "id": "scent",
+      "name": {
+        "en": "Scent",
+        "pt-BR": "Aroma"
+      },
+      "values": [
+        {
+          "id": "iris-dusk",
+          "name": {
+            "en": "Iris Dusk",
+            "pt-BR": "Iris"
+          }
+        },
+        {
+          "id": "black-tea",
+          "name": {
+            "en": "Black Tea",
+            "pt-BR": "Chá Preto"
+          }
+        },
+        {
+          "id": "vanilla-ember",
+          "name": {
+            "en": "Vanilla Ember",
+            "pt-BR": "Baunilha com Brasa"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "iris-dusk",
+      "sku": "MCY-003",
+      "options": {
+        "scent": "iris-dusk"
+      },
+      "price": {
+        "BRL": 419,
+        "USD": 84
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Iris Dusk eau de parfum bottle",
+            "pt-BR": "Frasco de eau de parfum Iris"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "iris-dusk-white.png",
+            "#f5f5f5": "iris-dusk-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper Iris Dusk eau de parfum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de eau de parfum Maison Vesper Iris sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "iris-dusk-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Iris Dusk bottle with its sprayer and cap catching the light",
+            "pt-BR": "O frasco Iris com o spray e a tampa refletindo a luz"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "iris-dusk-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Iris Dusk bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Iris e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "iris-dusk-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "black-tea",
+      "sku": "MCY-004",
+      "options": {
+        "scent": "black-tea"
+      },
+      "price": {
+        "BRL": 419,
+        "USD": 84
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Black Tea eau de parfum bottle",
+            "pt-BR": "Frasco de eau de parfum Chá Preto"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "black-tea-white.png",
+            "#f5f5f5": "black-tea-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper Black Tea eau de parfum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de eau de parfum Maison Vesper Chá Preto sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "black-tea-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Black Tea bottle with its sprayer and cap catching the light",
+            "pt-BR": "O frasco Chá Preto com o spray e a tampa refletindo a luz"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "black-tea-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Black Tea bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Chá Preto e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "black-tea-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "vanilla-ember",
+      "sku": "MCY-005",
+      "options": {
+        "scent": "vanilla-ember"
+      },
+      "price": {
+        "BRL": 419,
+        "USD": 84
+      },
+      "availability": "out_of_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Vanilla Ember eau de parfum bottle",
+            "pt-BR": "Frasco de eau de parfum Baunilha com Brasa"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "vanilla-ember-white.png",
+            "#f5f5f5": "vanilla-ember-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper Vanilla Ember eau de parfum bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de eau de parfum Maison Vesper Baunilha com Brasa sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "vanilla-ember-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The Vanilla Ember bottle with its sprayer and cap catching the light",
+            "pt-BR": "O frasco Baunilha com Brasa com o spray e a tampa refletindo a luz"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "vanilla-ember-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the Vanilla Ember bottle and its printed label",
+            "pt-BR": "Detalhe do frasco Baunilha com Brasa e do rótulo impresso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "vanilla-ember-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

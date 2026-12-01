@@ -1,0 +1,120 @@
+{
+  "id": "maison-vesper-last-light-night-cream",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Maison Vesper Last Light Night Cream 50 mL (1.7 fl oz), Rich Overnight Face Moisturizer, Berry Glass Jar with Brushed Silver Lid",
+    "pt-BR": "Creme Facial de Noite Maison Vesper Last Light 50 mL, Hidratante Rico para Usar Antes de Dormir, Pote de Vidro Cor de Amora com Tampa Prateada Escovada"
+  },
+  "description": {
+    "en": "A rich night cream with a smooth, cushiony finish. Berry-colored glass jar with a brushed silver lid.",
+    "pt-BR": "Creme de noite rico, de acabamento macio e aveludado. Pote de vidro cor de amora com tampa prateada escovada."
+  },
+  "price": {
+    "BRL": 309,
+    "USD": 62
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "night cream",
+      "moisturizer",
+      "rich",
+      "overnight"
+    ],
+    "pt-BR": [
+      "creme de noite",
+      "hidratante",
+      "rico",
+      "noturno"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "50-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "dry"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "normal"
+    }
+  ],
+  "defaultVariantId": "50-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "50-ml",
+          "valueId": "50-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "50-ml",
+      "sku": "MCY-027",
+      "options": {
+        "volume": "50-ml"
+      },
+      "price": {
+        "BRL": 309,
+        "USD": 62
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "berry glass night cream jar",
+            "pt-BR": "Pote de vidro cor de amora de creme de noite"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "50-ml-white.png",
+            "#f5f5f5": "50-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper berry glass night cream jar on a soft beige surface in warm light",
+            "pt-BR": "Pote de vidro cor de amora de creme de noite Maison Vesper sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "50-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The open jar showing the smooth lilac cream",
+            "pt-BR": "O pote aberto mostrando o creme lilás e liso"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A swipe of cream beside the jar and its label",
+            "pt-BR": "Uma amostra de creme ao lado do pote e do rótulo"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "50-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

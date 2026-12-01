@@ -1,0 +1,118 @@
+{
+  "id": "field-notes-moss-relief-centella-serum",
+  "brandId": "field-notes",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Field Notes Moss Relief Centella Serum 30 mL (1 fl oz), Calming Face Serum with Centella for Stressed-Looking Skin, Olive Green Glass Dropper Bottle",
+    "pt-BR": "Sérum Facial Field Notes Moss Relief com Centella 30 mL, Textura Calmante para Pele com Aspecto Cansado, Frasco de Vidro Verde-Oliva com Conta-Gotas"
+  },
+  "description": {
+    "en": "A light serum with centella that gives skin a calm, even look. Olive green glass with a black dropper.",
+    "pt-BR": "Sérum leve com centella que dá à pele um aspecto calmo e uniforme. Vidro verde-oliva com conta-gotas preto."
+  },
+  "price": {
+    "BRL": 179,
+    "USD": 36
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "serum",
+      "centella",
+      "calming"
+    ],
+    "pt-BR": [
+      "sérum",
+      "centella",
+      "calmante"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "sensitive"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "combination"
+    }
+  ],
+  "defaultVariantId": "30-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "30-ml",
+          "valueId": "30-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "30-ml",
+      "sku": "MCY-021",
+      "options": {
+        "volume": "30-ml"
+      },
+      "price": {
+        "BRL": 179,
+        "USD": 36
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "olive green glass dropper bottle",
+            "pt-BR": "Frasco de vidro verde-oliva com conta-gotas"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "30-ml-white.png",
+            "#f5f5f5": "30-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Field Notes olive green glass dropper bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro verde-oliva com conta-gotas Field Notes sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "30-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The dropper over the open bottle, serum dripping off the tip",
+            "pt-BR": "O conta-gotas sobre o frasco aberto, com sérum escorrendo da ponta"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A pool of green-gold serum beneath the dropper",
+            "pt-BR": "Uma poça de sérum verde-dourado sob o conta-gotas"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

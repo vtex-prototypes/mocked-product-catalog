@@ -1,0 +1,118 @@
+{
+  "id": "maison-vesper-moon-veil-night-oil",
+  "brandId": "maison-vesper",
+  "categoryId": "beleza-cuidados-faciais",
+  "name": {
+    "en": "Maison Vesper Moon Veil Night Oil 30 mL (1 fl oz), Nourishing Face Oil for the Evening Routine, Cobalt Blue Glass Dropper Bottle with Gold Collar",
+    "pt-BR": "Óleo Facial de Noite Maison Vesper Moon Veil 30 mL, Nutrição para a Rotina Noturna, Frasco de Vidro Azul-Cobalto com Conta-Gotas e Detalhe Dourado"
+  },
+  "description": {
+    "en": "A silky face oil for the last step of the evening routine. Cobalt blue glass with a cream label and a dropper with a gold collar.",
+    "pt-BR": "Óleo facial sedoso para o último passo da rotina noturna. Vidro azul-cobalto com rótulo creme e conta-gotas com detalhe dourado."
+  },
+  "price": {
+    "BRL": 289,
+    "USD": 58
+  },
+  "availability": "low_stock",
+  "tags": {
+    "en": [
+      "face oil",
+      "night",
+      "dropper"
+    ],
+    "pt-BR": [
+      "óleo facial",
+      "noite",
+      "conta-gotas"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "dry"
+    },
+    {
+      "id": "skin-type",
+      "valueId": "normal"
+    }
+  ],
+  "defaultVariantId": "30-ml",
+  "options": [
+    {
+      "id": "volume",
+      "specificationId": "volume",
+      "values": [
+        {
+          "id": "30-ml",
+          "valueId": "30-ml"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "30-ml",
+      "sku": "MCY-023",
+      "options": {
+        "volume": "30-ml"
+      },
+      "price": {
+        "BRL": 289,
+        "USD": 58
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "cobalt blue glass face oil bottle",
+            "pt-BR": "Frasco de vidro azul-cobalto de óleo facial"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "30-ml-white.png",
+            "#f5f5f5": "30-ml-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Maison Vesper cobalt blue glass face oil bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro azul-cobalto de óleo facial Maison Vesper sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "30-ml-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The dropper above the open bottle with a golden drop",
+            "pt-BR": "O conta-gotas acima do frasco aberto com uma gota dourada"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "Close-up of the cobalt glass and the cream label",
+            "pt-BR": "Detalhe do vidro azul-cobalto e do rótulo creme"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "30-ml-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}

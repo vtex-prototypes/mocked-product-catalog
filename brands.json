@@ -1,9 +1,16 @@
 [
   { "id": "altitude", "name": { "en": "Altitude", "pt-BR": "Altitude" } },
+  { "id": "atelier-n4", "name": { "en": "Atelier N°4", "pt-BR": "Atelier N°4" } },
   { "id": "casa-norte", "name": { "en": "Casa Norte", "pt-BR": "Casa Norte" } },
+  { "id": "casa-olmo", "name": { "en": "Casa Olmo", "pt-BR": "Casa Olmo" } },
+  { "id": "field-notes", "name": { "en": "Field Notes", "pt-BR": "Field Notes" } },
   { "id": "fio-puro", "name": { "en": "Fio Puro", "pt-BR": "Fio Puro" } },
   { "id": "gelo-fino", "name": { "en": "Gelo Fino", "pt-BR": "Gelo Fino" } },
+  { "id": "lume-studio", "name": { "en": "Lume Studio", "pt-BR": "Lume Studio" } },
   { "id": "lumelar", "name": { "en": "Lumelar", "pt-BR": "Lumelar" } },
+  { "id": "maison-vesper", "name": { "en": "Maison Vesper", "pt-BR": "Maison Vesper" } },
+  { "id": "petrichor-lab", "name": { "en": "Petrichor Lab", "pt-BR": "Petrichor Lab" } },
   { "id": "ritmo", "name": { "en": "Ritmo", "pt-BR": "Ritmo" } },
+  { "id": "tender-hours", "name": { "en": "Tender Hours", "pt-BR": "Tender Hours" } },
   { "id": "trilha-livre", "name": { "en": "Trilha Livre", "pt-BR": "Trilha Livre" } }
 ]

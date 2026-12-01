@@ -1,0 +1,255 @@
+{
+  "id": "tender-hours-bare-skin-tint",
+  "brandId": "tender-hours",
+  "categoryId": "beleza-maquiagem",
+  "name": {
+    "en": "Tender Hours Bare Skin Tint 30 mL (1 fl oz), Lightweight Sheer Coverage Skin Tint in Linen, Honey or Chestnut, Natural Finish, Glass Bottle with Cream Cap",
+    "pt-BR": "Skin Tint Tender Hours Bare Skin 30 mL, Cobertura Leve e Translúcida em Linho, Mel ou Castanha, Acabamento Natural, Frasco de Vidro com Tampa Creme"
+  },
+  "description": {
+    "en": "A lightweight skin tint with sheer coverage and a natural finish. Three shades, from fair to deep, in a glass bottle with a cream cap.",
+    "pt-BR": "Skin tint leve com cobertura translúcida e acabamento natural. Três tons, do claro ao profundo, em frasco de vidro com tampa creme."
+  },
+  "price": {
+    "BRL": 179,
+    "USD": 36
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "skin tint",
+      "sheer coverage",
+      "natural finish"
+    ],
+    "pt-BR": [
+      "skin tint",
+      "cobertura leve",
+      "acabamento natural"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "volume",
+      "valueId": "30-ml"
+    },
+    {
+      "id": "finish",
+      "valueId": "natural"
+    }
+  ],
+  "defaultVariantId": "01-linen",
+  "options": [
+    {
+      "id": "shade",
+      "name": {
+        "en": "Shade",
+        "pt-BR": "Tom"
+      },
+      "values": [
+        {
+          "id": "01-linen",
+          "name": {
+            "en": "01 Linen",
+            "pt-BR": "01 Linho"
+          },
+          "hex": "#F1DDB5"
+        },
+        {
+          "id": "04-honey",
+          "name": {
+            "en": "04 Honey",
+            "pt-BR": "04 Mel"
+          },
+          "hex": "#D9A04E"
+        },
+        {
+          "id": "08-chestnut",
+          "name": {
+            "en": "08 Chestnut",
+            "pt-BR": "08 Castanha"
+          },
+          "hex": "#8A4F2B"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "01-linen",
+      "sku": "MCY-075",
+      "options": {
+        "shade": "01-linen"
+      },
+      "price": {
+        "BRL": 179,
+        "USD": 36
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "01 Linen skin tint glass bottle",
+            "pt-BR": "Frasco de vidro de skin tint 01 Linho"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "01-linen-white.png",
+            "#f5f5f5": "01-linen-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours 01 Linen skin tint glass bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro de skin tint Tender Hours 01 Linho sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "01-linen-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The 01 Linen bottle open with its cap beside it",
+            "pt-BR": "O frasco 01 Linho aberto com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "01-linen-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A creamy swipe of 01 Linen skin tint beside the bottle",
+            "pt-BR": "Uma amostra cremosa do skin tint 01 Linho ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "01-linen-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "04-honey",
+      "sku": "MCY-076",
+      "options": {
+        "shade": "04-honey"
+      },
+      "price": {
+        "BRL": 179,
+        "USD": 36
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "04 Honey skin tint glass bottle",
+            "pt-BR": "Frasco de vidro de skin tint 04 Mel"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "04-honey-white.png",
+            "#f5f5f5": "04-honey-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours 04 Honey skin tint glass bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro de skin tint Tender Hours 04 Mel sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "04-honey-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The 04 Honey bottle open with its cap beside it",
+            "pt-BR": "O frasco 04 Mel aberto com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "04-honey-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A creamy swipe of 04 Honey skin tint beside the bottle",
+            "pt-BR": "Uma amostra cremosa do skin tint 04 Mel ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "04-honey-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    },
+    {
+      "id": "08-chestnut",
+      "sku": "MCY-077",
+      "options": {
+        "shade": "08-chestnut"
+      },
+      "price": {
+        "BRL": 179,
+        "USD": 36
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "08 Chestnut skin tint glass bottle",
+            "pt-BR": "Frasco de vidro de skin tint 08 Castanha"
+          },
+          "shows": "product",
+          "styling": "clean",
+          "backgrounds": {
+            "#ffffff": "08-chestnut-white.png",
+            "#f5f5f5": "08-chestnut-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Tender Hours 08 Chestnut skin tint glass bottle on a soft beige surface in warm light",
+            "pt-BR": "Frasco de vidro de skin tint Tender Hours 08 Castanha sobre uma superfície bege suave em luz quente"
+          },
+          "shows": "product",
+          "styling": "styled",
+          "file": "08-chestnut-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "The 08 Chestnut bottle open with its cap beside it",
+            "pt-BR": "O frasco 08 Castanha aberto com a tampa ao lado"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "08-chestnut-detail-1-styled.webp",
+          "width": 960,
+          "height": 1180
+        },
+        {
+          "alt": {
+            "en": "A creamy swipe of 08 Chestnut skin tint beside the bottle",
+            "pt-BR": "Uma amostra cremosa do skin tint 08 Castanha ao lado do frasco"
+          },
+          "shows": "detail",
+          "styling": "styled",
+          "file": "08-chestnut-detail-2-styled.webp",
+          "width": 960,
+          "height": 1180
+        }
+      ]
+    }
+  ]
+}
