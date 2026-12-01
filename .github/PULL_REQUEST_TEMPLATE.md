@@ -20,7 +20,7 @@
 The validator (`npm run check`) covers metadata, file layout, 1024×1024 PNG and a true-white background. These three can only be checked by eye, so please confirm them:
 
 - [ ] No shadows under or around the product (no soft gray on the background)
-- [ ] No text, logos, brand tags or labels anywhere in the image
+- [ ] No text, logos, brand tags or labels anywhere in a clean image. A styled image (brand products only) shows at most the fictional brand's name from `brands.json`, with no real brand anywhere
 - [ ] The product is fictional or generic. No trademarks, no real brand names, no real product photos
 - [ ] No design a shopper would tie to a brand or model (an iPhone-shaped phone, a Ferrari-shaped car). A color alone is fine
 - [ ] No two products share a photo. Sizes, gauges, ratings, models, packs and intended uses are variants of one product, or nothing, never separate products

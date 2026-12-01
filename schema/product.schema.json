@@ -47,19 +47,33 @@
     "photo": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["alt", "backgrounds"],
-      "description": "One shot of the product, on both backgrounds.",
+      "required": ["alt"],
+      "description": "One shot of the product. A clean photo (the default) ships on both backgrounds as PNG sources. A styled photo (styling \"styled\", only for products with a brandId) is one WebP with its own background, proportion and shadow.",
       "properties": {
         "alt": { "$ref": "#/$defs/localized" },
+        "shows": {
+          "type": "string",
+          "enum": ["product", "detail", "application"],
+          "description": "What the photo shows. product: the whole object. detail: a close-up of it. application: it in use. Optional on clean photos: a file named <slug>-application-white.png or <slug>-detail-white.png defaults to that value, every other clean photo to product. Required on styled photos."
+        },
+        "styling": {
+          "type": "string",
+          "enum": ["clean", "styled"],
+          "description": "clean (default): isolated on a flat white or gray background, no shadow, no text, 1024x1024. styled: art-directed, with its own background, shadow, proportion and the fictional brand's name on the label. Never the first photo of a variant."
+        },
         "backgrounds": {
           "type": "object",
           "additionalProperties": false,
           "required": ["#ffffff", "#f5f5f5"],
+          "description": "Clean photos only.",
           "properties": {
             "#ffffff": { "type": "string", "description": "Source PNG on a pure white background, named <slug>-white.png. The slug names the shot. catalog.json serves the WebP generated from it." },
             "#f5f5f5": { "type": "string", "description": "Source PNG of the same photo on #f5f5f5, named <slug>-gray.png. Produced by npm run backgrounds. catalog.json serves the WebP generated from it." }
           }
-        }
+        },
+        "file": { "type": "string", "pattern": "^[a-z0-9-]+-styled\\.webp$", "description": "Styled photos only: the WebP, named <slug>-styled.webp. There is no PNG and no #f5f5f5 twin." },
+        "width": { "type": "integer", "minimum": 512, "maximum": 2048, "description": "Styled photos only: the pixel width of the file." },
+        "height": { "type": "integer", "minimum": 512, "maximum": 2048, "description": "Styled photos only: the pixel height of the file." }
       }
     }
   },

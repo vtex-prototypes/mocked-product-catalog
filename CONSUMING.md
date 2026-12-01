@@ -46,7 +46,8 @@ List the fields each screen shows. A product card and a product page almost alwa
 | Sale price | `listPrice[currency]`, only present when that variant is on sale | Card, page |
 | Availability | `in_stock`, `low_stock`, `out_of_stock` | Card, page, button |
 | Options | `options` (color swatches use `hex`; size, volume, capacity and others are the same shape) | Page, sometimes the card |
-| Gallery | `variants[].images` | Page |
+| Gallery | `variants[].images`, each with `shows` and `styling` | Page |
+| Styled photo | `variants[].images` with `styling === "styled"`, from `src.original` | Hero, brand page, page gallery |
 | Description | `description[locale]` | Page |
 | SKU | `variants[].sku` | Page |
 | Category | `categoryId`, resolved through `categories` | Listing, breadcrumb |
@@ -82,6 +83,17 @@ function card(product) {
   };
 }
 ```
+
+Every photo says what it `shows` (`product`, `detail`, `application`) and its `styling`. A clean photo has a `src` per background; a styled photo, shot on its own set and kept at its own proportion (`width`, `height`), has only `src.original`. `images[0]` is always the whole product, clean, so a card never needs to check. A store that wants an art-directed look on products with a brand picks the styled photo, and falls back to the clean one:
+
+```js
+const photos = variant.images;
+const hero = photos.find((i) => i.styling === "styled" && i.shows === "product") ?? photos[0];
+const heroSrc = hero.styling === "styled" ? hero.src.original : hero.src[background];
+const gallery = photos.filter((i) => i !== hero);
+```
+
+Show a styled photo with `object-fit: cover` in a frame you choose, or `contain` to keep it whole. It has its own background, so `background` from question 1 does not apply to it. Decide in the brief whether the store uses clean, styled or both: a marketplace grid stays clean, a branded store hero is styled.
 
 Show only the fields from question 2. The rest stays in the data.
 

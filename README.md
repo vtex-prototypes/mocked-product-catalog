@@ -104,7 +104,7 @@ Field notes:
 - `variants` are the combinations you can buy. Each has its own `sku`, `price`, `availability` and photos. Variants that look the same share image files (every size of a navy jacket points at `navy-white.png`). Variants that look different get their own shot (a 500 ml bottle and a 1 L bottle, a 128 GB phone and a 256 GB phone).
 - `listPrice` is only present when that variant is on sale. Render a strike-through when `listPrice[currency] > price[currency]`.
 - `availability` is `in_stock`, `low_stock` or `out_of_stock`. Some variants are out of stock on purpose, so changing color or size can change the button.
-- Every photo has two backgrounds, `#ffffff` and `#f5f5f5`. `images[0]` is the main shot. The source files store the PNG filename. `src` is added in `catalog.json` and points at the WebP a prototype loads, relative to the repo root. `loadCatalog` turns it into an absolute URL on the release it loaded.
+- Every photo has two axes. `shows` says what is in it (`product`, `detail`, `application`) and `styling` says how it is shot (`clean`, `styled`). A clean photo has two backgrounds, `#ffffff` and `#f5f5f5`; a styled photo is [one WebP](#styled-photos) of a branded product, with `src.original` and its own `width` and `height`. `images[0]` of every variant is the main shot, always `product` and `clean`. The source files store the PNG filename. `src` is added in `catalog.json` and points at the WebP a prototype loads, relative to the repo root. `loadCatalog` turns it into an absolute URL on the release it loaded.
 - `deprecated` appears on a product or variant that goes away in the next major release, with a `reason` and usually a `replacedBy` id. It is otherwise complete and still sells. The loader warns when a prototype uses it. See [Nothing disappears without a warning](CONSUMING.md#nothing-disappears-without-a-warning).
 - `categories` is a flat tree. Each entry has a `parent` id, or `null` when it is a root. Read the roots from `categories.json`.
 
@@ -205,9 +205,40 @@ npm run check
 
 The PR template has the visual checks the validator can't do (shadows, text, real brands) and the draft-promotion checklist. Before opening it, run `npm run check` and `npm run compat -- origin/main`. The second fails when the PR removes or renames something prototypes use, unless its title starts with `content!:` or `framework!:` (see [AGENTS.md](AGENTS.md#contribute)). GitHub Actions runs both on every PR once it is enabled for the repo; today the vtex-prototypes organization has it disabled. Merge with squash, then [release](#releasing).
 
+## Styled photos
+
+A clean photo is the isolated cutout every product has. A **styled** photo is art-directed: a set, a light, a shadow, the product's own label. A store that wants to look like a brand rather than a catalog shows it next to the clean one. It never replaces it: `images[0]` of every variant stays `shows: "product"`, `styling: "clean"`, because cards, carts and any prototype that does not care about styling depend on it.
+
+```json
+{
+  "alt": { "en": "Glass lip oil in Mulberry on a linen cloth", "pt-BR": "Lip oil Mulberry sobre um pano de linho" },
+  "shows": "product",
+  "styling": "styled",
+  "file": "mulberry-styled.webp",
+  "width": 960,
+  "height": 1180
+}
+```
+
+| Rule | Clean | Styled |
+|---|---|---|
+| Allowed on | every product | products with a `brandId` only |
+| Files | `<slug>-white.png`, `<slug>-gray.png`, WebPs | one `<slug>-styled.webp` per photo; no PNG, no `#f5f5f5` twin |
+| Size | 1024×1024 | its own proportion, up to 2:1; each side 512 to 2048 px; `width` and `height` in the JSON must match the file |
+| Background, shadow | flat white (or `#f5f5f5`), no shadow | free |
+| Text and label | none | only the fictional brand's name from `brands.json`, on the product |
+| Real brands, or a design that reads as one | forbidden | forbidden |
+| `shows` | optional, defaults to `product` (a `-application-white.png` or `-detail-white.png` file defaults to that) | required |
+
+`npm run validate` checks the file name, the WebP, the size and proportion, the `brandId` and the first photo of each variant. That the label shows only the fictional brand is a human check, in the PR template. Export the WebP from the original; keep the original proportion instead of cropping to a square.
+
+A variant can have as many styled photos as it needs, a main one that `shows` the product and any number of `detail` or `application` ones. Each is its own object in `images`, with its own slug (`mulberry-styled.webp`, `mulberry-texture-styled.webp`, `mulberry-hand-styled.webp`), after the clean `images[0]`.
+
 ## Add an extra image or a variant
 
 Another angle of a shot you already have: add `<slug>-white.png` (for example `navy-back-white.png`), run `npm run backgrounds`, and append a second object to that variant's `images` array, with both filenames.
+
+A styled photo is appended the same way, as the object above, with its WebP in `images/<id>/` and no PNG.
 
 A new option value: add it under `options`, then add one variant per combination that uses it. Generate `<slug>-white.png` when the new combination looks different. A new size of a garment usually reuses the existing photos and only changes `price` and `sku`.
 

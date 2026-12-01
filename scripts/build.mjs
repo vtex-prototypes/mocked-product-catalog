@@ -52,18 +52,26 @@ function resolveProduct(p) {
   }
   return out;
 }
-// Resolves each background filename to the WebP a prototype loads. The PNG
-// stays in `backgrounds` as the source file.
+// Resolves each photo into what a prototype reads: "shows" and "styling" always present, and "src".
+// A clean photo has a src per background, pointing at the WebP of its PNG source (the PNG stays in
+// `backgrounds`). A styled photo is one WebP, so its src has the single key "original".
+const shownBy = (file) => (/-application-white\.png$/.test(file) ? "application" : /-detail-white\.png$/.test(file) ? "detail" : "product");
 function withSrc(productId, images) {
-  return images.map((img) => ({
-    ...img,
-    src: Object.fromEntries(
-      Object.entries(img.backgrounds).map(([bg, file]) => [
-        bg,
-        `images/${productId}/${file.replace(/\.png$/, ".webp")}`,
-      ]),
-    ),
-  }));
+  return images.map((img) => {
+    const styling = img.styling ?? "clean";
+    if (styling === "styled") {
+      const { file, ...rest } = img;
+      return { ...rest, shows: img.shows, styling, src: { original: `images/${productId}/${file}` } };
+    }
+    return {
+      ...img,
+      shows: img.shows ?? shownBy(img.backgrounds["#ffffff"]),
+      styling,
+      src: Object.fromEntries(
+        Object.entries(img.backgrounds).map(([bg, file]) => [bg, `images/${productId}/${file.replace(/\.png$/, ".webp")}`]),
+      ),
+    };
+  });
 }
 
 // How each variant is sold, resolved into "unit": its own unitId, else the product's, else "unit".
