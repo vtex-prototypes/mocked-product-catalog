@@ -43,7 +43,7 @@ How a product is sold goes in `unitId`, an id from `units.json`: the thing one p
 
 A value that should match across products goes in `specifications.json` once, with `en` and `pt-BR`. Material and capacity are product specifications. A shared option such as apparel size uses `specificationId` and `valueId` instead of copying the label. Color stays on the product, because the hex belongs to that photo. Write a new value into `specifications.json` when an existing one would be a stretch. The listing name stays the product's own words.
 
-Work on a branch. Generate the white PNG with the prompt in the README, with the draft photo attached when you are promoting one. Run `npm run backgrounds`, then `npm run check`. `check` writes the WebP beside the PNG and rebuilds `catalog.json`. Commit the PNG and the WebP. The PNG stays the source.
+Work on a branch. Generate the white PNG with the prompt in the README, with the draft photo attached when you are promoting one. An image model that takes text only, like Figma's `generate_image`, gets the reference described in words instead; see [With Figma](README.md#with-figma). Run `npm run backgrounds`, then `npm run check`. `check` writes the WebP beside the PNG and rebuilds `catalog.json`. Commit the PNG and the WebP. The PNG stays the source.
 
 Open the PR with `gh pr create` and fill in the template. Confirm by eye: no shadow, no text, no logo, no trademark, and no design a shopper would tie to a brand.
 
