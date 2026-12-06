@@ -1,0 +1,167 @@
+{
+  "id": "dark-walnut-wood-porcelain-plank",
+  "categoryId": "construcao-pisos",
+  "unitId": "area",
+  "name": {
+    "en": "Satin Dark Walnut Wood-Look Porcelain Plank, 8 by 48 Inches and 9 Millimeters Thick, for Indoor Rooms",
+    "pt-BR": "Porcelanato Madeira Nogueira Escura Acetinado 20×120 cm com 9 mm para Área Interna"
+  },
+  "description": {
+    "en": "A satin porcelain plank with the deep brown grain of walnut. For a dry indoor room. The price is for one square foot.",
+    "pt-BR": "Régua de porcelanato acetinada com o veio marrom escuro da nogueira. Para área interna seca. O preço é de um metro quadrado."
+  },
+  "price": {
+    "BRL": 74.9,
+    "USD": 3.8
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "porcelain",
+      "walnut",
+      "wood look"
+    ],
+    "pt-BR": [
+      "porcelanato",
+      "nogueira",
+      "efeito madeira"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "material",
+      "valueId": "porcelain"
+    },
+    {
+      "id": "application",
+      "valueId": "indoor"
+    },
+    {
+      "id": "look",
+      "valueId": "wood"
+    },
+    {
+      "id": "tone",
+      "valueId": "dark"
+    },
+    {
+      "id": "thickness",
+      "valueId": "9-mm"
+    }
+  ],
+  "defaultVariantId": "dark-walnut-natural",
+  "options": [
+    {
+      "id": "color",
+      "name": {
+        "en": "Color",
+        "pt-BR": "Cor"
+      },
+      "values": [
+        {
+          "id": "dark-walnut",
+          "name": {
+            "en": "Dark walnut",
+            "pt-BR": "Nogueira escura"
+          },
+          "hex": "#4A3224"
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "name": {
+        "en": "Edge",
+        "pt-BR": "Borda"
+      },
+      "values": [
+        {
+          "id": "natural",
+          "name": {
+            "en": "Natural",
+            "pt-BR": "Natural"
+          }
+        },
+        {
+          "id": "rectified",
+          "name": {
+            "en": "Rectified",
+            "pt-BR": "Retificada"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "dark-walnut-natural",
+      "sku": "CON-DARK-WALNUT-WOOD-PORCELAIN-PLANK-NATURAL",
+      "options": {
+        "color": "dark-walnut",
+        "finish": "natural"
+      },
+      "price": {
+        "BRL": 74.9,
+        "USD": 3.8
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Satin dark walnut wood-look porcelain plank, front view",
+            "pt-BR": "Porcelanato madeira nogueira escura acetinado, vista frontal"
+          },
+          "backgrounds": {
+            "#ffffff": "walnut-white.png",
+            "#f5f5f5": "walnut-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Close view of the surface finish, large enough to judge the texture and sheen",
+            "pt-BR": "Vista aproximada do acabamento, grande o bastante para ver a textura e o brilho"
+          },
+          "backgrounds": {
+            "#ffffff": "detail-white.png",
+            "#f5f5f5": "detail-gray.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dark-walnut-rectified",
+      "sku": "CON-DARK-WALNUT-WOOD-PORCELAIN-PLANK-RECTIFIED",
+      "options": {
+        "color": "dark-walnut",
+        "finish": "rectified"
+      },
+      "price": {
+        "BRL": 84.9,
+        "USD": 4.3
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Satin dark walnut wood-look porcelain plank, front view",
+            "pt-BR": "Porcelanato madeira nogueira escura acetinado, vista frontal"
+          },
+          "backgrounds": {
+            "#ffffff": "walnut-white.png",
+            "#f5f5f5": "walnut-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Close view of the surface finish, large enough to judge the texture and sheen",
+            "pt-BR": "Vista aproximada do acabamento, grande o bastante para ver a textura e o brilho"
+          },
+          "backgrounds": {
+            "#ffffff": "detail-white.png",
+            "#f5f5f5": "detail-gray.png"
+          }
+        }
+      ]
+    }
+  ]
+}

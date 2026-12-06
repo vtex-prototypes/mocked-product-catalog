@@ -1,0 +1,167 @@
+{
+  "id": "black-gold-marble-porcelain-tile",
+  "categoryId": "construcao-pisos",
+  "unitId": "area",
+  "name": {
+    "en": "Polished Black Marble-Look Porcelain Floor Tile with Gold Veining, 32 by 32 Inches and 10 Millimeters Thick, for Indoor Rooms",
+    "pt-BR": "Porcelanato Mármore Preto Polido com Veios Dourados 80×80 cm e 10 mm para Área Interna"
+  },
+  "description": {
+    "en": "A polished black porcelain tile with fine gold veining, for a dry indoor room. The pattern repeats across the batch with some variation. The price is for one square foot.",
+    "pt-BR": "Porcelanato preto polido com veios dourados finos, para área interna seca. O desenho varia de uma peça para outra no mesmo lote. O preço é de um metro quadrado."
+  },
+  "price": {
+    "BRL": 149.9,
+    "USD": 7.6
+  },
+  "availability": "in_stock",
+  "tags": {
+    "en": [
+      "porcelain",
+      "black marble",
+      "polished"
+    ],
+    "pt-BR": [
+      "porcelanato",
+      "mármore preto",
+      "polido"
+    ]
+  },
+  "specifications": [
+    {
+      "id": "material",
+      "valueId": "porcelain"
+    },
+    {
+      "id": "application",
+      "valueId": "indoor"
+    },
+    {
+      "id": "look",
+      "valueId": "marble"
+    },
+    {
+      "id": "tone",
+      "valueId": "dark"
+    },
+    {
+      "id": "thickness",
+      "valueId": "10-mm"
+    }
+  ],
+  "defaultVariantId": "black-gold-natural",
+  "options": [
+    {
+      "id": "color",
+      "name": {
+        "en": "Color",
+        "pt-BR": "Cor"
+      },
+      "values": [
+        {
+          "id": "black-gold",
+          "name": {
+            "en": "Black and gold",
+            "pt-BR": "Preto e dourado"
+          },
+          "hex": "#1C1A19"
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "name": {
+        "en": "Edge",
+        "pt-BR": "Borda"
+      },
+      "values": [
+        {
+          "id": "natural",
+          "name": {
+            "en": "Natural",
+            "pt-BR": "Natural"
+          }
+        },
+        {
+          "id": "rectified",
+          "name": {
+            "en": "Rectified",
+            "pt-BR": "Retificada"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "black-gold-natural",
+      "sku": "CON-BLACK-GOLD-MARBLE-PORCELAIN-TILE-NATURAL",
+      "options": {
+        "color": "black-gold",
+        "finish": "natural"
+      },
+      "price": {
+        "BRL": 149.9,
+        "USD": 7.6
+      },
+      "availability": "in_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Polished black marble-look porcelain tile with gold veining, front view",
+            "pt-BR": "Porcelanato mármore preto polido com veios dourados, vista frontal"
+          },
+          "backgrounds": {
+            "#ffffff": "black-white.png",
+            "#f5f5f5": "black-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Close view of the surface finish, large enough to judge the texture and sheen",
+            "pt-BR": "Vista aproximada do acabamento, grande o bastante para ver a textura e o brilho"
+          },
+          "backgrounds": {
+            "#ffffff": "detail-white.png",
+            "#f5f5f5": "detail-gray.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-gold-rectified",
+      "sku": "CON-BLACK-GOLD-MARBLE-PORCELAIN-TILE-RECTIFIED",
+      "options": {
+        "color": "black-gold",
+        "finish": "rectified"
+      },
+      "price": {
+        "BRL": 159.9,
+        "USD": 8.11
+      },
+      "availability": "low_stock",
+      "images": [
+        {
+          "alt": {
+            "en": "Polished black marble-look porcelain tile with gold veining, front view",
+            "pt-BR": "Porcelanato mármore preto polido com veios dourados, vista frontal"
+          },
+          "backgrounds": {
+            "#ffffff": "black-white.png",
+            "#f5f5f5": "black-gray.png"
+          }
+        },
+        {
+          "alt": {
+            "en": "Close view of the surface finish, large enough to judge the texture and sheen",
+            "pt-BR": "Vista aproximada do acabamento, grande o bastante para ver a textura e o brilho"
+          },
+          "backgrounds": {
+            "#ffffff": "detail-white.png",
+            "#f5f5f5": "detail-gray.png"
+          }
+        }
+      ]
+    }
+  ]
+}

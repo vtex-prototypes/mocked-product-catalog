@@ -22,7 +22,7 @@ A store type maps onto a root in `categories.json`. These are the roots the cata
 | Grocery | `supermercado` | 0 | 62 |
 | Electronics & Appliances | `eletronicos` | 69 | 15 |
 | Sports & Outdoors | `esportes` | 13 | 34 |
-| Building Materials | `construcao` | 422 | 0 |
+| Building Materials | `construcao` | 426 | 0 |
 | Beauty | `beleza` | 79 | 0 |
 <!-- coverage:end -->
 
