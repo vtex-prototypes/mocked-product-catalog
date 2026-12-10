@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Validates every product in products/*.json and its images:
-//   metadata shape, category, price, image files, PNG 1024x1024,
+//   metadata shape, category, price, image files, 1024x1024,
 //   and a true-white (#FFFFFF-ish) background along the edges.
-// Metadata and file checks cover everything every run; PNG pixels are decoded
-// only for PNGs changed since the last release (all of them when the image
-// rules changed, or with CHECK_ALL=1).
+// Metadata and file checks cover everything every run. With the PNG sources
+// available (sources.mjs), their pixels are decoded for PNGs changed since the
+// last release (all of them when the image rules changed, or with CHECK_ALL=1).
+// Without them, the committed WebPs are checked for existence and 1024x1024.
 // Also validates drafts/*.json (imported photos waiting to be promoted).
 // Usage: node scripts/validate.mjs [id ...]
 // Exits 1 on any error. Warnings do not fail the run.
@@ -16,10 +17,13 @@ import { fileURLToPath } from "node:url";
 import { cpus } from "node:os";
 import sharp from "sharp";
 import { selectImages, pool } from "./changed-images.mjs";
+import { sourcesDir } from "./sources.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PRODUCTS_DIR = join(ROOT, "products");
 const IMAGES_DIR = join(ROOT, "images");
+const SOURCES = sourcesDir(); // <sources>/images, or null
+const webpJobs = []; // { label, path } photos checked as WebP when there are no sources
 const DRAFTS_DIR = join(ROOT, "drafts");
 
 const IMAGE_SIZE = 1024;
@@ -367,12 +371,17 @@ function validateGallery(id, label, images, dir, p) {
         continue;
       }
       files.push(file);
-      const path = join(dir, file);
-      if (!existsSync(path)) err(id, `missing file images/${id}/${file}`);
-      else imageJobs.push({ label: `${id}/${file}`, path, background: key });
       const webp = file.replace(/\.png$/, ".webp");
       files.push(webp);
-      if (!existsSync(join(dir, webp))) err(id, `missing file images/${id}/${webp} (run npm run webp)`);
+      const webpPath = join(dir, webp);
+      if (!existsSync(webpPath)) err(id, `missing file images/${id}/${webp} (run npm run webp)`);
+      else webpJobs.push({ label: `${id}/${webp}`, path: webpPath });
+      // The PNG is a source, not part of this repo. Only the white one exists there; gray is derived from it.
+      if (SOURCES && key === "#ffffff") {
+        const path = join(SOURCES, id, file);
+        if (!existsSync(path)) err(id, `missing source ${file} in the PNG sources (images/${id}/${file})`);
+        else imageJobs.push({ label: `${id}/${file}`, path, background: key });
+      }
     }
     for (const key of Object.keys(bgs)) {
       if (!BACKGROUNDS[key]) err(id, `${prefix} has unknown background "${key}"`);
@@ -447,7 +456,7 @@ async function validateImage({ label, path, background }) {
     }
   }
   if (ringBad / ring > MAX_BORDER_OFF) {
-    problems.push(`edges are not ${background} (${((ringBad / ring) * 100).toFixed(1)}% of the outer ${BORDER_RING}px is off). For #f5f5f5, run npm run backgrounds instead of redrawing the photo.`);
+    problems.push(`edges are not ${background} (${((ringBad / ring) * 100).toFixed(1)}% of the outer ${BORDER_RING}px is off). Regenerate the photo with a pure flat white background instead of editing it.`);
   }
 
   // Shadows, tags and text are NOT detected automatically. Simple pixel
@@ -475,7 +484,7 @@ function checkSharedPhotos() {
     for (const v of p.variants ?? []) {
       for (const img of v?.images ?? []) {
         const file = img?.backgrounds?.["#ffffff"];
-        const path = typeof file === "string" ? join(IMAGES_DIR, id, file) : "";
+        const path = typeof file !== "string" ? "" : SOURCES ? join(SOURCES, id, file) : join(IMAGES_DIR, id, file.replace(/\.png$/, ".webp"));
         if (!file || seen.has(file) || !existsSync(path)) continue;
         seen.add(file);
         const hash = createHash("md5").update(readFileSync(path)).digest("hex");
@@ -571,11 +580,24 @@ if (existsSync(DRAFTS_DIR) && requested.length === 0) {
   }
 }
 
-// The same PNG can back several variants: decode each path+background once.
+// The same photo can back several variants: check each path+background once.
 const unique = [...new Map(imageJobs.map((j) => [`${j.path}|${j.background}`, j])).values()];
+if (!SOURCES) {
+  const webps = [...new Map(webpJobs.map((j) => [j.path, j])).values()];
+  console.log(`validate: no PNG sources, so pixels and edges were skipped; ${webps.length} WebP checked for existence and ${IMAGE_SIZE}x${IMAGE_SIZE}.`);
+  const sizes = await pool(webps, cpus().length, async ({ path }) => {
+    try {
+      const m = await sharp(path).metadata();
+      return m.format === "webp" && m.width === IMAGE_SIZE && m.height === IMAGE_SIZE ? null : `must be a ${IMAGE_SIZE}x${IMAGE_SIZE} WebP, got ${m.format} ${m.width}x${m.height}`;
+    } catch (e) {
+      return `not a readable WebP (${e.message})`;
+    }
+  });
+  webps.forEach((job, i) => sizes[i] && err(job.label, sizes[i]));
+}
 const mode = selectImages();
 const selected = mode.full ? unique : unique.filter((j) => mode.changed.has(j.path));
-console.log(mode.full ? `validate: full pass (${mode.reason})` : `validate: ${selected.length} of ${unique.length} PNGs changed since ${mode.base}`);
+if (SOURCES) console.log(mode.full ? `validate: full pass (${mode.reason})` : `validate: ${selected.length} of ${unique.length} PNGs changed since ${mode.base}`);
 const results = await pool(selected, cpus().length, validateImage);
 selected.forEach((job, i) => {
   for (const msg of [].concat(results[i])) err(job.label, msg);

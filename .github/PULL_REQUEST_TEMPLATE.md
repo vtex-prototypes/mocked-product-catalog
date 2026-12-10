@@ -17,7 +17,7 @@
 
 ## Checklist
 
-The validator (`npm run check`) covers metadata, file layout, 1024×1024 PNG and a true-white background. These three can only be checked by eye, so please confirm them:
+The validator (`npm run check`, with the sources repo next to this one) covers metadata, file layout, 1024×1024 PNG and a true-white background. These three can only be checked by eye, so please confirm them:
 
 - [ ] No shadows under or around the product (no soft gray on the background)
 - [ ] No text, logos, brand tags or labels anywhere in a clean image. A styled image (brand products only) shows at most the fictional brand's name from `brands.json`, with no real brand anywhere
@@ -30,6 +30,7 @@ The validator (`npm run check`) covers metadata, file layout, 1024×1024 PNG and
 
 And:
 
+- [ ] No `.png` in this PR. New or changed `*-white.png` are pushed to `vtex-prototypes/mocked-product-catalog-sources` (link its PR or commit here), and the WebPs are committed here
 - [ ] `npm run check` passes locally
 - [ ] Nothing a prototype can reference was removed or renamed. If something had to go, it was deprecated in an earlier release and the title starts with `content!:` or `framework!:`
 - [ ] `en` and `pt-BR` copy both read naturally (not a literal translation of each other)

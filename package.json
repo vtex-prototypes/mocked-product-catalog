@@ -4,7 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "backgrounds": "node scripts/backgrounds.mjs",
     "webp": "node scripts/webp.mjs",
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",

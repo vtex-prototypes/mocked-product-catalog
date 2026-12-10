@@ -104,7 +104,7 @@ Field notes:
 - `variants` are the combinations you can buy. Each has its own `sku`, `price`, `availability` and photos. Variants that look the same share image files (every size of a navy jacket points at `navy-white.png`). Variants that look different get their own shot (a 500 ml bottle and a 1 L bottle, a 128 GB phone and a 256 GB phone).
 - `listPrice` is only present when that variant is on sale. Render a strike-through when `listPrice[currency] > price[currency]`.
 - `availability` is `in_stock`, `low_stock` or `out_of_stock`. Some variants are out of stock on purpose, so changing color or size can change the button.
-- Every photo has two axes. `shows` says what is in it (`product`, `detail`, `application`) and `styling` says how it is shot (`clean`, `styled`). A clean photo has two backgrounds, `#ffffff` and `#f5f5f5`; a styled photo is [one WebP](#styled-photos) of a branded product, with `src.original` and its own `width` and `height`. `images[0]` of every variant is the main shot, always `product` and `clean`. The source files store the PNG filename. `src` is added in `catalog.json` and points at the WebP a prototype loads, relative to the repo root. `loadCatalog` turns it into an absolute URL on the release it loaded.
+- Every photo has two axes. `shows` says what is in it (`product`, `detail`, `application`) and `styling` says how it is shot (`clean`, `styled`). A clean photo has two backgrounds, `#ffffff` and `#f5f5f5`; a styled photo is [one WebP](#styled-photos) of a branded product, with `src.original` and its own `width` and `height`. `images[0]` of every variant is the main shot, always `product` and `clean`. The source files store the PNG filename; the PNG itself lives in the [sources repo](#0-clone-it-small). `src` is added in `catalog.json` and points at the WebP a prototype loads, relative to the repo root. `loadCatalog` turns it into an absolute URL on the release it loaded.
 - `deprecated` appears on a product or variant that goes away in the next major release, with a `reason` and usually a `replacedBy` id. It is otherwise complete and still sells. The loader warns when a prototype uses it. See [Nothing disappears without a warning](CONSUMING.md#nothing-disappears-without-a-warning).
 - `categories` is a flat tree. Each entry has a `parent` id, or `null` when it is a root. Read the roots from `categories.json`.
 
@@ -136,6 +136,22 @@ A contribution is either content (what the catalog holds) or framework (how it w
 ## Add a product
 
 You don't need to be an engineer. Ask the agent in your prototype to promote the drafts your category needs, or to add the product, and to open the PR here. It follows [AGENTS.md](AGENTS.md). The steps it takes are: generate an image, write a small JSON file, run one command, open a PR.
+
+### 0. Clone it small
+
+The history holds every PNG the catalog ever had, so a plain clone is about 3 GB. Clone without the old file contents instead; git downloads them only if you ask for an old commit:
+
+```sh
+git clone --filter=blob:none https://github.com/vtex-prototypes/mocked-product-catalog.git
+```
+
+That is about 150 MB. The PNG sources no longer live here. The repo holds only the WebPs a prototype loads; the `*-white.png` originals are in [`vtex-prototypes/mocked-product-catalog-sources`](https://github.com/vtex-prototypes/mocked-product-catalog-sources), with the same `images/<id>/` layout. You need that repo only to add or change a photo:
+
+```sh
+git clone --filter=blob:none https://github.com/vtex-prototypes/mocked-product-catalog-sources.git ../mocked-product-catalog-sources
+```
+
+Put it next to this repo (`../mocked-product-catalog-sources`), or point `CATALOG_SOURCES` at it. When it is there, `npm run check` encodes the WebPs, paints the `#f5f5f5` ones and checks the PNG pixels. When it is not, `npm run check` still passes: it checks the metadata and that every WebP exists, and skips the PNG work. Editing a product's text or prices does not need the sources.
 
 ### 1. Generate the image
 
@@ -171,12 +187,13 @@ Rules the image has to meet:
 ### 2. Add the files
 
 ```
-products/<id>.json
-images/<id>/<slug>-white.png
-images/<id>/<slug>-gray.png
+products/<id>.json                    # this repo
+images/<id>/<slug>-white.png          # the sources repo (see step 0), never this one
+images/<id>/<slug>-white.webp         # this repo, written by npm run check
+images/<id>/<slug>-gray.webp          # this repo, written by npm run check
 ```
 
-`<id>` is a kebab-case slug in English (`bath-towel`, `air-mattress`). `<slug>` names the shot: `navy` when the color is what changes the picture, `500ml` when the volume does, `navy-back` for a second angle of the same variant. Copy an existing file in `products/` as a starting point. Generate the white PNG only, then run `npm run backgrounds` to paint the `#f5f5f5` twin from it. Do not redraw the gray version: the product has to be the same pixels. `npm run check` writes a WebP next to each PNG and points `catalog.json` at the WebP. Commit both files. The PNG stays the source.
+`<id>` is a kebab-case slug in English (`bath-towel`, `air-mattress`). `<slug>` names the shot: `navy` when the color is what changes the picture, `500ml` when the volume does, `navy-back` for a second angle of the same variant. Copy an existing file in `products/` as a starting point. Generate the white PNG only and save it in the sources repo, at `images/<id>/<slug>-white.png`. `npm run check` writes `<slug>-white.webp` and paints the `#f5f5f5` twin straight into `<slug>-gray.webp`, from the same pixels (do not redraw the gray version), and points `catalog.json` at the WebPs. There is no `-gray.png`. Commit the WebPs here. Commit the PNG in the sources repo, and push it before this PR merges, so the original is never lost. The JSON keeps the `.png` names.
 
 Content rules:
 
@@ -199,7 +216,7 @@ npm install
 npm run check
 ```
 
-`check` validates every product and draft, rebuilds `catalog.json`, `drafts.json` and the coverage table in `CONSUMING.md`, and fails if the committed copies are stale. Commit the regenerated files together with yours. The image work (WebP encoding and pixel checks) covers only the PNGs added or changed since the last release, so a PR takes seconds; it covers every PNG when the image rules changed since then (`scripts/webp.mjs`, `scripts/validate.mjs`, `scripts/changed-images.mjs` or `package-lock.json`). `CHECK_ALL=1 npm run check` forces a full pass.
+`check` validates every product and draft, rebuilds `catalog.json`, `drafts.json` and the coverage table in `CONSUMING.md`, and fails if the committed copies are stale. Commit the regenerated files together with yours. The image work (WebP encoding and pixel checks) needs the [sources repo](#0-clone-it-small); without it, `check` validates the committed WebPs only and says what it skipped. With it, the work covers the PNGs added, changed or without a current WebP; it covers every PNG when the image rules changed since the last release (`scripts/webp.mjs`, `scripts/validate.mjs`, `scripts/changed-images.mjs`, `scripts/sources.mjs`, `scripts/backgrounds.mjs` or `package-lock.json`). `CHECK_ALL=1 npm run check` forces a full pass.
 
 ### 4. Open a PR
 
@@ -223,7 +240,7 @@ A clean photo is the isolated cutout every product has. A **styled** photo is ar
 | Rule | Clean | Styled |
 |---|---|---|
 | Allowed on | every product | products with a `brandId` only |
-| Files | `<slug>-white.png`, `<slug>-gray.png`, WebPs | one `<slug>-styled.webp` per photo; no PNG, no `#f5f5f5` twin |
+| Files | `<slug>-white.png` (sources repo), `<slug>-white.webp`, `<slug>-gray.webp` | one `<slug>-styled.webp` per photo; no PNG, no `#f5f5f5` twin |
 | Size | 1024×1024 | its own proportion, up to 2:1; each side 512 to 2048 px; `width` and `height` in the JSON must match the file |
 | Background, shadow | flat white (or `#f5f5f5`), no shadow | free |
 | Text and label | none | only the fictional brand's name from `brands.json`, on the product |
@@ -236,7 +253,7 @@ A variant can have as many styled photos as it needs, a main one that `shows` th
 
 ## Add an extra image or a variant
 
-Another angle of a shot you already have: add `<slug>-white.png` (for example `navy-back-white.png`), run `npm run backgrounds`, and append a second object to that variant's `images` array, with both filenames.
+Another angle of a shot you already have: add `<slug>-white.png` (for example `navy-back-white.png`) to the sources repo, run `npm run check`, and append a second object to that variant's `images` array, with both filenames (`<slug>-white.png` and `<slug>-gray.png`; the PNGs themselves live in the sources repo and the WebPs here).
 
 A styled photo is appended the same way, as the object above, with its WebP in `images/<id>/` and no PNG.
 
@@ -252,18 +269,18 @@ specifications.json         # shared values a shopper filters or compares
 units.json                  # how products are sold: can, bag, piece, area…
 categories.json             # category tree
 products/*.json             # one file per published product (source of truth)
-images/<id>/*-white.png    # source photo on white
-images/<id>/*-gray.png     # same photo, background repainted #f5f5f5
-images/<id>/*.webp         # what a prototype loads, generated from the PNG
+images/<id>/*.webp         # what a prototype loads: white, #f5f5f5 and styled photos
+                            # (the *-white.png sources live in mocked-product-catalog-sources)
 drafts/<id>.json            # products waiting for compliant photos
 drafts/<id>.jpg             # their original reference photo
 catalog.json                # generated: brands, specifications, categories, and published products
 drafts.json                 # generated: the promotion queue
 schema/product.schema.json  # JSON schema for products/*.json
 scripts/validate.mjs        # metadata + image checks for products and drafts (pixels: changed PNGs only)
-scripts/backgrounds.mjs     # paints the #f5f5f5 twins
-scripts/webp.mjs            # writes a WebP next to every changed PNG
-scripts/changed-images.mjs  # which PNGs changed since the last release, or all of them
+scripts/backgrounds.mjs     # paints the #f5f5f5 twin of a white photo
+scripts/webp.mjs            # writes the white and gray WebPs of every changed source PNG
+scripts/sources.mjs         # finds the sources repo (sibling folder or CATALOG_SOURCES)
+scripts/changed-images.mjs  # which source PNGs changed, or all of them
 scripts/build.mjs           # builds catalog.json, drafts.json and the coverage table
 scripts/compat.mjs          # says whether a change is a major, minor or patch release
 scripts/test-loader.mjs     # tests for loader.js
@@ -273,7 +290,7 @@ loader.js                   # what a prototype imports: pins a release, filters,
 .github/workflows/          # validate on every PR, release on every merge (inactive until Actions is enabled)
 ```
 
-Prototypes load the WebP. The PNG stays beside it, and validation and `npm run backgrounds` read the PNG.
+Prototypes load the WebP. Validation and `npm run webp` read the PNG from the sources repo when it is present.
 
 ## Maintaining
 
@@ -292,4 +309,4 @@ npm run release
 
 ### Clone size
 
-The repo stores both the PNG and the WebP, so clone size follows the PNGs. Once a meaningful share of the drafts is promoted, move `images/` to Git LFS before that hurts clone times.
+The PNG sources used to live here, and the history still holds them (about 1.5 GB of git objects), so history was left intact: the `@1` and `@1.x.y` tags prototypes load from jsDelivr stay valid. Clone with `git clone --filter=blob:none` and you get the current files (WebPs and JSON) in about 150 MB. New PNGs go to the sources repo, never here; `.gitignore` blocks `images/**/*.png`.

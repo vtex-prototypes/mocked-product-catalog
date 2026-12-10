@@ -1,19 +1,14 @@
-#!/usr/bin/env node
-// Writes the #f5f5f5 twin of every *-white.png.
-// The product pixels stay untouched: only the white background connected to
-// the edges is repainted. Run this after adding a white photo, then commit
-// both files.
+// Paints the #f5f5f5 twin of a white photo, in memory. The product pixels stay
+// untouched: only the white background connected to the edges is repainted.
+// webp.mjs encodes the result straight to *-gray.webp; there is no gray PNG.
 
-import { readdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
-import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
 import { PNG } from "pngjs";
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "images");
 const WHITE_MIN = 248;
 
-function paint(src) {
-  const png = PNG.sync.read(readFileSync(src));
+// pngBuffer: the bytes of a *-white.png. Returns the bytes of the painted PNG.
+export function paintGray(pngBuffer) {
+  const png = PNG.sync.read(pngBuffer);
   const { width: w, height: h, data } = png;
   const bg = new Uint8Array(w * h);
   const stack = [];
@@ -41,17 +36,3 @@ function paint(src) {
   }
   return PNG.sync.write(png);
 }
-
-let written = 0;
-for (const folder of readdirSync(ROOT)) {
-  const dir = join(ROOT, folder);
-  if (!existsSync(dir)) continue;
-  for (const file of readdirSync(dir)) {
-    if (!file.endsWith("-white.png")) continue;
-    const dest = join(dir, file.replace(/-white\.png$/, "-gray.png"));
-    writeFileSync(dest, paint(join(dir, file)));
-    written++;
-    console.log(`images/${folder}/${file.replace("-white.png", "-gray.png")}`);
-  }
-}
-console.log(`${written} background${written === 1 ? "" : "s"} written.`);

@@ -6,7 +6,7 @@ Published products are in `catalog.json`. `drafts.json` is the queue of photos t
 
 ## When a category has no published products
 
-Stop. Open a `content:` pull request that promotes the drafts (regenerated white PNG, `npm run backgrounds`, `npm run check`; see [Add a product](README.md#add-a-product)). Once it merges and is released, a prototype on a `@1` range picks it up. Do not copy `drafts/` into the prototype, and do not repaint a draft photo: either one leaves a second copy that the catalog never sees.
+Stop. Open a `content:` pull request that promotes the drafts (regenerated white PNG in the sources repo, `npm run check`; see [Add a product](README.md#add-a-product)). Once it merges and is released, a prototype on a `@1` range picks it up. Do not copy `drafts/` into the prototype, and do not repaint a draft photo: either one leaves a second copy that the catalog never sees.
 
 ## 1. What store is this?
 
