@@ -145,7 +145,7 @@ The history holds every PNG the catalog ever had, so a plain clone is about 3 GB
 git clone --filter=blob:none https://github.com/vtex-prototypes/mocked-product-catalog.git
 ```
 
-That is about 150 MB. The PNG sources no longer live here. The repo holds only the WebPs a prototype loads; the `*-white.png` originals are in [`vtex-prototypes/mocked-product-catalog-sources`](https://github.com/vtex-prototypes/mocked-product-catalog-sources), with the same `images/<id>/` layout. You need that repo only to add or change a photo:
+That is about 250 MB. The PNG sources no longer live here. The repo holds only the WebPs a prototype loads; the `*-white.png` originals are in [`vtex-prototypes/mocked-product-catalog-sources`](https://github.com/vtex-prototypes/mocked-product-catalog-sources), with the same `images/<id>/` layout. You need that repo only to add or change a photo:
 
 ```sh
 git clone --filter=blob:none https://github.com/vtex-prototypes/mocked-product-catalog-sources.git ../mocked-product-catalog-sources
@@ -309,4 +309,4 @@ npm run release
 
 ### Clone size
 
-The PNG sources used to live here, and the history still holds them (about 1.5 GB of git objects), so history was left intact: the `@1` and `@1.x.y` tags prototypes load from jsDelivr stay valid. Clone with `git clone --filter=blob:none` and you get the current files (WebPs and JSON) in about 150 MB. New PNGs go to the sources repo, never here; `.gitignore` blocks `images/**/*.png`.
+The PNG sources used to live here, and the history still holds them (about 1.5 GB of git objects), so history was left intact: the `@1` and `@1.x.y` tags prototypes load from jsDelivr stay valid. Clone with `git clone --filter=blob:none` and you get the current files (WebPs and JSON) in about 250 MB. New PNGs go to the sources repo, never here; `.gitignore` blocks `images/**/*.png`.
